@@ -1,8 +1,188 @@
 window.KALLRUMMET_NEWS_CACHE = {
-  "updatedAt": "2026-12-04T22:14:29.282Z",
+  "updatedAt": "2026-12-05T05:05:30.428Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Här är en av Stockholms mörkaste gångvägar",
+      "description": "Två av Stockholms mörkaste gator finns i Bromma. En av dem är en gångväg till Alviks tunnelbanestation i Traneberg. – Det är lite ödsligt, säger Adam Danieli, 33.",
+      "link": "https://www.mitti.se/stockholm/bromma/har-ar-en-av-stockholms-morkaste-gangvagar/",
+      "guid": "f39dba3c-a0b5-5226-ac0f-1e28488b3d42",
+      "image": "https://static.bonniernews.se/ba/3900ee8e-3176-4971-85c7-c842b12a6fac.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1796446800000
+    },
+    {
+      "title": "Trump utser Michael Waltz till ny pressekreterare",
+      "description": "Trump ger ny post åt den tidigare säkerhetsrådgivaren som år 2025 lade till en chefredaktör i en hemlig chatt på Signal.",
+      "link": "https://yle.fi/a/7-10109934?origin=rss",
+      "guid": "https://yle.fi/a/7-10109934",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796446310000
+    },
+    {
+      "title": "Michael Waltz blir Vita husets nye pressekreterare",
+      "description": "Förra personen på positionen blev en superflopp. Nu har Trump utsett Vita husets nye pressekreterare. ”Han har alltid satt Amerika först”, skriver Trump.",
+      "link": "https://www.expressen.se/nyheter/varlden/michael-waltz-blir-vita-husets-nye-pressekreterare/",
+      "guid": "https://www.expressen.se/nyheter/varlden/michael-waltz-blir-vita-husets-nye-pressekreterare/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796445943000
+    },
+    {
+      "title": "Nytt skabbfall på Chalmers",
+      "description": "Byggnad på högskolan stängs",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=87881172-6248-4e12-9e37-ba123b72ab04",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=87881172-6248-4e12-9e37-ba123b72ab04",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796445712000
+    },
+    {
+      "title": "Amerikanskt stridsflyg har kraschat nära Iran",
+      "description": "Ett amerikanskt stridsflyg har störtat nära Iran. F-16-planet var på väg mot Hormuzsundet när planet störtade, skriver Wall Street Journal .",
+      "link": "https://www.expressen.se/nyheter/varlden/amerikanskt-stridsflyg-har-stortat-nara-iran/",
+      "guid": "https://www.expressen.se/nyheter/varlden/amerikanskt-stridsflyg-har-stortat-nara-iran/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796444110000
+    },
+    {
+      "title": "Över 20 döda i tunnelbrand i Kina",
+      "description": "Flera tiotals personer blev instängda i en motorvägstunnel när en lastbil började brinna.",
+      "link": "https://yle.fi/a/7-10109933?origin=rss",
+      "guid": "https://yle.fi/a/7-10109933",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796443984000
+    },
+    {
+      "title": "Wedin (M) sätter press på L och KD kring Spånga C",
+      "description": "Dennis Wedin (M) pressar sina tidigare oppositionsvänner i regionen, L och KD, om att få en upprustning av Spånga station högre upp på agendan.",
+      "link": "https://www.mitti.se/stockholm/vasterort/wedin-m-satter-press-pa-l-och-kd-kring-spanga-c/",
+      "guid": "3cccb1e8-30b6-5702-b668-3cf5c8891fe7",
+      "image": "https://static.bonniernews.se/ba/0ae2f81f-f2ad-4e5c-a854-a18c8d9e045e.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1796443500000
+    },
+    {
+      "title": "”Per” styr upp gangbangs: Kvinnorna bestämmer",
+      "description": "Ur livskrisen föddes en ny mening: att förverkliga andras sexfantasier. Hittills har ”Per” arrangerat runt 50 gangbangs. – Kvinnorna bestämmer allt – i detalj, säger han. • Så handplockas männen. • Kvinnornas kravlistor. Reportaget innehåller bilder av sexuell karaktär.",
+      "link": "https://www.expressen.se/nyheter/sverige/per-styr-upp-gangbangs-kvinnorna-bestammer/",
+      "guid": "https://www.expressen.se/nyheter/sverige/per-styr-upp-gangbangs-kvinnorna-bestammer/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796443200000
+    },
+    {
+      "title": "Spår av en okänd släkting? Mystisk tand från kinesisk grotta passar inte in i mänskligt släktträd",
+      "description": "En tand från en kinesisk grotta förbryllar forskarna . Analyser av tandemaljen kan lägga till ett nytt kapitel i berättelsen om mänsklig evolution.",
+      "link": "https://varldenshistoria.se/stenalder/spar-av-en-okand-slakting-mystisk-tand-fran-kinesisk-grotta-passar-inte-in-i-manskligt-slakttrad/",
+      "guid": "8e1e45e2-fd35-444c-8aa3-263666db2761",
+      "image": "https://static.bonniernews.se/ba/737dcdc5-dd70-4540-805e-cf351fab66e5.jpeg?width=600",
+      "source": "Världens Historia",
+      "sourceKey": "https://varldenshistoria.se/feed/rss",
+      "timestamp": 1796443200000
+    },
+    {
+      "title": "Trump om hotet mot ”nästan alla länder i Europa”",
+      "description": "Trump hävdade i ett tal natten mot lördag att Iran var ett hot mot ”nästan alla länder i Europa” innan han attackerade landet. Presidenten har också undertecknat en exekutiv order att döpa om en skog och en bergstopp efter en filmstjärna. Han har även berättat hur han vill bli ihågkommen.",
+      "link": "https://www.expressen.se/nyheter/varlden/trump-om-hotet-mot-nastan-alla-lander-i-europa/",
+      "guid": "https://www.expressen.se/nyheter/varlden/trump-om-hotet-mot-nastan-alla-lander-i-europa/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796435147000
+    },
+    {
+      "title": "Light reveals the invisible flaws in next-generation semiconductors",
+      "description": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit. The discovery could help scientists engineer more reliable materials for advanced electronics, optical devices, and quantum technologies.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1796426433000
+    },
+    {
+      "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+      "description": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to clean energy.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1796425751000
+    },
+    {
+      "title": "1957 BMW 507 Roadster Series II",
+      "description": "",
+      "link": "https://uncrate.com/1957-bmw-507-roadster-series-ii/",
+      "guid": "https://uncrate.com/1957-bmw-507-roadster-series-ii/",
+      "image": "https://uncrate.com/assets_c/2026/12/1957-bmw-507-roadster-sii-1-thumb-960xauto-194469.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1796425200000
+    },
+    {
+      "title": "Putins drag: Vill bygga ut på Svalbard",
+      "description": "Ryssland har redan bosättningar på norska Svalbard. Nu vill Putin bygga ut – något som oroar Nato. – Det råder nu inget tvivel om att Norge måste förbereda sig för krig, säger sysselmesteren på Svalbard, Lars Fause, till Newsweek .",
+      "link": "https://www.expressen.se/nyheter/varlden/putins-drag-vill-bygga-ut-pa-svalbard/",
+      "guid": "https://www.expressen.se/nyheter/varlden/putins-drag-vill-bygga-ut-pa-svalbard/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796424846000
+    },
+    {
+      "title": "Kaths gigantiska vinst – efter lotten kastades",
+      "description": "Butiksägaren kastade bort Kath Mains ”värdelösa” lott. Sedan visade den sig vara värd 162 miljoner kronor. Ett halvår senare har tvåbarnsmamman nu fått pengarna, skriver BBC . – Jag visste inte om jag skulle skrika eller gråta, säger Kath.",
+      "link": "https://www.expressen.se/nyheter/varlden/kaths-gigantiska-vinst-efter-lotten-kastades/",
+      "guid": "https://www.expressen.se/nyheter/varlden/kaths-gigantiska-vinst-efter-lotten-kastades/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796424036000
+    },
+    {
+      "title": "One of the world’s largest insects is making an incredible comeback",
+      "description": "Once driven to the brink of extinction, one of the world’s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant wētā into the wild, establishing new populations and offering hope for other endangered insects.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1796423733000
+    },
+    {
+      "title": "D&D x Florentine Divot Tool",
+      "description": "",
+      "link": "https://uncrate.com/dd-x-florentine-divot-tool/",
+      "guid": "https://uncrate.com/dd-x-florentine-divot-tool/",
+      "image": "https://uncrate.com/assets_c/2026/12/dd-florentine-divot-tool-1-darkened-thumb-960xauto-194473.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1796423400000
+    },
+    {
+      "title": "Våldsamt ryskt vulkanutbrott",
+      "description": "Askan når tio kilometer upp",
+      "link": "https://www.expressen.se/tv/nyheter/varlden/vulkanens-valdsamma-utbrott-askan-nar-tio-kilometer-upp",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/vulkanens-valdsamma-utbrott-askan-nar-tio-kilometer-upp",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796422423000
+    },
     {
       "title": "Paketera klapparna med finess och humor – en flaska kan bli en jultomte",
       "description": "Vad gömmer sig bakom skägg och luva? Kanske en juldryck gjord på druva.",
@@ -12,6 +192,16 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1796421674000
+    },
+    {
+      "title": "Aina Smart Ring",
+      "description": "",
+      "link": "https://uncrate.com/aina-smart-ring/",
+      "guid": "https://uncrate.com/aina-smart-ring/",
+      "image": "https://uncrate.com/assets_c/2026/12/aina-ring-1-thumb-960xauto-194465.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1796421600000
     },
     {
       "title": "”Dexter”-mördaren Benjamin Days flin efter att ha dödat 24-åriga Maria Saceanu",
@@ -32,16 +222,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1796420065000
-    },
-    {
-      "title": "Våldsamt ryskt vulkanutbrott",
-      "description": "Askan når tio kilometer upp",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/vulkanens-valdsamma-utbrott-askan-nar-tio-kilometer-upp",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/vulkanens-valdsamma-utbrott-askan-nar-tio-kilometer-upp",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796418677000
     },
     {
       "title": "Everyday Carry: Lightweight",
@@ -95,7 +275,7 @@ window.KALLRUMMET_NEWS_CACHE = {
     },
     {
       "title": "Mystiskt plan över huvudstaden – släpper flygblad",
-      "description": "Släpper flygblad över Kuba • Presidentens ilska",
+      "description": "Piloten släpper flygblad • Kubanska presidentens ilska",
       "link": "https://www.expressen.se/tv/nyheter/varlden/slapper-flygblad-over-kuba-sander-live",
       "guid": "https://www.expressen.se/tv/nyheter/varlden/slapper-flygblad-over-kuba-sander-live",
       "image": "",
@@ -254,6 +434,16 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1796409000000
     },
     {
+      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "description": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1796408882000
+    },
+    {
       "title": "Vances drag – härmar Trump mitt på scen",
       "description": "Vances drag mitt på scen",
       "link": "https://www.expressen.se/tv/nyheter/varlden/har-snor-jd-vance-legendariska-danssteget",
@@ -312,6 +502,16 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1796407014000
+    },
+    {
+      "title": "Scientists discover fish from the 1800s still swimming in an American river",
+      "description": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be concealing a dangerous decline in reproduction.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1796406801000
     },
     {
       "title": "Nya regeringen vill ha breddad elbilspremie",
@@ -374,16 +574,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1796404860000
     },
     {
-      "title": "Kristersson petade sju – kan få miljonersättning",
-      "description": "Ulf Kristersson petade sju ministrar från sin förra regering. Men ministrarna lämnar inte regeringen lottlösa. Var och en av dem kan ha rätt till ersättning på omkring två miljoner kronor.",
-      "link": "https://www.expressen.se/nyheter/politik/kristersson-petade-sju-kan-fa-miljonersattning/",
-      "guid": "https://www.expressen.se/nyheter/politik/kristersson-petade-sju-kan-fa-miljonersattning/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796404805000
-    },
-    {
       "title": "Madonna poserar som Hugo Simbergs sårade ängel",
       "description": "Amerikansk modetidning visar popikonen som ängeln i Hugo Simbergs älskade målning.",
       "link": "https://yle.fi/a/7-10109924?origin=rss",
@@ -434,6 +624,16 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1796403600000
     },
     {
+      "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+      "description": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1796402895000
+    },
+    {
       "title": "Sigtuna över rikssnittet i matte",
       "description": "För första gången på tio år är Sigtuna kommun över rikssnittet i matematik i årskurs 3.",
       "link": "https://www.mitti.se/stockholm/sigtuna/sigtuna-over-rikssnittet-i-matte/",
@@ -442,16 +642,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1796402700000
-    },
-    {
-      "title": "Rysk ilska mot Frankrike och Storbritannien",
-      "description": "Ryssland rasar mot ett telefonsamtal mellan Burnham och Macron som sannolikt aldrig ens ägt rum. Nu kallar Kreml upp den brittiska och franska ambassadören för att ställa dem till svars, rapporterar The Guardian .",
-      "link": "https://www.expressen.se/nyheter/varlden/rysk-ilska-mot-frankrike-och-storbritannien/",
-      "guid": "https://www.expressen.se/nyheter/varlden/rysk-ilska-mot-frankrike-och-storbritannien/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796402133000
     },
     {
       "title": "Det här är ICE-anläggningen där Sanna Ordonez hålls fängslad",
@@ -492,16 +682,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Hammarby Fotboll",
       "sourceKey": "https://www.hammarbyfotboll.se/feed/herrarrss.xml",
       "timestamp": 1796400548000
-    },
-    {
-      "title": "Olycka på bro – väg avstängd",
-      "description": "Två bilar i olycka på Kvicksundsbron",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=c4e0a155-4c9d-44ca-8cee-e2107e3a0685",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=c4e0a155-4c9d-44ca-8cee-e2107e3a0685",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796400534000
     },
     {
       "title": "Nya tidtabellen här: Busslinje stympas och får färre avgångar",
@@ -642,16 +822,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1796397600000
-    },
-    {
-      "title": "Kritiken: Nya regeringen är för stor",
-      "description": "Den nya regeringen är med sina 25 ministrar Sveriges största någonsin. Kanske till och med för stor? I alla fall om man frågar Timbrotopparna Adam Danieli och Andreas Johansson Heinö. – Det blir fjantigt att ha en barnminister, säger Danieli.",
-      "link": "https://www.expressen.se/nyheter/politik/kritiken-nya-regeringen-ar-for-stor/",
-      "guid": "https://www.expressen.se/nyheter/politik/kritiken-nya-regeringen-ar-for-stor/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796397569000
     },
     {
       "title": "Då blir fritids helt gratis",
@@ -824,16 +994,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1796396024000
     },
     {
-      "title": "Ministrarna avslöjar sina tidigare synder",
-      "description": "Tio ministrar får byta portfölj i Ulf Kristerssons nya regering – och åtta helt färska namn kommer in. Vad har de för lik i lasten och skelett i garderoben? Och hur blir egentligen ”The Swedish Busch administration”? Lyssna på ”Politikrummet”.",
-      "link": "https://www.expressen.se/podcast/politikrummet-1/ministrarna-avslojar-sina-tidigare-synder/",
-      "guid": "https://www.expressen.se/podcast/politikrummet-1/ministrarna-avslojar-sina-tidigare-synder/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796395853000
-    },
-    {
       "title": "Datum spikat för sista säsongen av The Morning Show",
       "description": "31 mars Apple har satt ett premiärdatum för den sista säsongen av dramaserien The Morning Show. Säsong fem har premiär på Apple TV den 31 mars. Då släpps de två första avsnitten, och sedan kommer ett nytt avsnitt i veckan fram till den 26 maj. Säsongen har totalt tio avsnitt. The Morning Show var en av de första egna serierna när Apple drog igång sin streamingtjänst 2019. I den nya säsongen blir journalisterna på tv-kanalen UBN angripna av rika och mäktiga personer, vilket gör arbetslivet lite jobbigt för folket på kanalen. Som vi tidigare har rapporterat blir denna femte säsong den sista säsongen av serien. Läs vidare och kommentera: https://feber.se/film/datum-spikat-for-sista-sasongen-av-the-morning-show/500441/ Läs mer om The Morning Show , Apple , dramaserie , streaming",
       "link": "https://feber.se/film/datum-spikat-for-sista-sasongen-av-the-morning-show/500441/?utm_source=rss&utm_medium=feed",
@@ -1004,16 +1164,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1796393792000
     },
     {
-      "title": "Greta Thunberg i Finland igen: väntas protestera mot datacenter",
-      "description": "Thunberg ska ha delat en inbjudan till en demonstration mot datacenter på Instagram.",
-      "link": "https://yle.fi/a/7-10109917?origin=rss",
-      "guid": "https://yle.fi/a/7-10109917",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796393425000
-    },
-    {
       "title": "Grannar stämmer Microsoft för störande datacenternojs",
       "description": "Gasgeneratorer som brummar dygnet runt stör Några invånare i New Jersey i USA har lackat på det konstanta dånet från ett närliggande datacenter från Microsoft. Det har lett till att techjätten och dess partners nu dras inför federal domstol för bullernivåer samt brustna löften. Utestängda från trädgården Tanken var att datacentret skulle bli en toppmodern hubb för artificiell intelligens. Men enligt grannarna har utbyggnaden skett på bekostnad av deras hälsa och ekonomi. För i stämningsansökan hävdas det nämligen att företagen bakom centret helt struntat i att dämpa ljudet från gasgeneratorerna som driver anläggningen. Trots att både boende och lokala myndigheter klagat upprepade gånger, ska inga åtgärder för att minska vibrationer eller begränsa drifttiderna ha vidtagits. Lokalbefolkningen påstår dock att det handlar om mer än bara oväsen. De säger nämligen att de inte längre kan vistas i sina trädgårdar och att deras hus har sjunkit i värde till följd av den ständiga ljudmattan. Tredje gången gillt? Detta är tredje gången som anläggningen blir föremål för rättsliga åtgärder på grund av ljudnivåerna. Särskilt hård kritik riktas mot Microsoft, som tidigare profilerat sig som en ansvarsfull aktör som värnar om de lokalsamhällen där de etablerar sig. Vill ha del av vinsten De drabbade kräver nu inte bara skadestånd för sina förluster, utan vill även att domstolen tvingar bolagen att dela med sig av de vinster som den utökade kapaciteten genererat. Enligt de boendes juridiska ombud är nämligen situationen djupt orättvis då storföretagen kammar hem enorma vinster på AI-boomen medan grannarna får betala priset med sin livskvalitet. Läs vidare och kommentera: https://feber.se/samhalle/grannar-stammer-microsoft-for-storande-datacenternojs/500437/ Läs mer om Microsoft , DataOne , datacenter , Nebius , AI , Vineland , buller , New Jersey",
       "link": "https://feber.se/samhalle/grannar-stammer-microsoft-for-storande-datacenternojs/500437/?utm_source=rss&utm_medium=feed",
@@ -1054,16 +1204,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1796392800000
     },
     {
-      "title": "Svenske aktivisten Andreas Malm gripen i Frankrike",
-      "description": "Den svenske forskaren, klimatförfattaren och politiske aktivisten Andreas Malm har gripits av polis i Frankrike, enligt uppgifter till Le Parisien.",
-      "link": "https://www.expressen.se/nyheter/varlden/svensk-aktivist-gripen-i-frankrike/",
-      "guid": "https://www.expressen.se/nyheter/varlden/svensk-aktivist-gripen-i-frankrike/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796392775000
-    },
-    {
       "title": "Jacob Holmström och Frida Bäcke gör årets nobelmiddag",
       "description": "Årets nobelmiddag hämtar inspiration från den allra första banketten för 125 år sedan. Bakom middagen står återvändarna Jacob Holmström och Frida Bäcke. – Pressen jag lägger på mig själv är större den här gången, säger Jacob Holmström, i ett pressmeddelande.",
       "link": "https://alltommat.expressen.se/artiklar/jacob-holmstrom-och-frida-backe-gor-arets-nobelmiddag/",
@@ -1084,16 +1224,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1796392666000
     },
     {
-      "title": "Hård kritik mot planerat avloppsrör på havsbotten i Ekenäs skärgård",
-      "description": "Risk för läckage, grumligt vatten och hotat grundvatten. Miljö- och byggnadsnämnden i Raseborg vill stoppa planerna från Strömsö tills mer utretts.",
-      "link": "https://yle.fi/a/7-10109912?origin=rss",
-      "guid": "https://yle.fi/a/7-10109912",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796392216000
-    },
-    {
       "title": "Ny säsong av Tunna blå linjen på ingång",
       "description": "Drar igång på SVT på julafton Snart är det dags för en fjärde säsong av den svenska polisserien Tunna blå linjen och inför det har SVT släppt en ny trailer för serien. I den kommande säsongen fortsätter poliserna i Malmö att tampas med vardagsbrott som halkolyckor, julbordsfyllor och fyrverkerikrig på Möllan samtidigt som staden upplever något som eventuellt kan vara cyberattacker, då betallösningar plötsligt slutar fungera, mobilerna krånglar och tågen slutar gå. Den fjärde säsongen av Tunna blå linjen drar igång på SVT och SVT Play den 24 december. De tidigare tre säsongerna hittas på SVT Play på länken nedan. Även trailern för den kommande säsongen återfinns nedan. Läs vidare och kommentera: https://feber.se/film/ny-sasong-av-tunna-bla-linjen-pa-ingang/500450/ Läs mer om Tunna blå linjen , SVT , Malmö , cyberattack , polisserie , SVT Play",
       "link": "https://feber.se/film/ny-sasong-av-tunna-bla-linjen-pa-ingang/500450/?utm_source=rss&utm_medium=feed",
@@ -1102,16 +1232,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1796392200000
-    },
-    {
-      "title": "Kvinnan i Coldplay-skandalen: Nvidia-vd:n borde avgått",
-      "description": "Nvidias vd Jensen Huang borde ha gjort ”det rätta” och lämnat sin roll efter otrohetsskandalen. Det menar Kirstin Cabot, som själv lämnade sitt högt uppsatta jobb efter att hennes otrohetsaffär fångats av en ”kiss cam” på en Coldplay-konsert.",
-      "link": "https://www.expressen.se/nyheter/varlden/kvinnan-i-coldplay-skandalen-nvidia-vdn-borde-avgatt/",
-      "guid": "https://www.expressen.se/nyheter/varlden/kvinnan-i-coldplay-skandalen-nvidia-vdn-borde-avgatt/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796391899000
     },
     {
       "title": "Christian säljer sitt försvarsbolag för 38 miljarder – gör sitt livs affär",
@@ -1312,16 +1432,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Allt om Mat",
       "sourceKey": "https://feeds.expressen.se/alltommat/",
       "timestamp": 1796385437000
-    },
-    {
-      "title": "Son åkte dit i fartkontroll – mamman döms",
-      "description": "14-åringen ertappades av polisen när han körde elsparkcykeln för fort. Nu döms pojkens mamma som säger att hon själv testat elsparkcykeln och aldrig kommit upp i otillåten fart.",
-      "link": "https://www.mitti.se/stockholm/bromma/son-akte-dit-i-fartkontroll-mamman-doms/",
-      "guid": "d8f118f0-6b80-5dda-aec1-b31af40cd696",
-      "image": "https://static.bonniernews.se/ba/91b210cd-725e-4fd4-91ee-68f403cb721d.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1796380938000
     },
     {
       "title": "Klart: Ingen granskning av misstänkt valfusk",
@@ -1554,16 +1664,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1796364000000
     },
     {
-      "title": "30 fajter under en enda söndag",
-      "description": "Finter och fotarbete. Boxare från hela stan deltog när Bromma boxningsklubb arrangerade en diplomtävling.",
-      "link": "https://www.mitti.se/stockholm/bromma/30-fajter-under-en-enda-sondag/",
-      "guid": "044a5e2e-5a0a-5046-becb-280f6f3b43d5",
-      "image": "https://static.bonniernews.se/ba/1d850a70-25c6-49c7-a85f-e4296a7c842e.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1796363661000
-    },
-    {
       "title": "Efter lampstrulet: Så ska SL mota mörkret i tunneln",
       "description": "Slocknade i våras – tändes i slutet av november. Nu bortser SL från ett över 24 år gammalt avtal för att få ordning på belysningen vid Årstaberg.",
       "link": "https://www.mitti.se/stockholm/arsta-enskede-vantor/efter-lampstrulet-sa-ska-sl-mota-morkret-i-tunneln/",
@@ -1624,26 +1724,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1796354390000
     },
     {
-      "title": "Original-Owner 1988 BMW E30 M3",
-      "description": "",
-      "link": "https://uncrate.com/original-owner-1988-bmw-e30-m3/",
-      "guid": "https://uncrate.com/original-owner-1988-bmw-e30-m3/",
-      "image": "https://uncrate.com/assets_c/2026/12/bat-bmw-e30-m3-original-3-thumb-960xauto-194434.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1796338800000
-    },
-    {
-      "title": "Meteorite Tumbler Set",
-      "description": "",
-      "link": "https://uncrate.com/meteorite-tumbler-set/",
-      "guid": "https://uncrate.com/meteorite-tumbler-set/",
-      "image": "https://uncrate.com/assets_c/2026/04/nytrus-meteorite-tumbler-set-1-thumb-960xauto-190460.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1796337000000
-    },
-    {
       "title": "Ingen fortsättning i Hammarby för Tesfaldet och Oscar",
       "description": "Tesfaldet Tekie och Oscar Johansson Schellhas har båda utgående kontrakt med Hammarby, och det är nu klart att de inte kommer att förlängas. Därmed lämnar de båda mittfältarna klubben.– Både Tess och",
       "link": "https://www.hammarbyfotboll.se/nyheter/ingen-fortsattning-i-hammarby-for-tesfaldet-och-oscar",
@@ -1652,16 +1732,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Hammarby Fotboll",
       "sourceKey": "https://www.hammarbyfotboll.se/feed/herrarrss.xml",
       "timestamp": 1796335409000
-    },
-    {
-      "title": "Solid Wiggles Cocktail Jellies",
-      "description": "",
-      "link": "https://uncrate.com/solid-wiggles-cocktail-jellies/",
-      "guid": "https://uncrate.com/solid-wiggles-cocktail-jellies/",
-      "image": "https://uncrate.com/assets_c/2026/12/solid-wiggles-jelly-cocktails-1-thumb-960xauto-194430.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1796335200000
     },
     {
       "title": "Fanny och Markus är Årets spelare – Montader och Fanny gjorde Årets mål",
@@ -1912,16 +1982,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Computer Sweden",
       "sourceKey": "https://computersweden.se/feed/",
       "timestamp": 1796272200000
-    },
-    {
-      "title": "Heart stents may not prevent heart attacks or help patients live longer",
-      "description": "Researchers following nearly 1,000 heart disease patients for up to 25 years uncovered a surprising finding: opening blocked arteries did not significantly reduce the risk of heart attack or death compared with medical therapy alone. The results challenge common assumptions about the long-term benefits of stents for patients with stable coronary artery disease.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128014252.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/11/261128014252.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1796270237000
     },
     {
       "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
@@ -2624,16 +2684,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1796007272000
     },
     {
-      "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
-      "description": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1796004181000
-    },
-    {
       "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
       "description": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions.",
       "link": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
@@ -2682,16 +2732,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Allt om Mat",
       "sourceKey": "https://feeds.expressen.se/alltommat/",
       "timestamp": 1795963457000
-    },
-    {
-      "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
-      "description": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1795959424000
     },
     {
       "title": "Startelvan mot VSK",
@@ -2784,36 +2824,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1795878000000
     },
     {
-      "title": "Scientists may have discovered the hidden root cause of allergies",
-      "description": "Scientists are challenging decades of medical thinking with a surprising hypothesis that allergies may begin with an energy failure inside the body's protective barrier cells rather than an overactive immune system. When these cells cannot cope with environmental stresses, they may trigger the immune reactions associated with eczema, food allergies, and other allergic conditions.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1795874305000
-    },
-    {
-      "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-      "description": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1795873452000
-    },
-    {
-      "title": "New once-daily pill slashes “bad” cholesterol by up to 65%",
-      "description": "A newly approved once-daily pill can slash \"bad\" cholesterol by up to 65%, delivering the benefits of powerful injectable cholesterol-lowering drugs without the needles. With relatively few side effects, enlicitide could open up new treatment possibilities for people struggling to control their cholesterol.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1795858678000
-    },
-    {
       "title": "Varför slutar så många priser på udda siffror?",
       "description": "Vi vet att 99 kr är nästan 100 kr. Ändå kan prislappen lura oss gång på gång. Butikerna har använt tricket i över 140 år.",
       "link": "https://varldenshistoria.se/samhalle/vardagsliv/varfor-slutar-sa-manga-priser-pa-udda-siffror/",
@@ -2822,16 +2832,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Världens Historia",
       "sourceKey": "https://varldenshistoria.se/feed/rss",
       "timestamp": 1795852800000
-    },
-    {
-      "title": "Den idylliska myten om Thanksgiving döljer början på en blodig och brutal historia",
-      "description": "Den mysiga berättelsen om pilgrimer och indianer som firar skördefesten tillsammans år 1621 är långt ifrån hela sanningen. Bakom Amerikas största familjefest döljer sig en berättelse om makt, krig och blodiga konflikter.",
-      "link": "https://varldenshistoria.se/samhalle/amerikas-historia/den-idylliska-myten-om-thanksgiving-doljer-borjan-pa-en-blodig-och-brutal-historia/",
-      "guid": "3648c123-a201-4f4b-a33b-25596739e248",
-      "image": "https://static.bonniernews.se/ba/84fda64c-f072-4891-98cf-3ef69aebfcae.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1795838400000
     }
   ]
 };
