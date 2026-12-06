@@ -1,10 +1,90 @@
 window.KALLRUMMET_NEWS_CACHE = {
-  "updatedAt": "2026-12-05T22:04:26.620Z",
+  "updatedAt": "2026-12-06T04:45:53.095Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
     {
-      "title": "Finlands VM-dröm dog i Italien: Här är målen som släckte chanserna att skriva historia",
+      "title": "Misstänkt farligt föremål i Märsta – område avspärrat",
+      "description": "Polisinsats norr om Stockholm",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=5898f16c-252a-48d6-ba03-4ead2278c5db",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=5898f16c-252a-48d6-ba03-4ead2278c5db",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796530754000
+    },
+    {
+      "title": "102-åriga Lillie Luomala är en av få nu levande lottor: ”Det fosterländska var viktigast av allt”",
+      "description": "Kvinnorna inom lottarörelsen fick sköta allehanda uppdrag. Alla kände ett behov att hjälpa till där det behövdes, minns en av Österbottens sista lottor.",
+      "link": "https://yle.fi/a/7-10109947?origin=rss",
+      "guid": "https://yle.fi/a/7-10109947",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796530188000
+    },
+    {
+      "title": "Ordern i telefonen: Hugg ihjäl 17-åring",
+      "description": "En 16-årig pojke från Dalarna döms för att ha försökt hugga ihjäl en 17-årig pojke vid Brommaplan med kniv den 10 juli. Pojken jagade ikapp 17-åringen med uppdragsgivaren i telefonen.",
+      "link": "https://www.mitti.se/stockholm/vasterort/ordern-i-telefonen-hugg-ihjal-17-aring/",
+      "guid": "76fc406a-93e9-560a-8fdb-1a3ca0e5a659",
+      "image": "https://static.bonniernews.se/ba/c92647dc-b63a-4b99-830f-7e4944643371.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1796529900000
+    },
+    {
+      "title": "Dolda koderna – på Stockholms lyxgata: ”Man köper status”",
+      "description": "En handväska för 44 500, ett bälte för 5 700. Eller en klocka för 617 000. I Stockholms lyxigaste shoppingstråk – ”Bubbeldiket” – brinner betalkorten oavsett dagar kvar till löning. • Överklassens dolda shoppingkoder: ”Förbjudet”. • Champagnekulturen.",
+      "link": "https://www.expressen.se/nyheter/sverige/dolda-koderna-pa-stockholms-lyxgata-man-koper-status/",
+      "guid": "https://www.expressen.se/nyheter/sverige/dolda-koderna-pa-stockholms-lyxgata-man-koper-status/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796529600000
+    },
+    {
+      "title": "Man död i brand i Östhammars kommun",
+      "description": "En gripen för misstänkt mordbrand i Östhammars kommun",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=30a3489b-9ab2-44db-9f3f-fe9b7f0d3f29",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=30a3489b-9ab2-44db-9f3f-fe9b7f0d3f29",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796528260000
+    },
+    {
+      "title": "I en värld av överkonsumtion söker Sara Bjarland skönhet i skräpet",
+      "description": "En trasig plaststol, ett solblekt parasoll eller en gammal golvmopp kan få nytt värde i konstnären Sara Bjarlands ateljé.",
+      "link": "https://yle.fi/a/7-10107846?origin=rss",
+      "guid": "https://yle.fi/a/7-10107846",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796527814000
+    },
+    {
+      "title": "Jie Cai Liang var på väg hem – dödades av barn",
+      "description": "Jie Cai Liang var på väg hem från jobbet. Då blev 42-åringen dödad av tre barn, skriver Guardian . Tusentals har demonstrerat efter hans död och över 32 miljoner kronor har samlats in för att hjälpa familjen.",
+      "link": "https://www.expressen.se/nyheter/varlden/var-pa-vag-hem-dodades-av-barn/",
+      "guid": "https://www.expressen.se/nyheter/varlden/var-pa-vag-hem-dodades-av-barn/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796526137000
+    },
+    {
+      "title": "Varningen för ryska hotet – ”katastrofalt”",
+      "description": "Brittiska spionchefen Blaise Metreweli varnar för det ryska hotet som ”hänsynslöst eskalerat över hela Europa”. Hon pekar på ”potentiellt katastrofala risker” kring AI:s roll i att framställa vapen. – Faran är högst verklig, säger Blaise Metreweli.",
+      "link": "https://www.expressen.se/nyheter/varlden/varningen-for-ryska-hotet-katastrofalt/",
+      "guid": "https://www.expressen.se/nyheter/varlden/varningen-for-ryska-hotet-katastrofalt/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796512559000
+    },
+    {
+      "title": "Spelarnas stora besvikelse när Finlands VM-dröm gick i tusen bitar: ”Luften gick ur oss, då dog matchen”",
       "description": "Två matcher spelade mot Italien, vi väntar fortfarande på Finlands första mål. När landslaget var piskat att jaga framåt kom kallduscharna bakåt.",
       "link": "https://yle.fi/a/7-10108053?origin=rss",
       "guid": "https://yle.fi/a/7-10108053",
@@ -74,6 +154,16 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1796502757000
     },
     {
+      "title": "Näradödenupplevelser: Ett visst mönster återkommer hos personer som har minnen från sin period utan puls – en av dem är Dina",
+      "description": "I många år ville Dina Stangeland inte prata om sin näradödenupplevelse, men nu känner hon sig redo att berätta – och hon är inte ensam om sin upplevelse. Forskaren bakom en ny studie med över 800 personer berättar att det är framför allt en sak människor minns från sin period utan puls.",
+      "link": "https://illvet.se/manniskan/dina-lag-i-en-hiss-och-var-nara-att-do-men-sa-hande-nagot-som-forandrade-hennes-liv-en-forskare-bakom-en-ny-studie-berattar-om-ett-aterkommande-monster-hos-manniskor-med-naradodenupplevelse",
+      "guid": "https://illvet.se/manniskan/dina-lag-i-en-hiss-och-var-nara-att-do-men-sa-hande-nagot-som-forandrade-hennes-liv-en-forskare-bakom-en-ny-studie-berattar-om-ett-aterkommande-monster-hos-manniskor-med-naradodenupplevelse",
+      "image": "",
+      "source": "Illustrerad Vetenskap",
+      "sourceKey": "https://illvet.se/feed/rss",
+      "timestamp": 1796502625000
+    },
+    {
       "title": "Efter 17 år – nu har Nidal Hasan avrättats",
       "description": "För 17 år sedan mördade han 13 av sina kolleger i ett terrordåd. På lördagen avrättades Nidal Hasan, 56, genom arkebusering. – Jag vill bara att det ska vara över, säger mamman till ett av offren.",
       "link": "https://www.expressen.se/nyheter/varlden/efter-17-ar-nu-ska-nidal-hasan-avrattas/",
@@ -112,6 +202,16 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
       "timestamp": 1796499170000
+    },
+    {
+      "title": "Neandertalaren var en hunk – ny studie avslöjar dina förmödrars preferens",
+      "description": "Kvinnor av vår egen art var förtjusta i neandertalare, visar en ny studie. Och det är inte alls så konstigt, säger forskaren bakom upptäckten. Han pekar på ett fenomen hos moderna människor som kan hjälpa oss att förstå varför våra förfäder hade affärer med en annan art.",
+      "link": "https://illvet.se/manniskan/neandertalaren-var-en-hunk-ny-studie-avslojar-dina-formodrars-preferens",
+      "guid": "https://illvet.se/manniskan/neandertalaren-var-en-hunk-ny-studie-avslojar-dina-formodrars-preferens",
+      "image": "",
+      "source": "Illustrerad Vetenskap",
+      "sourceKey": "https://illvet.se/feed/rss",
+      "timestamp": 1796499050000
     },
     {
       "title": "Tor är både rysk, indisk, grekisk och romersk: Religionsforskare har grundligt undersökt krigsguden Tors \"barndom\".",
@@ -242,16 +342,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1796491804000
-    },
-    {
-      "title": "Ryska ilskan – efter frågan",
-      "description": "Pressas om Nato inför världsledarna • Svarar med två ord",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/lavrovs-ilska-efter-natofragan",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/lavrovs-ilska-efter-natofragan",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796491740000
     },
     {
       "title": "Scientists uncover new clues to repairing nerve damage in multiple sclerosis",
@@ -484,16 +574,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1796479200000
     },
     {
-      "title": "Skärmflygolycka i Kungsbacka",
-      "description": "Man till sjukhus efter olycka utanför Kungsbacka",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=3d7cab06-741e-460d-86ab-fae4cc066412",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3d7cab06-741e-460d-86ab-fae4cc066412",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796479064000
-    },
-    {
       "title": "Bli kock på svenska i Roblox under Fest på slottet",
       "description": "I samband med Fest på slottet kan du baka kakor i Roblox på svenska.",
       "link": "https://yle.fi/a/7-10109416?origin=rss",
@@ -512,16 +592,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1796478156000
-    },
-    {
-      "title": "Mystiska flyget förvirrar alla",
-      "description": "Skickar upp stridsflyget direkt • Anklagar USA",
-      "link": "https://www.expressen.se/tv/nyheter/har-regnar-flygblad-med-krav-pa-frihet-presidenten-fordomer-",
-      "guid": "https://www.expressen.se/tv/nyheter/har-regnar-flygblad-med-krav-pa-frihet-presidenten-fordomer-",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796475929000
     },
     {
       "title": "Köpte aktier som inte fanns – nätmäklare anklagas för bedrägeri",
@@ -584,26 +654,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1796473440000
     },
     {
-      "title": "Nytt typsnittet Sans AI lurar AI – går inte att läsa",
-      "description": "Ska stoppas från att läsa",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=3d6664d1-260c-491e-b712-df0d094db2ef",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3d6664d1-260c-491e-b712-df0d094db2ef",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796473161000
-    },
-    {
-      "title": "Demonstrerar mot AI: ”Är orolig”",
-      "description": "AI-utvecklingen går för fort. Det tycker arrangörerna till den AI-demonstration som på lördagen hålls i Stockholm. – Jag är orolig över en mängd saker, säger minnesmästaren Jonas von Essen, en av talarna.",
-      "link": "https://www.expressen.se/nyheter/sverige/demonstrerar-mot-ai-ar-orolig/",
-      "guid": "https://www.expressen.se/nyheter/sverige/demonstrerar-mot-ai-ar-orolig/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796472917000
-    },
-    {
       "title": "Julkryddade viltköttbullar med lingon",
       "description": "Saftiga och klimatsmarta julköttbullar där svensk viltfärs blandas med formbar vegofärs. Kryddpeppar, timjan och lingon ger klassisk julbordston, medan 50/50-blandningen gör bullarna både lättare och mer hållbara utan att tumma på smaken.",
       "link": "https://alltommat.expressen.se/recept/julkryddade-viltkottbullar-med-lingon/",
@@ -644,16 +694,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1796472000000
     },
     {
-      "title": "Sonja Leinamo hade problem på vallen i jaktstarten – Julia Simon knep segern i sista skyttet",
-      "description": "Sonja Leinamo kunde inte utnyttja sitt goda utgångsläge och tappade en hel del placeringar i jaktstarten. Julia Simon blev segrare efter prickfritt skytte.",
-      "link": "https://yle.fi/a/7-10109939?origin=rss",
-      "guid": "https://yle.fi/a/7-10109939",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796471977000
-    },
-    {
       "title": "Svag krona: Sparformerna som vinner och förlorar",
       "description": "Kronan har tappat mer än tio procent mot dollarn under 2026. För en del sparare har det gett en extra vinst. För andra har det kostat pengar. Vi listar de sparformer som är bäst och sämst mot en svag krona. En dollar kostade 9,21 kronor vid ingången av 2026 och 10,40 kronor den 4 december […]",
       "link": "https://www.dagensps.se/bors-finans/svag-krona-sparformerna-som-vinner-och-forlorar/",
@@ -662,16 +702,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Dagens PS",
       "sourceKey": "https://www.dagensps.se/feed",
       "timestamp": 1796470470000
-    },
-    {
-      "title": "Direkt: Finland inleder VM med match mot Schweiz – delta i innebandyexperten och vinn priser!",
-      "description": "Nu börjar de finländska innebandyherrarnas titelförsvar. Regerande världsmästaren öppnar hemma-VM med en potentiellt tuff match mot Schweiz.",
-      "link": "https://yle.fi/a/7-10109946?origin=rss",
-      "guid": "https://yle.fi/a/7-10109946",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796469159000
     },
     {
       "title": "Så får dina gamla prylar nytt liv i Sundbyberg",
@@ -1674,16 +1704,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1796394600000
     },
     {
-      "title": "Ny misstänkt efter mordet i Bagarmossen",
-      "description": "Ytterligare en person är misstänkt för inblandning i mordet i Bagarmossen. Mannen misstänks för medhjälp till mord men sitter inte frihetsberövad, rapporterar SVT Stockholm.",
-      "link": "https://www.mitti.se/stockholm/hammarby-skarpnack/ny-misstankt-efter-mordet-i-bagarmossen/",
-      "guid": "735e0db8-3218-4de8-afef-2ba3303bdc1b",
-      "image": "https://static.bonniernews.se/ba/a42cbe72-57c7-4044-a595-88b20d610af5.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1796394257000
-    },
-    {
       "title": "Rodney ger bort snälla uppdrag i jul: ”Tog slut direkt”",
       "description": "Säg hej till en granne, håll upp dörren för någon eller skänk en gammal leksak till välgörenhet. Med små juluppdrag till både stora och små vill Rodney Blizzard sprida värme och mod i Järvastaden.",
       "link": "https://www.mitti.se/stockholm/solna/rodney-ger-bort-snalla-uppdrag-i-jul-tog-slut-direkt/",
@@ -2144,16 +2164,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1796258626000
     },
     {
-      "title": "Hjärnforskare: Så här håller du hjärnan ung och skarp – själv har jag en speciell rutin",
-      "description": "Anke Ninija Karabanov, docent i neurofysiologi och hjärnforskare, har genom sin forskning sett hur träning och rörelse kan hålla hjärnan ung och träna viktiga delar av den. Därför fokuserar hon på en mycket speciell aspekt när hon tränar.",
-      "link": "https://illvet.se/manniskan/hjarnforskare-vet-hur-specifika-typer-av-traning-kan-bromsa-din-hjarnas-aldrande-detta-ar-den-rutin-hon-sjalv-anvander-for-att-halla-det-komplexa-organet-skarpt-livet-ut",
-      "guid": "https://illvet.se/manniskan/hjarnforskare-vet-hur-specifika-typer-av-traning-kan-bromsa-din-hjarnas-aldrande-detta-ar-den-rutin-hon-sjalv-anvander-for-att-halla-det-komplexa-organet-skarpt-livet-ut",
-      "image": "",
-      "source": "Illustrerad Vetenskap",
-      "sourceKey": "https://illvet.se/feed/rss",
-      "timestamp": 1796243455000
-    },
-    {
       "title": "Paulos, Frederik och Filip prisade",
       "description": "På onsdagskvällen hölls galan Allsvenskans stora pris. Där valde en jury bestående av seriens tränare och lagkaptener samt sportjournalister ut vinnare bland de tre nominerade i varje priskategori. Fr",
       "link": "https://www.hammarbyfotboll.se/nyheter/paulos-frederik-och-filip-prisade",
@@ -2162,16 +2172,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Hammarby Fotboll",
       "sourceKey": "https://www.hammarbyfotboll.se/feed/herrarrss.xml",
       "timestamp": 1796241957000
-    },
-    {
-      "title": "Googlemiljardär betalar hundratals miljoner dollar för nytt teleskop – och det är bara den första av fyra gåvor till astronomerna",
-      "description": "År 2029 ska den astronomiintresserade miljardären skjuta upp ett teleskop – som väger en tredjedel av Hubbleteleskopet, men kan se 70 procent mer av rymden.",
-      "link": "https://illvet.se/universum/googlemiljardar-betalar-hundratals-miljoner-dollar-for-nytt-teleskop-och-det-ar-bara-den-forsta-av-fyra-gavor-till-astronomerna",
-      "guid": "https://illvet.se/universum/googlemiljardar-betalar-hundratals-miljoner-dollar-for-nytt-teleskop-och-det-ar-bara-den-forsta-av-fyra-gavor-till-astronomerna",
-      "image": "",
-      "source": "Illustrerad Vetenskap",
-      "sourceKey": "https://illvet.se/feed/rss",
-      "timestamp": 1796239856000
     },
     {
       "title": "Adventskalendern: En berättelse om den ljuva väntans tid med choklad, mys – och nazistpropaganda",
