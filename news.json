@@ -1,47 +1,457 @@
 {
-  "updatedAt": "2026-12-06T14:50:56.878Z",
+  "updatedAt": "2026-12-06T22:09:05.905Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
     {
-      "title": "Finland hade stafettskräll på gaffeln inför sista skyttet – chansen till pallplats rök efter Otto Invenius fyra missar",
-      "description": "Trots ett tidigt fall hotade Finland om pallen ännu i det sista skyttet av stafetten i Hochfilzen.",
+      "title": "Polisen rekryterar 1 000 IT-specialister med över 50 000 kronor i lön",
+      "description": "Samtidigt som AI ritar om arbetsmarknaden och många bolag sparkar sin personal går den svenska polisen mot strömmen. Myndigheten vill rekrytera runt 1 000 IT-medarbetare för att möta en allt mer digital brottslighet. AI är på frammarsch och många bolag gör sig av med personal som ett resultat, för att kunna spara pengar. Den nya […]",
+      "link": "https://www.dagensps.se/privatekonomi/polisen-rekryterar-1-000-it-specialister-med-over-50-000-kronor-i-lon/",
+      "guid": "https://www.dagensps.se/?p=1700064",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/sdlfb8yzjkhio0-nh.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1796594830000
+    },
+    {
+      "title": "Phillip Davies, 22, dödad när han surfade",
+      "description": "Phillip Davies var ute och surfade. Då blev 22-åringen dödad av en vithaj. Nu har hans ben hittats, skriver australiska News .",
+      "link": "https://www.expressen.se/nyheter/varlden/phillip-davies-22-dodad-nar-han-surfade/",
+      "guid": "https://www.expressen.se/nyheter/varlden/phillip-davies-22-dodad-nar-han-surfade/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796594751000
+    },
+    {
+      "title": "Gör egna juldekorationer av återbruk – minigranar av virkade dukar och socker",
+      "description": "Här ett tips på återbruk, av gammal spets och virkad duk.",
+      "link": "https://yle.fi/a/7-10109883?origin=rss",
+      "guid": "https://yle.fi/a/7-10109883",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796594475000
+    },
+    {
+      "title": "Person skjuten – stor insats",
+      "description": "En person har blivit skjuten i Jordbro, söder om Stockholm. En omfattande polisinsats pågår i området.",
+      "link": "https://www.expressen.se/nyheter/sverige/person-skjuten-stor-insats/",
+      "guid": "https://www.expressen.se/nyheter/sverige/person-skjuten-stor-insats/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796594318000
+    },
+    {
+      "title": "S-föreningen Reformisterna kräver Anderssons avgång",
+      "description": "Det blev ingen rödgrön regering. Nu kräver S-föreningen Reformisterna att Magdalena Andersson avgår. – Vi behöver en generationsväxling och nya personer som leder oss i valet framåt, säger ordföranden Annie Ross i SVT:s ”Agenda”.",
+      "link": "https://www.expressen.se/nyheter/politik/s-foreningen-reformisterna-kraver-anderssons-avgang/",
+      "guid": "https://www.expressen.se/nyheter/politik/s-foreningen-reformisterna-kraver-anderssons-avgang/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796593897000
+    },
+    {
+      "title": "Maktskiftet i Israel inte klart – trots Eisenkots besked",
+      "description": "Han är raka motsatsen till Benjamin Netanyahu ­och kan just därför bli Israels nye ledare. Den gamle generalen Gadi Eisenkot är lågmäld och saknar utstrålning, egenskaper som många israeler söker hos sin ledare efter många turbulenta år. Donald Trump, som gillar vinnare, har ringt honom – efter att tidigare ha stött vännen Netanyahu helhjärtat i valrörelsen.",
+      "link": "https://www.expressen.se/kronikorer/arne-lapidus/maktskiftet-i-israel-inte-klart-trots-eisenkots-besked/",
+      "guid": "https://www.expressen.se/kronikorer/arne-lapidus/maktskiftet-i-israel-inte-klart-trots-eisenkots-besked/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796593333000
+    },
+    {
+      "title": "Svantesson (M) vägrar svara om förvirringen kring budgeten",
+      "description": "Tidöpartierna enades om att rösta på övergångsbudgeten med några tillägg. Sedan kom regeringspartierna överens om en budget. Men är det samma uppgörelse? Finansminister Elisabeth Svantesson (M) pressades om saken i SVT:s ”Agenda” men vägrade svara: – Jag kommer fortfarande inte säga exakt vad som sades och när.",
+      "link": "https://www.expressen.se/nyheter/politik/svantesson-vagrar-svara-om-forvirringen-kring-budgeten/",
+      "guid": "https://www.expressen.se/nyheter/politik/svantesson-vagrar-svara-om-forvirringen-kring-budgeten/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796591606000
+    },
+    {
+      "title": "Självständighetsdagens demonstrationer gick lugnt till trots stort antal deltagare",
+      "description": "Sju personer greps under demonstrationerna på självständighetsdagen. Demonstranterna följde de planerade rutterna och demonstrationstågen mötte inte varandra.",
+      "link": "https://yle.fi/a/7-10109983?origin=rss",
+      "guid": "https://yle.fi/a/7-10109983",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796591052000
+    },
+    {
+      "title": "Kräver ny ledning i S",
+      "description": "S-föreningen: Avgå, Magdalena Andersson",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=4858ec88-7ca3-4049-9cfa-d740d00781dc",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=4858ec88-7ca3-4049-9cfa-d740d00781dc",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796590965000
+    },
+    {
+      "title": "Trevande takter i USA för Eduard Hallberg – missade andra omgången med marginal",
+      "description": "Slitna nordamerikanska snöunderlaget var inget för Eduard Hallberg. För andra veckan i rad blev det bara ett åk för Sibboåkaren i ett amerikanskt världscuplopp i storslalom.",
+      "link": "https://yle.fi/a/7-10109988?origin=rss",
+      "guid": "https://yle.fi/a/7-10109988",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796590429000
+    },
+    {
+      "title": "Eisenkot: Redo att bilda Israels nya regering",
+      "description": "Gadi Eisenkot är redo att bilda Israels nya regering. Om hans koalition godkänns av parlamentet blir han landets 15:e premiärminister, skriver Haaretz. Efter 19 år vid makten ser Benjamin Netanyahu ut att få maka på sig.",
+      "link": "https://www.expressen.se/nyheter/varlden/eisenkot-redo-att-bilda-israels-nya-regering-/",
+      "guid": "https://www.expressen.se/nyheter/varlden/eisenkot-redo-att-bilda-israels-nya-regering-/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796590276000
+    },
+    {
+      "title": "Beskedet: Alla i C-röstar ja till budgeten",
+      "description": "C-ministerns besked om budgeten",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=3886aafd-accc-47da-ac3a-efa6319255b6",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3886aafd-accc-47da-ac3a-efa6319255b6",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796590039000
+    },
+    {
+      "title": "Zelenskyjs vädjan till USA: ”Putin är rädd”",
+      "description": "Volodymyr Zelenskyj och Ukraina har förhoppningar på den nya amerikanska kongressen. I ett inlägg på X vädjar han till dem. ” Det kommer att knäcka honom och hans taktik ”, skriver han om Putin.",
+      "link": "https://www.expressen.se/nyheter/varlden/zelenskyjs-vadjan-till-usa-putin-ar-radd/",
+      "guid": "https://www.expressen.se/nyheter/varlden/zelenskyjs-vadjan-till-usa-putin-ar-radd/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796589598000
+    },
+    {
+      "title": "Mystiskt mullvadsfolk härjar i New Yorks kloaker",
+      "description": "De har misstänkts för att planera en attack mot Benjamin Netanyahu. Man kanske rör det sig om något betydligt enklare. Nu kommer nya uppgifter om det mystiska ”mullvadsfolket” i New Yorks kloaksystem.",
+      "link": "https://www.expressen.se/nyheter/varlden/mystiskt-mullvadsfolk-harjar-i-new-yorks-kloaker/",
+      "guid": "https://www.expressen.se/nyheter/varlden/mystiskt-mullvadsfolk-harjar-i-new-yorks-kloaker/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796588671000
+    },
+    {
+      "title": "Så här såg det ut på presidentparets bjudning för veteraner och lottor",
+      "description": "Finlands krigsveteraner, lottor och andra representanter från krigsgenerationerna firade självständigheten på presidentens slott tidigare i veckan.",
+      "link": "https://yle.fi/a/7-10109889?origin=rss",
+      "guid": "https://yle.fi/a/7-10109889",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796588500000
+    },
+    {
+      "title": "Elisabeth Thand Ringqvist (C) bryter tystnaden efter kritiken",
+      "description": "Elisabeth Thand Ringqvist påstod i ”Nyhetsmorgon” att det pågick budgetförhandlingar med alla oppositionspartier i helgen. Men S, V, MP och SD förnekade det. Nu bryter C-ledaren tystnaden.",
+      "link": "https://www.expressen.se/nyheter/politik/elisabeth-thand-ringqvist-c-bryter-tystnaden-efter-kritiken/",
+      "guid": "https://www.expressen.se/nyheter/politik/elisabeth-thand-ringqvist-c-bryter-tystnaden-efter-kritiken/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796587854000
+    },
+    {
+      "title": "Ute och går – då försvinner trottoaren",
+      "description": "Ute och går – då sker det osannolika",
+      "link": "https://www.expressen.se/tv/nyheter/sekunder-senare-forsvinner-alla",
+      "guid": "https://www.expressen.se/tv/nyheter/sekunder-senare-forsvinner-alla",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796586198000
+    },
+    {
+      "title": "Amerikanskt regeringsplan i Moskva",
+      "description": "Inga officiella möten har kommunicerats",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=b19dcb00-ce38-40b9-9320-93b6ed368b6e",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b19dcb00-ce38-40b9-9320-93b6ed368b6e",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796586129000
+    },
+    {
+      "title": "Eisenkot: Israel får en minoritetsregering",
+      "description": "Den förenande faktorn antas vara att Gadi Eisenkot inte är Benjamin Netanyahu.",
+      "link": "https://yle.fi/a/7-10109985?origin=rss",
+      "guid": "https://yle.fi/a/7-10109985",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796585682000
+    },
+    {
+      "title": "Krabbhanar lockar honor med jätteklo – eller en total bluff",
+      "description": "En vinkarkrabbhane förlorar sin mandom om den tappar sin välvuxna klo under sin vinkande dans. Men de otursdrabbade hanarna har utvecklat ett knep som lurar honorna. Men vinkarkrabban är långt ifrån ensam som art om att besitta färdigheter på dansgolvet.",
+      "link": "https://illvet.se/djur/parning/krabbhanar-lockar-honor-med-jatteklo-eller-en-total-bluff",
+      "guid": "https://illvet.se/djur/parning/krabbhanar-lockar-honor-med-jatteklo-eller-en-total-bluff",
+      "image": "",
+      "source": "Illustrerad Vetenskap",
+      "sourceKey": "https://illvet.se/feed/rss",
+      "timestamp": 1796585423000
+    },
+    {
+      "title": "Alices pappa föll mot sin död: ”Inga svar”",
+      "description": "Dylan putsade fönster på sjuvåningshus – lossnade",
+      "link": "https://www.expressen.se/tv/nyheter/alices-pappa-foll-mot-sin-dod-inga-svar",
+      "guid": "https://www.expressen.se/tv/nyheter/alices-pappa-foll-mot-sin-dod-inga-svar",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796583416000
+    },
+    {
+      "title": "Stjärnbagaren bränner 20 000 på saffran – sågar lussekatter",
+      "description": "Daniel Lindeberg bränner 20 000 kronor på saffran på en månad – men hatar lussekatter. Här avslöjar han knepen för saftigare bullar – och sågar samtidigt mormors recept. – Fullkomlig idioti!",
+      "link": "https://www.mitti.se/stockholm/nacka/stjarnbagaren-branner-20-000-pa-saffran-sagar-lussekatter/",
+      "guid": "fbb9f88d-0d39-4a81-9bc8-7d09e4a9681d",
+      "image": "https://static.bonniernews.se/ba/7c13d805-88f9-4229-9613-08763267fce2.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1796582040000
+    },
+    {
+      "title": "Demenshån mot Trump – efter märkliga orden i talet",
+      "description": "Ett klipp från Donald Trumps tal vid en konferens i fredags har blivit viralt. Orsaken: Presidenten verkar ha glömt bort att mellanårsvalet redan ägt rum. Nu hånas 80-åringen i sociala medier. ”Ta Trump till en läkare”, skriver demokraten Ted Lieu på plattformen X.",
+      "link": "https://www.expressen.se/nyheter/varlden/demenshan-mot-trump-efter-markliga-orden-i-talet/",
+      "guid": "https://www.expressen.se/nyheter/varlden/demenshan-mot-trump-efter-markliga-orden-i-talet/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796581913000
+    },
+    {
+      "title": "Nytt utbrott av skabb på Chalmers: ”Väldigt konstigt”",
+      "description": "I somras brottades Chalmers med ett utbrott av skabb. Nu har ett nytt fall upptäckts. Men hur hudsjukdomen kan spridas förbryllar både högskolan och experter. – Det låter väldigt konstigt, säger hudläkaren Petra Verga Kan.",
+      "link": "https://www.expressen.se/nyheter/sverige/nytt-utbrott-av-skabb-pa-chalmers-valdigt-konstigt/",
+      "guid": "https://www.expressen.se/nyheter/sverige/nytt-utbrott-av-skabb-pa-chalmers-valdigt-konstigt/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796580081000
+    },
+    {
+      "title": "Sydeuropeisk prägel på gruppen – här är Finlands motståndare i EM-kvalet",
+      "description": "Italien, Bosnien-Hercegovina, Albanien och Andorra. Det är Finlands kvalmotståndare i jakten på EM-spel 2028.",
+      "link": "https://yle.fi/a/7-10109755?origin=rss",
+      "guid": "https://yle.fi/a/7-10109755",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796579395000
+    },
+    {
+      "title": "Säkerhetsexperten: ”Får helt enkelt inte ske”",
+      "description": "En man greps enligt uppgifter till SVT efter att ha tagit sig in hemma hos utrikesminister Ebba Busch. – Det här får helt enkelt inte ske, säger säkerhetsexperten Jörgen Holmlund.",
+      "link": "https://www.expressen.se/nyheter/sverige/sakerhetsexperten--far-helt-enkelt-inte-ske/",
+      "guid": "https://www.expressen.se/nyheter/sverige/sakerhetsexperten--far-helt-enkelt-inte-ske/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796577826000
+    },
+    {
+      "title": "WHO varnar: Våldet i Kongo kan göra ebolautbrottet omöjligt att stoppa",
+      "description": "Striderna mellan regeringsarmén och rebellgrupper gör det allt svårare att stoppa smittspridningen.",
+      "link": "https://yle.fi/a/7-10109980?origin=rss",
+      "guid": "https://yle.fi/a/7-10109980",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796575103000
+    },
+    {
+      "title": "Slottsbalen avslutades med dans och mingel – se bilder på årets outfits",
+      "description": "Finland firade 109-årsdag med självständighetsbal på Presidentens slott.",
+      "link": "https://yle.fi/a/7-10109888?origin=rss",
+      "guid": "https://yle.fi/a/7-10109888",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796574840000
+    },
+    {
+      "title": "Jazztalangen Hannibal krigar med klarinetten – varje dag",
+      "description": "För bara några år sedan skulle han bli civilingenjör. Nu räknas Kallhällssonen Hannibal Jarrah, 23, som en av landets mest lovande jazzmusiker – med ett instrument som få vågar ge sig på. – Det är ett krig varje dag.",
+      "link": "https://www.mitti.se/stockholm/jarfalla/jazztalangen-hannibal-krigar-med-klarinetten-varje-dag/",
+      "guid": "f9ede98b-9469-497c-b225-f0cd7697748d",
+      "image": "https://static.bonniernews.se/ba/6f1d7247-0999-4301-85cf-ef8f230e70cd.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1796574540000
+    },
+    {
+      "title": "Så här fortsätter Europaspelet för BK-46 – slovenskt motstånd väntar till näst",
+      "description": "BK-46 har besegrat estniskt och serbiskt motstånd under årets upplaga av Europacupen. Nästa utmaning är slovensk.",
+      "link": "https://yle.fi/a/7-10109979?origin=rss",
+      "guid": "https://yle.fi/a/7-10109979",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796574241000
+    },
+    {
+      "title": "Andreas Malm om deportationen: ”Förstår inte”",
+      "description": "Forskaren och aktivisten Andreas Malm var i Paris för att föreläsa. Då greps han av polis. Nu har han deporterats och förbjuds att åka tillbaka. – Jag förstår inte varför jag anses vara så farlig, säger han till DN.",
+      "link": "https://www.expressen.se/nyheter/sverige/andreas-malm-om-deportationen-forstar-inte/",
+      "guid": "https://www.expressen.se/nyheter/sverige/andreas-malm-om-deportationen-forstar-inte/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796574143000
+    },
+    {
+      "title": "Tomteinvasion – tar över hela staden",
+      "description": "Tusentals springande tomtar invaderade stan",
+      "link": "https://www.expressen.se/tv/nyheter/tomteinvasionen-tusentals-sprang-i-stockholm-varmt",
+      "guid": "https://www.expressen.se/tv/nyheter/tomteinvasionen-tusentals-sprang-i-stockholm-varmt",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796573454000
+    },
+    {
+      "title": "Har det blivit svårare att dejta och träffa någon i dag?",
+      "description": "Helgens fråga En ny genomgång från The Economist visar att människor i hela den rika världen har betydligt mindre sex än för bara ett par decennier sedan. En av teorierna är att det oändliga utbudet av underhållning på kvällarna helt enkelt konkurrerar ut intimiteten – Netflix and chill har blivit mer Netflix och mindre chill helt enkelt. Enligt artikeln är det framför allt unga vuxna som driver på den så kallade sexrecessionen. Forskare pekar på att vi dricker mindre alkohol, umgås mindre spontant ute på stan och att dejtingappar ironiskt nog gör det svårare att hitta rätt eftersom folk filtrerar bort varandra på minsta detalj. Läs vidare och kommentera: https://feber.se/har-det-blivit-svarare-att-dejta-och-traffa-nagon-i-dag/500484/ Läs mer om The Economist , dejtingapp , sexrecession , Netflix , dejting , sex , Dejtingappar",
+      "link": "https://feber.se/har-det-blivit-svarare-att-dejta-och-traffa-nagon-i-dag/500484/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/har-det-blivit-svarare-att-dejta-och-traffa-nagon-i-dag/500484/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1796572800000
+    },
+    {
+      "title": "Sara Wimmercranz opererade sin mage efter barnen",
+      "description": "Efter fyra barn fick tech-entreprenören, tv-profilen och fyrabarnsmamman Sara Wimmercranz nog. Nu berättar hon om smärtan, operationerna och varför kvinnor inte längre ska acceptera att bara stå ut. – Ska jag leva fyrtio år till och ha ont hela livet?",
+      "link": "https://www.expressen.se/nyheter/sverige/sara-wimmercranz-opererade-sin-mage-efter-barnen/",
+      "guid": "https://www.expressen.se/nyheter/sverige/sara-wimmercranz-opererade-sin-mage-efter-barnen/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796572800000
+    },
+    {
+      "title": "Dramaten söker kärlekspar bland publiken",
+      "description": "Två personer ur publiken får spela det förälskade paret när Roy Anderssons klassiker En kärlekshistoria sätts upp på Dramaten.",
+      "link": "https://www.mitti.se/kultur-krog-noje/dramaten-soker-karlekspar-bland-publiken/",
+      "guid": "b0e4fb27-4771-5576-9f32-7f00c690bd5e",
+      "image": "https://static.bonniernews.se/ba/afa31fef-8869-4e11-bce7-f0871bc8e9eb.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1796572800000
+    },
+    {
+      "title": "Fest på slottet 2026 – chatta med oss på svenska!",
+      "description": "Silja Sahlgren-Fodstad håller dig sällskap i chatten. Janne Grönroos är på plats på slottet och ställer frågor ur chatten till gäster och till presidenten.",
+      "link": "https://yle.fi/a/7-10109115?origin=rss",
+      "guid": "https://yle.fi/a/7-10109115",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796572204000
+    },
+    {
+      "title": "Sista tävlingen sammanfattade hela året – bilen höll inte ihop då Valtteri Bottas tvingades bryta i säsongsavslutningen",
+      "description": "Ett motigt år är nu över för Valtteri Bottas. Finländaren tvingades bryta i Abu Dhabi – precis som han gjort i nästan hälften av säsongens tävlingar.",
+      "link": "https://yle.fi/a/7-10109978?origin=rss",
+      "guid": "https://yle.fi/a/7-10109978",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796572201000
+    },
+    {
+      "title": "Indien storsatsar: 230 nya stridsflygplan och fler hangarfartyg",
+      "description": "Den geopolitiska osäkerheten byggs på när även Indien satsar på en massiv utbyggnad av sin krigsmakt, bland annat via 230 nya stridsflygplan. Den indiska flottan ska byggas ut markant. Målet är en flotta med 230 fartyg och cirka 500 flygplan. Amiral Krishna Swaminathan, biträdande chef för flottstaben, förklarar att satsningen på landets krigsmakt även inkluderar […]",
+      "link": "https://www.dagensps.se/varlden/indien-storsatsar-230-nya-stridsflygplan-och-fler-hangarfartyg/",
+      "guid": "https://www.dagensps.se/?p=1700048",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/sdl8b8tzmtmxae-nh-300x300.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1796569260000
+    },
+    {
+      "title": "Självständighetsdagen blir en fest där också Vasas nyinflyttade känner sig hemma",
+      "description": "Program utan språkgränser gör självständighetsfirandet till mötesplats för alla Vasabor. Nagarjuna Kasula vill hjälpa sina barn integreras genom festligheterna.",
+      "link": "https://yle.fi/a/7-10109974?origin=rss",
+      "guid": "https://yle.fi/a/7-10109974",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796569252000
+    },
+    {
+      "title": "Vought Rising har premiär den 3 mars",
+      "description": "Och här är en ny trailer Här har vi en ny trailer för den kommande serien Vought Rising, som är en spinoff-serie till den brutala superhjälteserien The Boys. Som bekant utspelar sig serien långt före The Boys och tar oss tillbaka till rötterna för det korrupta företaget Vought International. I huvudrollerna repriserar Jensen Ackles och Aya Cash sina roller som Soldier Boy samt Stormfront. Vought Rising har premiär på Prime Video den 3 mars och avsnitten kommer att släppas veckovis. Läs vidare och kommentera: https://feber.se/film/vought-rising-har-premiar-den-3-mars/500485/ Läs mer om Vought Rising , The Boys , Jensen Ackles , Aya Cash , Amazon Prime Video , Vought International",
+      "link": "https://feber.se/film/vought-rising-har-premiar-den-3-mars/500485/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/film/vought-rising-har-premiar-den-3-mars/500485/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1796569200000
+    },
+    {
+      "title": "Fullspäckad luciahelg på Fanfaren",
+      "description": "11–13 december arrangeras Farstas lilla kulturhelg på kulturhuset Fanfaren – med allt från rutinerade sångare till besök av Lucia.",
+      "link": "https://www.mitti.se/stockholm/farsta/fullspackad-luciahelg-pa-fanfaren/",
+      "guid": "4c05a1f2-0969-5b12-ad66-d0f1dc231131",
+      "image": "https://static.bonniernews.se/ba/b157d807-ca82-4c3d-864b-3ff779e54fa3.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1796569200000
+    },
+    {
+      "title": "Det finns bevis för att fermenterad mjölk användes i ritualer vid danska gånggrifter",
+      "description": "Två forskare har skapat kopior av 5 000 år gamla lerkärl för att lösa gåtan om vad danska stenåldersmänniskor kan ha haft i sina kärl vid begravningar.",
+      "link": "https://varldenshistoria.se/stenalder/det-finns-bevis-for-att-fermenterad-mjolk-anvandes-i-ritualer-vid-danska-ganggrifter/",
+      "guid": "60be8dae-1955-4150-81b6-84c10ace05fc",
+      "image": "https://static.bonniernews.se/ba/70ffbc68-9ead-489e-8080-6e79066f10d2.jpeg?width=600",
+      "source": "Världens Historia",
+      "sourceKey": "https://varldenshistoria.se/feed/rss",
+      "timestamp": 1796569200000
+    },
+    {
+      "title": "Adlercreutz, Rydman och ärkebiskopen i gräl på sociala medier",
+      "description": "Vårdministern Wille Rydman tycker inte att ärkebiskopen ska lägga sig i politiken. Det får han visst göra, konstaterar kyrkominister Anders Adlercreutz.",
+      "link": "https://yle.fi/a/7-10109973?origin=rss",
+      "guid": "https://yle.fi/a/7-10109973",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796568830000
+    },
+    {
+      "title": "Tommy Karf och den norska hyresvärden har koppling till samma bibelskola",
+      "description": "Pappan i familjen Karf träffade rektorn för norsk bibelskola vid en konferens i Vasa redan för 22 år sedan.",
+      "link": "https://yle.fi/a/7-10109972?origin=rss",
+      "guid": "https://yle.fi/a/7-10109972",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796568670000
+    },
+    {
+      "title": "Finland hade stor stafettskräll på gaffeln – chansen till pallplats rök efter Otto Invenius fyra missar i sista skyttet",
+      "description": "Trots ett tidigt fall hotade Finland om pallen ännu i det sista skyttet av stafetten i Hochfilzen. Dröm och mardröm på samma gång, säger Otto Invenius om det ödesdigra slutet.",
       "link": "https://yle.fi/a/7-10109976?origin=rss",
       "guid": "https://yle.fi/a/7-10109976",
       "image": "",
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1796568248000
-    },
-    {
-      "title": "Man gripen – tog sig in hos Ebba Busch",
-      "description": "En man har gripits efter att ha tagit sig in hemma hos utrikesministern Ebba Busch, rapporterar SVT med hänvisning till källor. – Personen släpptes efter beslut av åklagare, säger Stefan Larsson, presstalesperson vid polisen.",
-      "link": "https://www.expressen.se/nyheter/sverige/man-gripen-tog-sig-in-hos-ebba-busch/",
-      "guid": "https://www.expressen.se/nyheter/sverige/man-gripen-tog-sig-in-hos-ebba-busch/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796568220000
-    },
-    {
-      "title": "Avslöjar Trumps guldkupp",
-      "description": "Smygs ombord på presidentflyget efter tre spadtag",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/avslojar-trumps-guldkupp",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/avslojar-trumps-guldkupp",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796567384000
-    },
-    {
-      "title": "Värmefilten började brinna – Felicia, 25: ”Panik”",
-      "description": "Laddare som börjar brinna och powerbanks som exploderar. Nu vill Felicia Hallgrén, 25, varna för en trendande pryl. – Det kom lågor från den, berättar hon.",
-      "link": "https://www.expressen.se/nyheter/varmefilten-borjade-brinna-felicia-25-panik/",
-      "guid": "https://www.expressen.se/nyheter/varmefilten-borjade-brinna-felicia-25-panik/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796566842000
     },
     {
       "title": "Putin-fabrik värvar afrikanska kvinnor: 41 000 sängar byggs",
@@ -104,16 +514,6 @@
       "timestamp": 1796565417000
     },
     {
-      "title": "Pojke skadad i motocrossolycka",
-      "description": "Olycka på motocrossbana",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=a8a75230-dc9e-4911-b2c7-49c1c16fc24f",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=a8a75230-dc9e-4911-b2c7-49c1c16fc24f",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796565314000
-    },
-    {
       "title": "Snabbladdarna stod lediga 92 procent av tiden – stödet pausas",
       "description": "Klimatklivet ger just nu inget stöd till nya publika snabbladdare. Utbyggnaden har enligt Energimyndigheten hunnit något före elbilarna, och under fyra veckor i januari och februari användes snabbladdarna i snitt bara 8 procent av tiden. I Klimatklivets utlysning mellan 19 oktober och 6 november gick det bara att söka stöd för publika laddare på 10 […]",
       "link": "https://www.dagensps.se/motor/snabbladdarna-stod-lediga-92-procent-av-tiden-stodet-pausas/",
@@ -152,16 +552,6 @@
       "source": "Dagens PS",
       "sourceKey": "https://www.dagensps.se/feed",
       "timestamp": 1796562836000
-    },
-    {
-      "title": "Familjen Karf höll sig gömda i 2,5 år – avslöjades efter googling",
-      "description": "I 2,5 år höll sig den finska åttabarnsfamiljen Karf gömda. I veckan greps de efter en polisinsats tio mil norr om Oslo. Till slut var det en sökning på Google som ledde fram till gripandet av föräldrarna, rapporterar Dagbladet .",
-      "link": "https://www.expressen.se/nyheter/varlden/familjen-karf-holl-sig-gomda-i-25-ar-avslojades-efter-googling/",
-      "guid": "https://www.expressen.se/nyheter/varlden/familjen-karf-holl-sig-gomda-i-25-ar-avslojades-efter-googling/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796562658000
     },
     {
       "title": "Air France-KLM blir Aravel Group",
@@ -224,16 +614,6 @@
       "timestamp": 1796560314000
     },
     {
-      "title": "Förvirring kring budgeten: ”Väldigt underlig process”",
-      "description": "Den nya regeringen är överens om en budget. Men vad den innehåller – och vilka som kommer rösta för den – är oklart. – Hela den här processen har varit väldigt underlig, säger SR:s politiska kommentator Helena Gissén i en analys.",
-      "link": "https://www.expressen.se/nyheter/politik/forvirring-kring-budgeten-valdigt-underlig-process/",
-      "guid": "https://www.expressen.se/nyheter/politik/forvirring-kring-budgeten-valdigt-underlig-process/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796559813000
-    },
-    {
       "title": "Svenska banker måste själva skydda sig mot AI-attacker",
       "description": "Jamie Dimon, vd för JPMorgan, jämförde användandet av avancerade AI-modeller för cyberförsvar med att köpa brandsläckare av pyromaner. I Sverige säger Finansinspektionen att de finansiella företagen själva ansvarar för att klara hoten. Bland bankerna växer irritationen över vad det kostar att skydda världens finanssystem mot cyberangrepp, skriver Financial Times. Chefer på två andra storbanker klagade […]",
       "link": "https://www.dagensps.se/foretag/svenska-banker-maste-sjalva-skydda-sig-mot-ai-attacker/",
@@ -294,16 +674,6 @@
       "timestamp": 1796558400000
     },
     {
-      "title": "Åtalet: Rattfull Centerpolitiker kraschade in i flickas epa",
-      "description": "En Centerpolitiker i norra Sverige körde hem från en krogkväll – med 1,47 promille alkohol i blodet. Färden slutade med att han kraschade in i en epa som kördes av en 16-årig flicka.",
-      "link": "https://www.expressen.se/nyheter/sverige/atalet-rattfull-centerpolitiker-kraschade-in-i-flickas-epa/",
-      "guid": "https://www.expressen.se/nyheter/sverige/atalet-rattfull-centerpolitiker-kraschade-in-i-flickas-epa/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796558284000
-    },
-    {
       "title": "Kommunen vann tvist: Bolag får betala 3,7 miljoner",
       "description": "Umeå kommun sålde en fastighet till ett bolag som skulle driva verksamhet men i stället hyrde ut. Nu straffas bolaget med 3,7 miljoner. Fastighetsbolaget bakom Northbike köpte 2023 en fastighet av Umeå kommun. Köpet var för att Northbike skulle driva verksamhet i fastigheten, men man flyttade aldrig in.I stället hyrde man ut lokalerna till två […]",
       "link": "https://www.dagensps.se/foretag/kommunen-vann-tvist-bolag-far-betala-37-miljoner/",
@@ -312,16 +682,6 @@
       "source": "Dagens PS",
       "sourceKey": "https://www.dagensps.se/feed",
       "timestamp": 1796558248000
-    },
-    {
-      "title": "Nvidiahärvan når ända in i din egen plånbok – 9 000 kronor var",
-      "description": "KRÖNIKA: Följ pengarna, säger den anonyma källan i Watergatefilmen Alla presidentens män. Gör man det i härvan kring Nvidia och bolagets grundare Jensen Huang leder spåret via Vita huset och presidentens egen aktiedepå ända in i den svenska premiepensionen, där spararna i AP7 har omkring 9 000 kronor var i bolaget. Härvan blev offentlig den […]",
-      "link": "https://www.dagensps.se/bors-finans/nvidiaharvan-nar-anda-in-i-din-egen-planbok-9-000-kronor-var/",
-      "guid": "https://www.dagensps.se/?p=1699989",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/skarmavbild-2026-12-06-kl-124344.png",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1796558128000
     },
     {
       "title": "Johaug fick kramp i Valencias maraton och klarade inte OS-kvalgränsen: ”Det gick helt enkelt inte”",
@@ -334,26 +694,6 @@
       "timestamp": 1796557140000
     },
     {
-      "title": "Hyllas efter oväntade draget mitt i flygturen",
-      "description": "Sofia: ”Såg fundersamma ut när vi började”",
-      "link": "https://www.expressen.se/tv/nyheter/sverige/svenska-ganget-hyllas-efter-ovantade-draget-i-luften",
-      "guid": "https://www.expressen.se/tv/nyheter/sverige/svenska-ganget-hyllas-efter-ovantade-draget-i-luften",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796556929000
-    },
-    {
-      "title": "Putins julgransattack",
-      "description": "Zelenskyj rasar efter bilderna: ”Vidrigt och brutalt”",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/ilskan-efter-putins-attack",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/ilskan-efter-putins-attack",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796556755000
-    },
-    {
       "title": "När Karin Collins flyttade tillbaka hem såg hon enorm potential i sitt Hangö",
       "description": "Karin Collins är nominerad till Svenska Yles litteraturpris för romanen Bruno.",
       "link": "https://yle.fi/a/7-10109610?origin=rss",
@@ -364,38 +704,8 @@
       "timestamp": 1796556302000
     },
     {
-      "title": "Döms för miljonstöld mot Svenska kyrkan i New York",
-      "description": "Svenska mannen jobbade i kyrkans kafé i New York",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=97c01a0b-1b78-4b5f-90af-0ac8695b22c8",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=97c01a0b-1b78-4b5f-90af-0ac8695b22c8",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796555885000
-    },
-    {
-      "title": "De vinner på AI: Nu vill alla ha erfarna medarbetare",
-      "description": "Antalet platsannonser för seniorer har ökat med 18 procent i USA det senaste året. Erfarna är vinnare i AI-ekonomin. Antalet platsannonser för seniora roller har ökat med 18 procent det senaste året i USA. Det sker mitt i en avsvalnande amerikansk arbetsmarknad, som framför allt slår mot de yngre. Det som driver på jakten på […]",
-      "link": "https://www.dagensps.se/privatekonomi/de-vinner-pa-ai-nu-vill-alla-ha-erfarna-medarbetare/",
-      "guid": "https://www.dagensps.se/?p=1699974",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/sdlek0ud28bc1e-nh-300x300.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1796555633000
-    },
-    {
-      "title": "Olkiluoto 3 startas igen",
-      "description": "",
-      "link": "https://yle.fi/a/7-10109970?origin=rss",
-      "guid": "https://yle.fi/a/7-10109970",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796555422000
-    },
-    {
       "title": "Tekken och Nike släpper King-kollektion",
-      "description": "Ge mig nu! Brottaren King från Tekken-spelen får nu en egen kollektion från Nike, både i spelet och på riktigt. Kollektionen består bland annat av två par Air Max 1 som bygger på två olika versioner av mannen med jaguarmasken: en från Tekken 3 och en från Tekken 8. Tekken 3-paret heter Air Max 1 Low Poly och går i grått, blått och rött. Designen har en kantig lågpolygonstil för att matcha King såg ut i den gamla 32-bitarstiden. Tekken 8-paret går i blått och gult. Båda har kattdjursmönster på sig och på sulan sitter stora tassavtryck. Kollektionen innehåller också en Nike Tech-jacka med matchande byxor och två t-shirts samt en balaklava. I Tekken 8 kommer kollektionen som en del av Tekken Fight Pass Round 12. Där kan King, Kazuya, Jin och de andra figurerna klä sig i Nike-kläder. Det kommer även att släppas en Nike-inspirerad bana som heter ARENA. Kläderna släpps den 18 december via Nikes app SNKRS. Skorna kostar 160 dollar USD. Tekken 8-paret kommer bara att säljas i vissa atmos-butiker i Asien, och något säkert släppdatum finns inte än. Läs vidare och kommentera: https://tjock.se/garderoben/tekken-och-nike-slapper-king-kollektion/500479/ Läs mer om Nike , Nike Air Max 1 , Tekken , Tekken 8 , King , SNKRS",
+      "description": "Ge mig nu! Brottaren King från Tekken-spelen får nu en egen kollektion från Nike, både i spelet och på riktigt. Kollektionen består bland annat av två par Air Max 1 som bygger på två olika versioner av mannen med jaguarmasken: en från Tekken 3 och en från Tekken 8. Tekken 3-paret heter Air Max 1 Low Poly och går i grått, blått och rött. Designen har en kantig lågpolygonstil för att matcha King såg ut i den gamla 32-bitarstiden. Tekken 8-paret går i blått och gult. Båda har kattdjursmönster på sig och på sulan sitter stora tassavtryck. Kollektionen innehåller också en Nike Tech-jacka med matchande byxor och två t-shirts samt en balaklava. I Tekken 8 kommer kollektionen som en del av Tekken Fight Pass Round 12. Där kan King, Kazuya, Jin och de andra figurerna klä sig i Nike-kläder. Det kommer även att släppas en Nike-inspirerad bana som heter ARENA. Skorna kostar 160 dollar och släpps den 18 december via Nikes app SNKRS. Resten av kollektionen släpps också den 18 december och dess priser kan hittas via länken nedan. Läs vidare och kommentera: https://tjock.se/garderoben/tekken-och-nike-slapper-king-kollektion/500479/ Läs mer om Nike , Nike Air Max 1 , Tekken , Tekken 8 , King , SNKRS",
       "link": "https://tjock.se/garderoben/tekken-och-nike-slapper-king-kollektion/500479/?utm_source=rss&utm_medium=feed",
       "guid": "https://tjock.se/garderoben/tekken-och-nike-slapper-king-kollektion/500479/?utm_source=rss&utm_medium=feed",
       "image": "",
@@ -412,36 +722,6 @@
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1796554800000
-    },
-    {
-      "title": "Dömdes efter springnotan i Malmö – har flytt fängelset",
-      "description": "En 45-årig man åkte fast för den enorma springnotan i Malmö för några år sedan. Nu har han dömts för nya bedrägerier – och hamnat i fängelse i Norge. Men för tre veckor sedan rymde han, skriver Sydsvenskan.",
-      "link": "https://www.expressen.se/nyheter/sverige/domdes-efter-springnotan-i-malmo-har-flytt-fangelset/",
-      "guid": "https://www.expressen.se/nyheter/sverige/domdes-efter-springnotan-i-malmo-har-flytt-fangelset/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796554090000
-    },
-    {
-      "title": "Klæbo är alla tiders världscupåkare – tog historisk seger i skiathlon i Trondheim",
-      "description": "Han gick miste om den i sprinten, men i söndagens skiathlon tog Johannes Høsflot Klæbo den 115:e segern i världscupen. Med den passerade han Marit Bjørgen.",
-      "link": "https://yle.fi/a/7-10109960?origin=rss",
-      "guid": "https://yle.fi/a/7-10109960",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796552831000
-    },
-    {
-      "title": "17- och 18-åring dog i bilkrasch – föraren misstänks för flera brott",
-      "description": "Föraren överlevde. Han misstänks nu för två fall av grovt dödsvållande.",
-      "link": "https://yle.fi/a/7-10109967?origin=rss",
-      "guid": "https://yle.fi/a/7-10109967",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796552566000
     },
     {
       "title": "Studenter får husrum i Fruängen",
@@ -472,36 +752,6 @@
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1796551200000
-    },
-    {
-      "title": "Över 2 000 tomtar intar centrala Stockholm",
-      "description": "Rädd för tomten? Då ska du undvika Stockholms innerstad i dag. Där kommer nämligen över 2 000 personer springa lopp – utklädda till jultomtar.",
-      "link": "https://www.expressen.se/nyheter/sverige/over-2-000-tomtar-intar-centrala-stockholm/",
-      "guid": "https://www.expressen.se/nyheter/sverige/over-2-000-tomtar-intar-centrala-stockholm/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796549997000
-    },
-    {
-      "title": "CIA-chefen: Ryska rekryter dör efter 20 minuter",
-      "description": "I vår kan Putin tvingas fredsförhandla på allvar, om de ryska krigsframgångarna fortsätter att utebli. Men först väntar en svår vinter, bedömer CIA-chefen John Ratcliffe. – Putin har i princip lovat att det här är vintern då ukrainarna kommer att falla, säger han, som beräknar att Ryssland nu förlorar soldater i en häpnadsväckande takt.",
-      "link": "https://www.expressen.se/nyheter/varlden/cia-chefen-ryska-rekryter-dor-efter-20-minuter/",
-      "guid": "https://www.expressen.se/nyheter/varlden/cia-chefen-ryska-rekryter-dor-efter-20-minuter/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796548701000
-    },
-    {
-      "title": "Analys: Finland kan inte mumla om missade målchanser när spelarna inte är tillräckligt bra",
-      "description": "Inga mål, inget VM, ett Finland som inte har närmat sig Europas elit. Nu måste respekten för damlandslaget vara så stor att Bollförbundet gör en ordentlig analys.",
-      "link": "https://yle.fi/a/7-10109966?origin=rss",
-      "guid": "https://yle.fi/a/7-10109966",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796548479000
     },
     {
       "title": "Forskare följde vilda apor i fem år – gjorde ett uppseendeväckande fynd om de små djuren",
@@ -544,46 +794,6 @@
       "timestamp": 1796547600000
     },
     {
-      "title": "Direkt: Finlands innebandyherrar övar på målskyttet mot Norge",
-      "description": "Finland fortsätter VM på hemmaplan med match mot Norge. Även det här en match som Finland ska vinna.",
-      "link": "https://yle.fi/a/7-10109963?origin=rss",
-      "guid": "https://yle.fi/a/7-10109963",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796546961000
-    },
-    {
-      "title": "Trumps förvirring",
-      "description": "Bisarra orden – förtränger att det ägt rum",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/trumps-forvirring-glommer-bort-att-valet-agt-rum",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/trumps-forvirring-glommer-bort-att-valet-agt-rum",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796545891000
-    },
-    {
-      "title": "Pojkarnas ord om förnedringen på Sigtunaskolan",
-      "description": "Slag med golfklubbeskaft och metallskohorn. I polisförhör berättar de utsatta pojkarna på Sigtunaskolan om höstnatten då våldet och förnedringen kulminerade – och de slutligen fick nog. – Vi skulle inte överleva ett år till, det var grovt på riktigt, säger en av dem.",
-      "link": "https://www.expressen.se/nyheter/sverige/pojkarnas-ord-om-fornedringen-pa-sigtunaskolan/",
-      "guid": "https://www.expressen.se/nyheter/sverige/pojkarnas-ord-om-fornedringen-pa-sigtunaskolan/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796545241000
-    },
-    {
-      "title": "Nidal Hasan avrättad: ”Undrade om han faktiskt sköts”",
-      "description": "Inga sista ord och ingen sista måltid. Däremot ville han behålla sitt skägg. Exmilitären Nidal Hasan avrättades på lördagen inför en grupp med anhöriga till de 13 personer han sköt ihjäl för 17 år sedan. – Det gick ganska fort, säger en av journalisterna på plats.",
-      "link": "https://www.expressen.se/nyheter/varlden/nidal-hasan-avrattad-undrade-om-han-faktiskt-skots/",
-      "guid": "https://www.expressen.se/nyheter/varlden/nidal-hasan-avrattad-undrade-om-han-faktiskt-skots/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796544430000
-    },
-    {
       "title": "Sans AI är ett typsnitt som inte kan läsas av AI",
       "description": "Ännu i alla fall Det här med att AI-modeller dammsuger nätet på texter kan vara rätt frustrerande för folk som inte vill att deras grejer ska bli en del av AI-kupan. I ett försök att kontra detta har typsnittet Sans AI, som har utvecklats av australiska RMIT, lanserats. Tanken är att detta typsnitt ska fungera som en digital sköld för skribenter då typsnittet för en mänsklig läsare ser helt normalt ut, men för en AI-bot som försöker skrapa materialet förvandlas innehållet till en obegriplig röra av tecken. Detta beror på att varje bokstav är kopplad till en hemlig kod som bara kan tolkas rätt i originaldokumentet. Designmässigt påminner typsnittet om den klassiska skrivmaskinsstilen Courier, men det återstår väl att se hur lång tid det tar innan AI har knäckt denna nöt och folk får försöka hitta ett nytt, för AI, oläsbart typsnitt igen. Läs vidare och kommentera: https://feber.se/samhalle/sans-ai-ar-ett-typsnitt-som-inte-kan-lasas-av-ai/500477/ Läs mer om Sans AI , RMIT , typsnitt , Courier",
       "link": "https://feber.se/samhalle/sans-ai-ar-ett-typsnitt-som-inte-kan-lasas-av-ai/500477/?utm_source=rss&utm_medium=feed",
@@ -604,16 +814,6 @@
       "timestamp": 1796544000000
     },
     {
-      "title": "Misstänkt farligt föremål säkrat i Märsta",
-      "description": "En stor polisinsats har pågått i Märsta under natten efter att ett misstänkt farligt föremål hittades utomhus. Polisen har nu säkrat föremålet.",
-      "link": "https://www.expressen.se/nyheter/krim/misstankt-farligt-foremal-sakrat-i-marsta/",
-      "guid": "https://www.expressen.se/nyheter/krim/misstankt-farligt-foremal-sakrat-i-marsta/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796543095000
-    },
-    {
       "title": "The same physics that holds matter together could be driving the universe apart",
       "description": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the same fundamental physics that holds atomic nuclei together.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
@@ -624,16 +824,6 @@
       "timestamp": 1796542475000
     },
     {
-      "title": "Finlandssvenska nazistsympatisörer ville ha ett tvåspråkigt Finland",
-      "description": "De övertygade finlandssvenska nazisterna var en liten grupp som aldrig fick något stort politiskt genomslag. Anton Weckman granskar dem i sin forskning.",
-      "link": "https://yle.fi/a/7-10109801?origin=rss",
-      "guid": "https://yle.fi/a/7-10109801",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796542214000
-    },
-    {
       "title": "70 glada amatörer öppnar krog tillsammans",
       "description": "Med målet att få folk att lämna hemmet och scrollandet har över 70 entusiaster gått samman på Södermalm. Snart slår de upp portarna till sin gemensamma och ideellt drivna kvarterskrog Timm & Co.",
       "link": "https://www.mitti.se/stockholm/sodermalm/70-glada-amatorer-oppnar-krog-tillsammans/",
@@ -642,26 +832,6 @@
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1796542200000
-    },
-    {
-      "title": "Kommentar: För många är distansjobb ett ouppnåeligt privilegium – och det ökar klyftorna mellan oss",
-      "description": "Vad händer när människor i olika delar av arbetslivet får allt mindre förståelse för varandras vardag? frågar sig EU-korrespondent Rikhard Husu.",
-      "link": "https://yle.fi/a/7-10109834?origin=rss",
-      "guid": "https://yle.fi/a/7-10109834",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796541934000
-    },
-    {
-      "title": "Annicka räknar med elräkning på 40 000",
-      "description": "Elpriserna är på rekordnivåer. Bagaren Annicka Öst i Borås räknar med en elräkning på 40 000 kronor för november. – Om jag ska vara helt brutalt ärlig så kommer jag ju att behöva säga upp personal om det fortsätter, säger hon.",
-      "link": "https://www.expressen.se/nyheter/sverige/annicka-raknar-med-elrakning-pa-40-000/",
-      "guid": "https://www.expressen.se/nyheter/sverige/annicka-raknar-med-elrakning-pa-40-000/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796541926000
     },
     {
       "title": "Fortnite introducerar Infinite Runs",
@@ -694,16 +864,6 @@
       "timestamp": 1796540400000
     },
     {
-      "title": "En skattjaktsbok väckte Jemina Rajamäkis intresse – nu blir hon arkeolog",
-      "description": "Efter många år av hobbyutgrävningar och universitetsstudier är barndomsdrömmen om att bli arkeolog snart på väg att bli verklighet för Jemina Rajamäki.",
-      "link": "https://yle.fi/a/7-10109196?origin=rss",
-      "guid": "https://yle.fi/a/7-10109196",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796539561000
-    },
-    {
       "title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
       "description": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-based materials, researchers discovered a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pair together.",
       "link": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
@@ -712,66 +872,6 @@
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1796539196000
-    },
-    {
-      "title": "Sekunder senare avslöjar han ALLT",
-      "description": "Inser vad som håller på hända – går inte att hejda det pinsamma",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/pinsamma-nakenchocken-framfor-alla",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/pinsamma-nakenchocken-framfor-alla",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796538791000
-    },
-    {
-      "title": "Därför är Finland bra enligt sjätteklassare: ”Här får man utbildning, sjukvård och tak över huvudet”",
-      "description": "Den traditionella självständighetsfesten för sjätteklassare samlade över 300 elever på Åbo slott.",
-      "link": "https://yle.fi/a/7-10109767?origin=rss",
-      "guid": "https://yle.fi/a/7-10109767",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796538354000
-    },
-    {
-      "title": "Fyra av fem Dallas-mål gjordes av finländare – se när Mikko Rantanen överlistar Kevin Lankinen",
-      "description": "Det var en Dallas-finländare inblandad i varenda av lagets mål mot Vancouver Canucks. Mikko Rantanen, Roope Hintz och Miro Heiskanen noterades alla för mål.",
-      "link": "https://yle.fi/a/7-10109959?origin=rss",
-      "guid": "https://yle.fi/a/7-10109959",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796538258000
-    },
-    {
-      "title": "Larmet: Man död efter hajattack",
-      "description": "Polisens larm efter fyndet vid paradisstranden",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=2958b845-6d31-4d31-b483-4c62251dc7c5",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=2958b845-6d31-4d31-b483-4c62251dc7c5",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796537792000
-    },
-    {
-      "title": "Lycklig, man och singel – en omöjlig kombination?",
-      "description": "Den som vill må bra bör äta nyttigt, röra på sig och sova ordentligt. Men räcker det? Behöver man en partner för att må riktigt bra?",
-      "link": "https://yle.fi/a/7-10109832?origin=rss",
-      "guid": "https://yle.fi/a/7-10109832",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796537641000
-    },
-    {
-      "title": "Adventsquiz: Hur mångte presidenten var Martti Ahtisaari och var uruppfördes Finlandiahymnen?",
-      "description": "Varje söndag i advent kommer ett nytt test med mer eller mindre kluriga frågor om adventstiden i huvudstadsregionen genom historien.",
-      "link": "https://yle.fi/a/7-10108603?origin=rss",
-      "guid": "https://yle.fi/a/7-10108603",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796536814000
     },
     {
       "title": "Hedvig om mammans död: ”Hon skulle ju vara här nu och hjälpa mig”",
@@ -802,26 +902,6 @@
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1796536800000
-    },
-    {
-      "title": "Demonstrationer i full gång under självständighetsdagen",
-      "description": "I dag firar Finland 109 år av självständighet. Under eftermiddagen ordnas flera demonstationer i Helsingfors.",
-      "link": "https://yle.fi/a/7-10109958?origin=rss",
-      "guid": "https://yle.fi/a/7-10109958",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796535668000
-    },
-    {
-      "title": "Arbetare kedjas fast och torteras i Myanmars djungler för att lura västerlänningar på pengar",
-      "description": "Kriminella nätverk drivs från små anläggningar gömda i djungeln. Lägren bemanas alltmer med offer för människohandel.",
-      "link": "https://yle.fi/a/7-10109286?origin=rss",
-      "guid": "https://yle.fi/a/7-10109286",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796534168000
     },
     {
       "title": "Kors – här ser bilister rött",
@@ -1344,16 +1424,6 @@
       "timestamp": 1796454420000
     },
     {
-      "title": "Höjer bidraget för pensionärsföreningar",
-      "description": "Kommunen ökar bidraget till pensionärsföreningar med start nästa år. Senaste höjningen var för fyra år sedan.",
-      "link": "https://www.mitti.se/stockholm/tyreso/hojer-bidraget-for-pensionarsforeningar/",
-      "guid": "1d6ab66a-5083-5d00-bd51-de6bc4ba1bbd",
-      "image": "https://static.bonniernews.se/ba/0573fb26-c823-493a-914f-80784591a0c0.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1796454360000
-    },
-    {
       "title": "YouTube slutar betala för AI-musik",
       "description": "YouTube stryper kranen Den som hoppats på att tjäna snabba pengar genom att ladda upp AI-genererade låtar på YouTube går nu en osäker framtid till mötes. Plattformen planerar nämligen att helt exkludera AI-skapad musik från sin ersättningspool som kommer från prenumerationsintäkter. YouTube kommer att ändra sina utbetalningsmodeller, vilket innebär att låtar som skapats helt av artificiell intelligens inte längre får ta del av kakan från YouTube Premium- och Music-användare. Enligt YouTube är tanken enkel: de pengar som fansen betalar varje månad ska gå till de människor som faktiskt skapar musiken, inte till rent maskinproducerat innehåll. Istället hänvisas dessa AI-kreatörer till reklamintäkter. Skivbolagsjättar som Sony och Universal pushar också rätt hårt för hårdare regler på plattformar som YouTube. Som en del av detta lanserar streamingtjänsten ett nytt verktyg som ska hjälpa artister att upptäcka om deras röster har blivit klonade av AI utan tillstånd. Om systemet hittar en matchning får artisten själv välja om videon ska tas bort eller få ligga kvar. Läs vidare och kommentera: https://feber.se/internet/youtube-slutar-betala-for-ai-musik/500461/ Läs mer om YouTube , AI , musik , Sony , Universal , YouTube Premium , YouTube Music , AI-musik",
       "link": "https://feber.se/internet/youtube-slutar-betala-for-ai-musik/500461/?utm_source=rss&utm_medium=feed",
@@ -1362,26 +1432,6 @@
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1796454000000
-    },
-    {
-      "title": "Lokal mat och hantverk på Siggestas julmarknad",
-      "description": "Har du inte hunnit gå på någon julmarknad ännu? Både Siggesta och Byskolan i Stavsnäs fyller borden med lokala godsaker i helgen.",
-      "link": "https://www.mitti.se/stockholm/varmdo/lokal-mat-och-hantverk-pa-siggestas-julmarknad/",
-      "guid": "09a6caa1-bb5c-4f53-ad2d-6e02c14ae5b8",
-      "image": "https://static.bonniernews.se/ba/f31275b8-91ea-4084-b96d-cf7a77b05a0c.png?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1796454000000
-    },
-    {
-      "title": "Så blir nya klubben i Slussen: ”Ska ändra kulturen”",
-      "description": "Bland stjärnkockar och tjusiga krogar i Mälarterrassen tar ett punkigare gäng plats. Spice 99 vill utmana bilden av nya Slussen som ett tillrättalagt ställe. – De har ingen aning om vad de släppt in här, säger Zacharias Zachrisson, arrangör.",
-      "link": "https://www.mitti.se/stockholm/sodermalm/sa-blir-nya-klubben-i-slussen-ska-andra-kulturen/",
-      "guid": "5a5c8e3b-1284-40be-91b1-9977f0bfdd32",
-      "image": "https://static.bonniernews.se/ba/1619bc9b-eb27-4162-b8a1-9de3c65f8c50.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1796453880000
     },
     {
       "title": "Scientists discover a hidden backup power system inside the heart",
@@ -1404,46 +1454,6 @@
       "timestamp": 1796450460000
     },
     {
-      "title": "17 tips – här gömmer sig norrorts bästa second hand",
-      "description": "Årets julklapp må vara startbevis till ett motionslopp – men det återbrukade plagget är fortfarande helt rätt i tomtesäcken. Mitt i guidar till 17 butiker i norrort – och börjar i Norrviken.",
-      "link": "https://www.mitti.se/stockholm/upplands-vasby/17-tips-har-gommer-sig-norrorts-basta-second-hand/",
-      "guid": "5080b569-1d5d-5322-878a-ff104444a76e",
-      "image": "https://static.bonniernews.se/ba/31f8697d-3391-4d12-be60-969b35f53a01.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1796450400000
-    },
-    {
-      "title": "Kö till Frälsis på Östermalm: \"Julafton varje gång\"",
-      "description": "Frukost, värme och inte minst en stund av gemenskap. Varje fredag kommer runt 180 personer till Frälsningsarmens matutdelning på Östermalm. – Det är julafton varje gång, säger besökaren Lena.",
-      "link": "https://www.mitti.se/stockholm/ostermalm/ko-till-fralsis-pa-ostermalm-julafton-varje-gang/",
-      "guid": "d9e49f78-8e09-5abf-a5ba-7478097fc5e3",
-      "image": "https://static.bonniernews.se/ba/5d3689ce-547a-47a2-b4fa-b151471524da.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1796450400000
-    },
-    {
-      "title": "Så många nya bostäder ska få plats i gamla demensboendet",
-      "description": "Det blir bostäder av den gamla byggnaden från 1928.",
-      "link": "https://www.mitti.se/stockholm/danderyd/sa-manga-nya-bostader-ska-fa-plats-i-gamla-demensboendet/",
-      "guid": "a41c5c14-5c92-5307-8724-3ffb42406495",
-      "image": "https://static.bonniernews.se/ba/c8d56249-8113-44a7-b6a7-1dd66d02efd1.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1796450400000
-    },
-    {
-      "title": "Jacob Rinne prisas som Årets målvakt",
-      "description": "Säsongen slutade med en hållen nolla och säkrad Europaplats. Nu har Lidingöbon Jacob Rinne även utsetts till Årets målvakt i Fotbollsllsvenskan.",
-      "link": "https://www.mitti.se/stockholm/lidingo/jacob-rinne-prisas-som-arets-malvakt/",
-      "guid": "78e005ea-3aa1-4760-bfaf-f77b0e24eab0",
-      "image": "https://static.bonniernews.se/ba/cbd6f46e-b15f-4d7d-a263-2e78593811ae.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1796449500000
-    },
-    {
       "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
       "description": "Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave. Measuring just two centimeters long, the figurines capture remarkably lifelike features and behaviors, showcasing the sophisticated artistic abilities of early modern humans.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
@@ -1462,16 +1472,6 @@
       "source": "Illustrerad Vetenskap",
       "sourceKey": "https://illvet.se/feed/rss",
       "timestamp": 1796446802000
-    },
-    {
-      "title": "Här är en av Stockholms mörkaste gångvägar",
-      "description": "Två av Stockholms mörkaste gator finns i Bromma. En av dem är en gångväg till Alviks tunnelbanestation i Traneberg. – Det är lite ödsligt, säger Adam Danieli, 33.",
-      "link": "https://www.mitti.se/stockholm/bromma/har-ar-en-av-stockholms-morkaste-gangvagar/",
-      "guid": "f39dba3c-a0b5-5226-ac0f-1e28488b3d42",
-      "image": "https://static.bonniernews.se/ba/3900ee8e-3176-4971-85c7-c842b12a6fac.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1796446800000
     },
     {
       "title": "Spår av en okänd släkting? Mystisk tand från kinesisk grotta passar inte in i mänskligt släktträd",
@@ -1764,16 +1764,6 @@
       "timestamp": 1796401800000
     },
     {
-      "title": "WhatsApp öppnar gruppchattar för externa appar",
-      "description": "Tack vare EU:s nya tekniklagstiftning På grund av EU:s nya tekniklagstiftning (DMA) har Meta börjat rulla ut stöd för gruppchattar mellan WhatsApp och externa meddelandetjänster. Först ut att använda den nya funktionen är appen Balsio (tidigare känd som BirdyChat), vilket var en app som jag inte direkt använder eller överhuvudtaget kände till. Men för dem som använder appen innebär det nu att de kan delta i WhatsApp-grupper direkt från denna plattform. Meta har tidigare öppnat för vanliga meddelanden mellan två personer, men nu kan alltså hela grupper vara med. Genom att tvinga Meta att öppna upp hoppas man kunna luckra upp de stora jättarnas monopol och ge användare mer frihet. Läs vidare och kommentera: https://feber.se/internet/whatsapp-oppnar-gruppchattar-for-externa-appar/500445/ Läs mer om WhatsApp , Meta , Balsio , EU , Digital Markets Act , gruppchatt , meddelandeappar",
-      "link": "https://feber.se/internet/whatsapp-oppnar-gruppchattar-for-externa-appar/500445/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/internet/whatsapp-oppnar-gruppchattar-for-externa-appar/500445/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1796400600000
-    },
-    {
       "title": "HTV: Längre intervju med Henrik efter säsongsavslutningen",
       "description": "",
       "link": "https://www.hammarbyfotboll.se/nyheter/htv-laengre-intervju-med-henrik-efter-saesongsavslutningen",
@@ -1782,16 +1772,6 @@
       "source": "Hammarby Fotboll",
       "sourceKey": "https://www.hammarbyfotboll.se/feed/herrarrss.xml",
       "timestamp": 1796400548000
-    },
-    {
-      "title": "Nissan klara med kostnadsbesparingarna",
-      "description": "Nu är det dags att gasa För 18 månader sedan presenterade Nissan sin överlevnadsplan \" Re:Nissan \". Jämfört med 2024 skulle man spara in över tre miljarder dollar för att kunna överleva. Enligt vd:n Ivan Espinosa är man på god väg att klara detta och i februari nästa år ska man presentera planen för hur man ska kunna gasa på igen och växa. För att lyckas kommer man bland annat att satsa mycket på e-Power hybrid-tekniken, flera nya pickuper och suvar samtidigt som det snackas om att lyxmärket Infiniti skulle kunna få sina egna versioner av Nissans modeller Pathfinder och Frontier. Tillverkaren vill även samarbeta mer med Honda i framtiden och Ivan säger att de båda diskuterar allt från elbilsbatteri till drivline-idéer. Mer om planerna får vi alltså veta i februari. Läs vidare och kommentera: https://feber.se/bil/nissan-klara-med-kostnadsbesparingarna/500411/ Läs mer om e-Power , elbil , Ivan Espinosa , Re:Nissan , samarbete , framtid , besparingar , 2027",
-      "link": "https://feber.se/bil/nissan-klara-med-kostnadsbesparingarna/500411/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/bil/nissan-klara-med-kostnadsbesparingarna/500411/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1796400000000
     },
     {
       "title": "Leica Q3 43 Monochrom Daniel Arsham Edition",
@@ -2052,16 +2032,6 @@
       "source": "Hammarby Fotboll",
       "sourceKey": "https://www.hammarbyfotboll.se/feed/herrarrss.xml",
       "timestamp": 1796334474000
-    },
-    {
-      "title": "Forskare skickade in mystiska valtänder i en röntgenapparat – och blev minst sagt förvånade när de såg bilderna",
-      "description": "I en ny studie har en grupp fysiker och kemister kommit närmare att förstå hur narvalar har fått sin mycket ovanliga bete.",
-      "link": "https://illvet.se/naturen/forskare-skickade-in-mystiska-valtander-i-en-rontgenapparat-och-blev-minst-sagt-forvanade-nar-de-sag-bilderna",
-      "guid": "https://illvet.se/naturen/forskare-skickade-in-mystiska-valtander-i-en-rontgenapparat-och-blev-minst-sagt-forvanade-nar-de-sag-bilderna",
-      "image": "",
-      "source": "Illustrerad Vetenskap",
-      "sourceKey": "https://illvet.se/feed/rss",
-      "timestamp": 1796329852000
     },
     {
       "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
@@ -2722,16 +2692,6 @@
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1796039794000
-    },
-    {
-      "title": "Kvinnor med grönaktig hud borde skaffa sig en man",
-      "description": "Unga kvinnor som saknade energi och vars hud hade en grönaktig nyans fick i århundraden diagnosen kloros – och läkarna rekommenderade en helt specifik behandling.",
-      "link": "https://varldenshistoria.se/vetenskap/medicin/kvinnor-med-gronaktig-hud-borde-skaffa-sig-en-man/",
-      "guid": "bc61d942-75af-5f0e-b2f1-1a003e24eb40",
-      "image": "https://static.bonniernews.se/ba/f1ea2c30-ab72-5461-a8fe-3708681c8ac5.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1796036443000
     },
     {
       "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
