@@ -1,8 +1,248 @@
 {
-  "updatedAt": "2026-12-06T22:09:05.905Z",
+  "updatedAt": "2026-12-07T05:04:45.365Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Borgå funderar på kollektivtrafik till Sköldvik",
+      "description": "En femtedel av arbetsplatserna i Borgå finns inom industriområdet i Sköldvik. Ändå går dit inga bussar, annat än de som företagen chartrar åt sina anställda.",
+      "link": "https://yle.fi/a/7-10109999?origin=rss",
+      "guid": "https://yle.fi/a/7-10109999",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796619789000
+    },
+    {
+      "title": "Snart går Sibbos sista kommunala familjedagvårdare i pension och ingen tar över",
+      "description": "När Yrsa Huldin går i pension nästa år har Sibbo ingen kommunal familjedagvårdare längre. Det här är en trend som syns i hela landet.",
+      "link": "https://yle.fi/a/7-10108587?origin=rss",
+      "guid": "https://yle.fi/a/7-10108587",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796619614000
+    },
+    {
+      "title": "Anderssons avgång är livsfarlig för S",
+      "description": "Eftervalsdebatten är i gång på allvar. Försiktigt lagda socialdemokrater har goda skäl till panik.",
+      "link": "https://www.expressen.se/kronikorer/viktor-barth-kron/anderssons-avgang-ar-livsfarlig-for-s/",
+      "guid": "https://www.expressen.se/kronikorer/viktor-barth-kron/anderssons-avgang-ar-livsfarlig-for-s/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796619605000
+    },
+    {
+      "title": "Nakenbad vid Solviksbadet kan börja gälla alla",
+      "description": "Vem ska egentligen få bada naken på Solviksbadet? Bromma har inget bra svar på frågan och vill göra en djupare utredning.",
+      "link": "https://www.mitti.se/stockholm/bromma/nakenbad-vid-solviksbadet-kan-borja-galla-alla/",
+      "guid": "c0e51c09-52f4-5a18-8eb2-d057b355aa12",
+      "image": "https://static.bonniernews.se/ba/c250168c-08fb-4ece-a19f-19f00b7363c8.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1796619600000
+    },
+    {
+      "title": "Nu ska Vilma Anderssons egna ord prövas – livstid hotar",
+      "description": "Vilma Andersson riskerar livstids fängelse i styckmordsrättegången som inleds på måndagen. Nu ska hans egna ord ställas mot åklagarens bevisning. Här är de viktigaste punkterna under de fem rättegångsdagarna.",
+      "link": "https://www.expressen.se/nyheter/sverige/nu-ska-vilma-anderssons-egna-ord-provas-livstid-hotar/",
+      "guid": "https://www.expressen.se/nyheter/sverige/nu-ska-vilma-anderssons-egna-ord-provas-livstid-hotar/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796619150000
+    },
+    {
+      "title": "Batterijätte stoppar produktion efter cyberattack",
+      "description": "En av världens största tillverkare av elbilsbatterier – LG Energy Solution – har stoppat sin produktion världen över till följd av en cyberattack.",
+      "link": "https://www.expressen.se/ekonomi/tech/batterijatte-stoppar-produktion-efter-cyberattack/",
+      "guid": "https://www.expressen.se/ekonomi/tech/batterijatte-stoppar-produktion-efter-cyberattack/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796619121000
+    },
+    {
+      "title": "Boende utrymdes efter larm om misstänkt föremål i Landskrona",
+      "description": "Polisen utreder grovt olaga hot efter larm om ett misstänkt farligt föremål i Landskrona på söndagskvällen. Senare kunde Nationella bombskyddet konstatera att det var ofarligt. – Det såg ut som en misstänkt bomb med trådar och tejp, säger vakthavande befäl Marie Keismar till TT.",
+      "link": "https://www.expressen.se/nyheter/sverige/boende-utrymdes-efter-larm-om-misstankt-foremal-i-landskrona/",
+      "guid": "https://www.expressen.se/nyheter/sverige/boende-utrymdes-efter-larm-om-misstankt-foremal-i-landskrona/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796618259000
+    },
+    {
+      "title": "Kristina Karlsson sålde sex för att få mat på bordet – kan bli verkligheten för fler",
+      "description": "Nedskärningar och barnfattigdom driver fler att sälja sex, säger organisationer som stöder utsatta. Kristina Karlsson vet hur det är att göra det av ren nöd.",
+      "link": "https://yle.fi/a/7-10107733?origin=rss",
+      "guid": "https://yle.fi/a/7-10107733",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796618089000
+    },
+    {
+      "title": "Sjuåriga Maisa Keskinen protesterar mot stadens nedskärningar med Anton Diabellis pianostycke",
+      "description": "Konstundervisningen i S:t Karins hotades – nu svarar eleverna med musik.",
+      "link": "https://yle.fi/a/7-10109805?origin=rss",
+      "guid": "https://yle.fi/a/7-10109805",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796617431000
+    },
+    {
+      "title": "Här har hemlösa fått värme och mat i 10 år",
+      "description": "Inför vintern är de hemlösa extra utsatta. Till Västerortskyrkan i Vällingby kommer varje dag ett 60-tal personer för att få äta sig mätta, värma sig och få umgås med andra i ett par timmar. – Det är dunder, säger \"Micke\" Ljungmark, 54.",
+      "link": "https://www.mitti.se/stockholm/vasterort/har-har-hemlosa-fatt-varme-och-mat-i-10-ar/",
+      "guid": "98b12fd3-0529-5e0a-ac22-d18cc2adf3eb",
+      "image": "https://static.bonniernews.se/ba/4f58b8df-df22-4825-bf3c-4074841dcd15.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1796616360000
+    },
+    {
+      "title": "AI-kostnader hetaste frågan på AWS stora konferens",
+      "description": "Man behöver inte alltid de allra bästa modellerna för att uppnå produktiv AI. Ibland räcker det med en AI-modell som är tillräckligt bra. Det var ett av de många budskapen om kostnadsbesparingar inom AI som AWS-cheferna framförde på företagets Re:Invent-konferens förra veckan. För vissa arbetsbelastningar, såsom agenter och kodning, kan en övergång från toppmodeller till billigare modeller ge lika bra resultat. AI-kostnaderna hindrar företag från att sätta agenter i produktion, och att byta till billigare modeller eller stänga av arbetsbelastningar är några av alternativen för att hålla kostnaderna under kontroll, sa Matt Garman, vd för AWS, under ett inledningsanförande. – Jag har sett kunder lägga lovande nya agentbaserade implementationer på is helt enkelt för att de inte har något sätt att känna sig säkra på kostnaderna, sa Garman. Företagen kommer i slutändan att behöva kunna skräddarsy kostnadskontrollen efter sina unika användningsfall, sa Garman. AWS presenterade en komplett produktportfölj, inklusive hårdvara, mjukvara och AI-modeller, som täcker alla aspekter av AI-beräkningar. Bland nyheterna fanns en AI-modell vid namn Ergo , som är utformad för att sänka AI-kostnaderna samtidigt som hastigheten ökas. – Vi är övertygade om att man kan uppnå helt nya saker när system som modeller, hårdvara och mjukvara utformas gemensamt, sa Peter DeSantis, senior vice president på Amazon. AWS fokuserar på resultatbaserade mätningar och en mer optimerad beräkningsmiljö än en ”one-size-fits-all”-lösning för att hålla kostnaderna nere, säger Jack Gold, chefsanalytiker på J. Gold Associates. Mustafa Suleyman, vd för Microsoft AI, framförde ett liknande budskap om att gå över till mer kostnadseffektiva modeller vid förra månadens Ignite-konferens och sa att AI-kostnaderna skenade iväg. – Det jag hör om och om igen från alla cio:er och cfo:er är att utgifterna för tokens just nu skjuter i höjden. Och med de nuvarande priserna är det helt enkelt inte ekonomiskt hållbart, sa Suleyman. Microsofts specialiserade kodningsmodell MAI Code 2 , som presenterades på Ignite, ”ger dig 98 procent av prestandan hos GPT 6.1 Sol till bara 40 procent av kostnaden. Och jämfört med Opus 5.5 är kostnaden otroliga 5 procent av den”, sa Suleyman. AWS säger att ett sätt att sänka de totala AI-kostnaderna är genom Ergo. Modellen toppar inte prestandatabellerna, men den är smart och fungerar med ny hårdvara för att avsevärt sänka tokenkostnaderna, sa DeSantis. – Ergo är inte riktigt lika bra som den senaste generationens modeller med fast vikt, men den ligger nära, och den ligger före de bästa modellerna från för bara några månader sedan, sa DeSantis. Ergo är en öppen modell som utvecklats i USA och som vem som helst kan ladda ner och använda. – Framtiden inom AI handlar inte bara om ren intelligens. Det är visserligen viktigt, men framtiden är en kombination av modellens intelligens och kapacitet, modellens hastighet och kostnaden, sa DeSantis. Ergo kostar 1 dollar per miljon ingångstoken och 3 dollar per miljon utgångstoken. Jämfört med Kimi K3.1 Pro utför Ergo uppgifterna 50 procent snabbare och till 10 procent lägre kostnad, sa DeSantis. – Det är en bråkdel av kostnaden för modeller med liknande kapacitet, sa DeSantis. – Och det här är inte ett introduktionspris; det är ingen kampanj. Det här är vårt pris tills vi hittar ett sätt att sänka era AI-kostnader ännu mer. Inferens körs genom att ställa in enhetstypen till Neuron – Amazons mjukvaruutvecklingskit – varefter standardkod för träning och inferens i PyTorch körs. Ergo är optimerad för lägre overhead och betydligt snabbare drift än många modeller med öppen vikt för uppgifter som agenter och kodgenerering, samtidigt som den körs på billigare beräkningsresurser på Trainium-processorer, säger Gold från J. Gold Associates. – Även om den inte är avsedd att ersätta de mer avancerade frontier-modellerna, erbjuder den ett bra alternativ för specifika arbetsbelastningar, säger Gold. AWS lanserade även en ny Amazon Bedrock-funktion kallad Bedrock Gateway , som säkerställer kontroller och budgetar kring AI-modeller. Bedrock Gateway, som nu finns i en begränsad förhandsvisning, kan definiera vilka team som har åtkomst till specifika modeller. Den ger också användare, grupper eller applikationer en budget i dollar som tillämpas innan en begäran någonsin når modellen, säger företaget. – Då kan du ställa in budgetar som varnar dig eller stoppar Bedrock-utgifterna i alla dina konton när en gräns nås, sa Garman i sitt inledningsanförande. På samma sätt har Microsoft ett verktyg som heter Foundry Model Router, som automatiskt dirigerar enklare AI-uppgifter till billigare modeller. På Ignite presenterade företaget nya kostnadskontrollfunktioner för Agent 365 som fastställer och tillämpar utgiftsgränser för AI-agenter på individ-, agent- eller avdelningsnivå.",
+      "link": "https://computersweden.se/article/4256784/aws-for-att-halla-nere-ai-kostnaderna-bor-man-inte-strava-efter-det-allra-senaste.html",
+      "guid": "https://computersweden.se/article/4256784/aws-for-att-halla-nere-ai-kostnaderna-bor-man-inte-strava-efter-det-allra-senaste.html",
+      "image": "https://computersweden.se/wp-content/uploads/2026/12/4256784-0-08398500-1796616094-shutterstock_1207764520.jpg?quality=50&#038;strip=all",
+      "source": "Computer Sweden",
+      "sourceKey": "https://computersweden.se/feed/",
+      "timestamp": 1796616095000
+    },
+    {
+      "title": "Aarne Tuukkanen och Sami De Arana leder folk på öringsafari bland tjuvfiskare och råttmatare",
+      "description": "I Helsingfors leker öringen i Rutiån om hösten, men den lever en skör existens. Den hotas av utmanande vattendrag och dålig vattenkvalitet.",
+      "link": "https://yle.fi/a/7-10109437?origin=rss",
+      "guid": "https://yle.fi/a/7-10109437",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796616014000
+    },
+    {
+      "title": "Först invigs torget – sedan väntar trafikarbeten i ett år",
+      "description": "Den största renoveringen av Mörby i modern historia går nu in i sitt slutskede, även om det återstår några år. Snart öppnar torget, och sedan väntar trafikpåverkan i ett helt år.",
+      "link": "https://www.mitti.se/stockholm/danderyd/forst-invigs-torget-sedan-vantar-trafikarbeten-i-ett-ar/",
+      "guid": "e43a2113-de14-5243-b4db-7e910d56ff8c",
+      "image": "https://static.bonniernews.se/ba/4dfa7d71-7f2d-4e19-b00b-9c76c541417e.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1796616000000
+    },
+    {
+      "title": "Nästan som Indiana Jones: 19 heliga bägare gömdes åtta meter ner i en klosterbrunn",
+      "description": "I ett grekiskt kloster har ett team arkeologer hittat ett antal keramiska bägare, varav flera bär heliga bilder och inskriptioner. Fyndet kastar nytt ljus över hur klostren använde dessa föremål.",
+      "link": "https://varldenshistoria.se/civilisationer/greker/nastan-som-indiana-jones-19-heliga-bagare-gomdes-atta-meter-ner-i-en-klosterbrunn/",
+      "guid": "cbcd83fd-e37c-4a44-b410-092c0c3ccebf",
+      "image": "https://static.bonniernews.se/ba/73796252-9f7e-4a0e-800d-738281b0f853.jpeg?width=600",
+      "source": "Världens Historia",
+      "sourceKey": "https://varldenshistoria.se/feed/rss",
+      "timestamp": 1796616000000
+    },
+    {
+      "title": "Stora daghemskedjor omsätter miljoner men står utan behöriga lärare i Vasa",
+      "description": "Trots att landets stora daghemskedjor omsätter miljontals euro har bolagen både svårt att rekrytera personal och att behålla personal. Bristen är enligt bolaget Touhula särskilt stor på västkusten.",
+      "link": "https://yle.fi/a/7-10109893?origin=rss",
+      "guid": "https://yle.fi/a/7-10109893",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796615305000
+    },
+    {
+      "title": "Vad döljer sig i Västnylands våtmarker? Nytt forskningsprojekt ska ge svar",
+      "description": "Nya kameror och mikrofoner ska avslöja vilka arter som gömmer sig i tre västnyländska våtmarker.",
+      "link": "https://yle.fi/a/7-10109782?origin=rss",
+      "guid": "https://yle.fi/a/7-10109782",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1796615109000
+    },
+    {
+      "title": "Europas misstag om Putin: ”Katastrofalt”",
+      "description": "Europa har begått ett ”avgörande misstag” genom att inte ha en dialog med Ryssland om kriget, enligt Rysslandsexperten Mark Galeotti. Han varnar för risken av en ”dominoeffekt” för Ukraina. – Det kan bli katastrofalt, säger Galeotti till norska Dagbladet .",
+      "link": "https://www.expressen.se/nyheter/varlden/europas-misstag-om-putin-katastrofalt/",
+      "guid": "https://www.expressen.se/nyheter/varlden/europas-misstag-om-putin-katastrofalt/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796609939000
+    },
+    {
+      "title": "Roboten som ska rädda liv – genom att bli uppäten",
+      "description": "Framtidens räddningsrobotar ska inte bara kunna leverera mat till människor i nöd – de ska själva kunna ätas upp. Forskare har utvecklat en robot gjord av kex och gelatin som innehåller över 1 000 kalorier. Samtidigt satsar EU miljoner på ätbara robotar. Robotar blir allt vanligare i vår vardag. Det finns redan robotar som kan […]",
+      "link": "https://www.dagensps.se/teknik/roboten-som-ska-radda-liv-genom-att-bli-uppaten/",
+      "guid": "https://www.dagensps.se/?p=1700080",
+      "image": "https://images.dagensps.se/app/uploads/2022/10/Robot.png?height=350",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1796608849000
+    },
+    {
+      "title": "Vill förvandla natt till dag genom 50 000 rymdspeglar – ”helt galet”",
+      "description": "Det amerikanska rymdbolaget Reflect Orbital vill tjäna pengar på att lysa upp jorden på natten genom 50 000 spegelsatelliter i rymden. Lagstiftningen hänger inte med och nu kräver forskare och politiker skärpningar på området. Det låter kanske som science fiction, men snart kan det vara verklighet. Det handlar om att kunna beställa solljus efter att […]",
+      "link": "https://www.dagensps.se/varlden/vill-forvandla-natt-till-dag-genom-50-000-rymdspeglar-helt-galet/",
+      "guid": "https://www.dagensps.se/?p=1700075",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/jqnm2tdrstpaqy-ral9obj9ebg6bvsktgiaeotig-300x300.jpeg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1796604004000
+    },
+    {
+      "title": "AP-fondernas fiberbolag har dragit in över en halv miljard i Ryssland",
+      "description": "Det svenska fiberbolaget Arelion, som ägs av AP-fonderna, fortsätter att göra affärer i Ryssland. Sedan den fullskaliga invasionen av Ukraina startade har bolagets intäkter från den ryska marknaden uppgått till över en halv miljard kronor. Rysslands fullskaliga invasion av Ukraina 2022 fick många svenska företag att lämna den ryska marknaden. Kriget har samtidigt slagit hårt […]",
+      "link": "https://www.dagensps.se/varlden/ap-fondernas-fiberbolag-har-dragit-in-over-en-halv-miljard-i-ryssland/",
+      "guid": "https://www.dagensps.se/?p=1700070",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/sdlykc-v0djn04-nh.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1796598992000
+    },
+    {
+      "title": "CIA: Putin kommer att tvingas till att sluta ett fredsavtal",
+      "description": "CIA-chefen John Ratcliffe hävdar att Putin ”kommer att tvingas till förhandlingsbordet och sluta ett fredsavtal med Ukraina efter vintern”, enligt Daily Mail . Zelenskyj uppmanar Trump att ”pressa Putin till förhandlingar”.",
+      "link": "https://www.expressen.se/nyheter/varlden/cia-putin-kommer-att-tvingas-till-att-sluta-ett-fredsavtal/",
+      "guid": "https://www.expressen.se/nyheter/varlden/cia-putin-kommer-att-tvingas-till-att-sluta-ett-fredsavtal/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796598400000
+    },
+    {
+      "title": "Skottlossning utanför butik i Jordbro – tonårspojke död",
+      "description": "En pojke i 15-årsåldern har avlidit efter att ha blivit skjuten i Jordbro söder om Stockholm. En omfattande polisinsats pågår i området. – Det är två brottsplatser, säger polisens presstalesperson Nadya Norton.",
+      "link": "https://www.expressen.se/nyheter/sverige/person-skjuten-stor-insats/",
+      "guid": "https://www.expressen.se/nyheter/sverige/person-skjuten-stor-insats/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796598345000
+    },
+    {
+      "title": "Putins hån mot Trumps förhandlare om Ukraina",
+      "description": "Trumps fredsförhandlare Steve Witkoff och Jared Kushner hyllas av presidenten själv. I Ryssland har de fått hånfulla smeknamn. – Vi skrattar åt dem, säger en Kreml-källa till Washington Post.",
+      "link": "https://www.expressen.se/nyheter/varlden/putins-han-mot-trumps-forhandlare-om-ukraina/",
+      "guid": "https://www.expressen.se/nyheter/varlden/putins-han-mot-trumps-forhandlare-om-ukraina/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796597394000
+    },
+    {
+      "title": "Zelenskyj nobbas på G 20: ”Vem bestämmer?”",
+      "description": "Ukraina bjuds inte in till G 20-mötet i Florida – men Ryssland kommer. Det väcker frågor hos Zelenskyj. – Vem är det som bestämmer? Putin eller Trump?",
+      "link": "https://www.expressen.se/nyheter/varlden/zelenskyj-nobbas-pa-g-20-vem-bestammer/",
+      "guid": "https://www.expressen.se/nyheter/varlden/zelenskyj-nobbas-pa-g-20-vem-bestammer/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1796596153000
+    },
     {
       "title": "Polisen rekryterar 1 000 IT-specialister med över 50 000 kronor i lön",
       "description": "Samtidigt som AI ritar om arbetsmarknaden och många bolag sparkar sin personal går den svenska polisen mot strömmen. Myndigheten vill rekrytera runt 1 000 IT-medarbetare för att möta en allt mer digital brottslighet. AI är på frammarsch och många bolag gör sig av med personal som ett resultat, för att kunna spara pengar. Den nya […]",
@@ -32,16 +272,6 @@
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1796594475000
-    },
-    {
-      "title": "Person skjuten – stor insats",
-      "description": "En person har blivit skjuten i Jordbro, söder om Stockholm. En omfattande polisinsats pågår i området.",
-      "link": "https://www.expressen.se/nyheter/sverige/person-skjuten-stor-insats/",
-      "guid": "https://www.expressen.se/nyheter/sverige/person-skjuten-stor-insats/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796594318000
     },
     {
       "title": "S-föreningen Reformisterna kräver Anderssons avgång",
@@ -105,7 +335,7 @@
     },
     {
       "title": "Eisenkot: Redo att bilda Israels nya regering",
-      "description": "Gadi Eisenkot är redo att bilda Israels nya regering. Om hans koalition godkänns av parlamentet blir han landets 15:e premiärminister, skriver Haaretz. Efter 19 år vid makten ser Benjamin Netanyahu ut att få maka på sig.",
+      "description": "Gadi Eisenkot är redo att bilda regering i Israel. Om hans koalition godkänns av parlamentet blir han landets 15:e premiärminister, skriver Haaretz. Efter 19 år vid makten ser Benjamin Netanyahu ut att få maka på sig. ”Vi avgår inte, vi kämpar”, skriver han på plattformen X.",
       "link": "https://www.expressen.se/nyheter/varlden/eisenkot-redo-att-bilda-israels-nya-regering-/",
       "guid": "https://www.expressen.se/nyheter/varlden/eisenkot-redo-att-bilda-israels-nya-regering-/",
       "image": "",
@@ -155,7 +385,7 @@
     },
     {
       "title": "Elisabeth Thand Ringqvist (C) bryter tystnaden efter kritiken",
-      "description": "Elisabeth Thand Ringqvist påstod i ”Nyhetsmorgon” att det pågick budgetförhandlingar med alla oppositionspartier i helgen. Men S, V, MP och SD förnekade det. Nu bryter C-ledaren tystnaden.",
+      "description": "Elisabeth Thand Ringqvist påstod i ”Nyhetsmorgon” i lördags att det pågick budgetförhandlingar med samtliga oppositionspartier under helgen. Men S, V, MP och SD förnekade det. Nu bryter C-ledaren tystnaden.",
       "link": "https://www.expressen.se/nyheter/politik/elisabeth-thand-ringqvist-c-bryter-tystnaden-efter-kritiken/",
       "guid": "https://www.expressen.se/nyheter/politik/elisabeth-thand-ringqvist-c-bryter-tystnaden-efter-kritiken/",
       "image": "",
@@ -172,16 +402,6 @@
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
       "timestamp": 1796586198000
-    },
-    {
-      "title": "Amerikanskt regeringsplan i Moskva",
-      "description": "Inga officiella möten har kommunicerats",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=b19dcb00-ce38-40b9-9320-93b6ed368b6e",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b19dcb00-ce38-40b9-9320-93b6ed368b6e",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796586129000
     },
     {
       "title": "Eisenkot: Israel får en minoritetsregering",
@@ -204,16 +424,6 @@
       "timestamp": 1796585423000
     },
     {
-      "title": "Alices pappa föll mot sin död: ”Inga svar”",
-      "description": "Dylan putsade fönster på sjuvåningshus – lossnade",
-      "link": "https://www.expressen.se/tv/nyheter/alices-pappa-foll-mot-sin-dod-inga-svar",
-      "guid": "https://www.expressen.se/tv/nyheter/alices-pappa-foll-mot-sin-dod-inga-svar",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796583416000
-    },
-    {
       "title": "Stjärnbagaren bränner 20 000 på saffran – sågar lussekatter",
       "description": "Daniel Lindeberg bränner 20 000 kronor på saffran på en månad – men hatar lussekatter. Här avslöjar han knepen för saftigare bullar – och sågar samtidigt mormors recept. – Fullkomlig idioti!",
       "link": "https://www.mitti.se/stockholm/nacka/stjarnbagaren-branner-20-000-pa-saffran-sagar-lussekatter/",
@@ -224,26 +434,6 @@
       "timestamp": 1796582040000
     },
     {
-      "title": "Demenshån mot Trump – efter märkliga orden i talet",
-      "description": "Ett klipp från Donald Trumps tal vid en konferens i fredags har blivit viralt. Orsaken: Presidenten verkar ha glömt bort att mellanårsvalet redan ägt rum. Nu hånas 80-åringen i sociala medier. ”Ta Trump till en läkare”, skriver demokraten Ted Lieu på plattformen X.",
-      "link": "https://www.expressen.se/nyheter/varlden/demenshan-mot-trump-efter-markliga-orden-i-talet/",
-      "guid": "https://www.expressen.se/nyheter/varlden/demenshan-mot-trump-efter-markliga-orden-i-talet/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796581913000
-    },
-    {
-      "title": "Nytt utbrott av skabb på Chalmers: ”Väldigt konstigt”",
-      "description": "I somras brottades Chalmers med ett utbrott av skabb. Nu har ett nytt fall upptäckts. Men hur hudsjukdomen kan spridas förbryllar både högskolan och experter. – Det låter väldigt konstigt, säger hudläkaren Petra Verga Kan.",
-      "link": "https://www.expressen.se/nyheter/sverige/nytt-utbrott-av-skabb-pa-chalmers-valdigt-konstigt/",
-      "guid": "https://www.expressen.se/nyheter/sverige/nytt-utbrott-av-skabb-pa-chalmers-valdigt-konstigt/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796580081000
-    },
-    {
       "title": "Sydeuropeisk prägel på gruppen – här är Finlands motståndare i EM-kvalet",
       "description": "Italien, Bosnien-Hercegovina, Albanien och Andorra. Det är Finlands kvalmotståndare i jakten på EM-spel 2028.",
       "link": "https://yle.fi/a/7-10109755?origin=rss",
@@ -252,16 +442,6 @@
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1796579395000
-    },
-    {
-      "title": "Säkerhetsexperten: ”Får helt enkelt inte ske”",
-      "description": "En man greps enligt uppgifter till SVT efter att ha tagit sig in hemma hos utrikesminister Ebba Busch. – Det här får helt enkelt inte ske, säger säkerhetsexperten Jörgen Holmlund.",
-      "link": "https://www.expressen.se/nyheter/sverige/sakerhetsexperten--far-helt-enkelt-inte-ske/",
-      "guid": "https://www.expressen.se/nyheter/sverige/sakerhetsexperten--far-helt-enkelt-inte-ske/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796577826000
     },
     {
       "title": "WHO varnar: Våldet i Kongo kan göra ebolautbrottet omöjligt att stoppa",
@@ -304,26 +484,6 @@
       "timestamp": 1796574241000
     },
     {
-      "title": "Andreas Malm om deportationen: ”Förstår inte”",
-      "description": "Forskaren och aktivisten Andreas Malm var i Paris för att föreläsa. Då greps han av polis. Nu har han deporterats och förbjuds att åka tillbaka. – Jag förstår inte varför jag anses vara så farlig, säger han till DN.",
-      "link": "https://www.expressen.se/nyheter/sverige/andreas-malm-om-deportationen-forstar-inte/",
-      "guid": "https://www.expressen.se/nyheter/sverige/andreas-malm-om-deportationen-forstar-inte/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796574143000
-    },
-    {
-      "title": "Tomteinvasion – tar över hela staden",
-      "description": "Tusentals springande tomtar invaderade stan",
-      "link": "https://www.expressen.se/tv/nyheter/tomteinvasionen-tusentals-sprang-i-stockholm-varmt",
-      "guid": "https://www.expressen.se/tv/nyheter/tomteinvasionen-tusentals-sprang-i-stockholm-varmt",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1796573454000
-    },
-    {
       "title": "Har det blivit svårare att dejta och träffa någon i dag?",
       "description": "Helgens fråga En ny genomgång från The Economist visar att människor i hela den rika världen har betydligt mindre sex än för bara ett par decennier sedan. En av teorierna är att det oändliga utbudet av underhållning på kvällarna helt enkelt konkurrerar ut intimiteten – Netflix and chill har blivit mer Netflix och mindre chill helt enkelt. Enligt artikeln är det framför allt unga vuxna som driver på den så kallade sexrecessionen. Forskare pekar på att vi dricker mindre alkohol, umgås mindre spontant ute på stan och att dejtingappar ironiskt nog gör det svårare att hitta rätt eftersom folk filtrerar bort varandra på minsta detalj. Läs vidare och kommentera: https://feber.se/har-det-blivit-svarare-att-dejta-och-traffa-nagon-i-dag/500484/ Läs mer om The Economist , dejtingapp , sexrecession , Netflix , dejting , sex , Dejtingappar",
       "link": "https://feber.se/har-det-blivit-svarare-att-dejta-och-traffa-nagon-i-dag/500484/?utm_source=rss&utm_medium=feed",
@@ -331,16 +491,6 @@
       "image": "",
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1796572800000
-    },
-    {
-      "title": "Sara Wimmercranz opererade sin mage efter barnen",
-      "description": "Efter fyra barn fick tech-entreprenören, tv-profilen och fyrabarnsmamman Sara Wimmercranz nog. Nu berättar hon om smärtan, operationerna och varför kvinnor inte längre ska acceptera att bara stå ut. – Ska jag leva fyrtio år till och ha ont hela livet?",
-      "link": "https://www.expressen.se/nyheter/sverige/sara-wimmercranz-opererade-sin-mage-efter-barnen/",
-      "guid": "https://www.expressen.se/nyheter/sverige/sara-wimmercranz-opererade-sin-mage-efter-barnen/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
       "timestamp": 1796572800000
     },
     {
@@ -434,26 +584,6 @@
       "timestamp": 1796568830000
     },
     {
-      "title": "Tommy Karf och den norska hyresvärden har koppling till samma bibelskola",
-      "description": "Pappan i familjen Karf träffade rektorn för norsk bibelskola vid en konferens i Vasa redan för 22 år sedan.",
-      "link": "https://yle.fi/a/7-10109972?origin=rss",
-      "guid": "https://yle.fi/a/7-10109972",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796568670000
-    },
-    {
-      "title": "Finland hade stor stafettskräll på gaffeln – chansen till pallplats rök efter Otto Invenius fyra missar i sista skyttet",
-      "description": "Trots ett tidigt fall hotade Finland om pallen ännu i det sista skyttet av stafetten i Hochfilzen. Dröm och mardröm på samma gång, säger Otto Invenius om det ödesdigra slutet.",
-      "link": "https://yle.fi/a/7-10109976?origin=rss",
-      "guid": "https://yle.fi/a/7-10109976",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796568248000
-    },
-    {
       "title": "Putin-fabrik värvar afrikanska kvinnor: 41 000 sängar byggs",
       "description": "Vid en av de största fabrikerna för attackdrönare i Ryssland byggs bostäder som beräknas kunna rymma över 41 000 personer. Ett program som lockar unga kvinnor från Afrika till fabriken har hittills förmedlat omkring 800 kvinnor, enligt organisationen GI-TOC. Satellitbilder från analysföretaget LiveEO visar hur femvåningshus och två containerbyar har vuxit fram sedan mars 2025. […]",
       "link": "https://www.dagensps.se/varlden/putin-fabrik-varvar-afrikanska-kvinnor-41-000-sangar-byggs/",
@@ -472,16 +602,6 @@
       "source": "Dagens PS",
       "sourceKey": "https://www.dagensps.se/feed",
       "timestamp": 1796566586000
-    },
-    {
-      "title": "Vasabördiga VM-debutanten låg bakom allt då Finland ryckte mot Norge: ”Hade inte så bra koll på dem”",
-      "description": "Finland fortsatte VM-gruppspelet med en rutinseger över Norge. Bland de mest framträdande är Vasabördiga Riku Hakanen – som fått en pangstart på sitt första VM.",
-      "link": "https://yle.fi/a/7-10109753?origin=rss",
-      "guid": "https://yle.fi/a/7-10109753",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796566537000
     },
     {
       "title": "Knäckklubbor – julgodis som seg klubba",
@@ -574,36 +694,6 @@
       "timestamp": 1796562000000
     },
     {
-      "title": "Prognosen: Europeiska gruvaktier lyfter under 2027",
-      "description": "Tillväxt som drivs av AI dämpas under 2027, medan gruvor och dagligvaror är bra investeringar, enligt storbankens prognos. I sin strategiska prognos för 2027 justerar Bank of America sina betyg för olika branscher och sektorer. Europeiska aktier inom gruvor hissas medan energisektorn sänks. Mest lovande? Sektorn för dagligvaror, enligt banken. AI-aktier faller – men toppstrateg […]",
-      "link": "https://www.dagensps.se/bors-finans/prognosen-europeiska-gruvaktier-lyfter-under-2027/",
-      "guid": "https://www.dagensps.se/?p=1700010",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/sdlnnsncpe3ne0-nh-300x300.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1796561226000
-    },
-    {
-      "title": "Frida Karlsson ohotad etta i skiathlon: ”Jag hade ett perfekt lopp”",
-      "description": "Norska Heidi Weng förhindrade en trippelseger för Sverige denna gång, men både Frida Karlsson och Ebba Andersson tog sig upp på pallen i skiathlon i Trondheim.",
-      "link": "https://yle.fi/a/7-10109962?origin=rss",
-      "guid": "https://yle.fi/a/7-10109962",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796560798000
-    },
-    {
-      "title": "Elbilar fick Norges klimatutsläpp att minska",
-      "description": "Utan övergången till elfordon och biobränsle skulle utsläppen från Norges vägtrafik ha varit 51 procent högre 2025, enligt den norska statistikmyndigheten SSB.",
-      "link": "https://yle.fi/a/7-10109965?origin=rss",
-      "guid": "https://yle.fi/a/7-10109965",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796560433000
-    },
-    {
       "title": "One in five cancers may share the same hidden weakness",
       "description": "Researchers have uncovered a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers. These mutations allow a protein to reorganize the physical structure of DNA, altering gene activity in ways that accelerate cancer cell growth. Removing the protein reversed these harmful effects in animal models. The discovery could open the door to new treatments for multiple types of cancer.",
       "link": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
@@ -612,16 +702,6 @@
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1796560314000
-    },
-    {
-      "title": "Svenska banker måste själva skydda sig mot AI-attacker",
-      "description": "Jamie Dimon, vd för JPMorgan, jämförde användandet av avancerade AI-modeller för cyberförsvar med att köpa brandsläckare av pyromaner. I Sverige säger Finansinspektionen att de finansiella företagen själva ansvarar för att klara hoten. Bland bankerna växer irritationen över vad det kostar att skydda världens finanssystem mot cyberangrepp, skriver Financial Times. Chefer på två andra storbanker klagade […]",
-      "link": "https://www.dagensps.se/foretag/svenska-banker-maste-sjalva-skydda-sig-mot-ai-attacker/",
-      "guid": "https://www.dagensps.se/?p=1700003",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/dagens-ps-3-2.png",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1796559632000
     },
     {
       "title": "Griljerad ”julskinka” av rotselleri med äpple",
@@ -672,36 +752,6 @@
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1796558400000
-    },
-    {
-      "title": "Kommunen vann tvist: Bolag får betala 3,7 miljoner",
-      "description": "Umeå kommun sålde en fastighet till ett bolag som skulle driva verksamhet men i stället hyrde ut. Nu straffas bolaget med 3,7 miljoner. Fastighetsbolaget bakom Northbike köpte 2023 en fastighet av Umeå kommun. Köpet var för att Northbike skulle driva verksamhet i fastigheten, men man flyttade aldrig in.I stället hyrde man ut lokalerna till två […]",
-      "link": "https://www.dagensps.se/foretag/kommunen-vann-tvist-bolag-far-betala-37-miljoner/",
-      "guid": "https://www.dagensps.se/?p=1699986",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/sdloc530340smk-nh-300x300.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1796558248000
-    },
-    {
-      "title": "Johaug fick kramp i Valencias maraton och klarade inte OS-kvalgränsen: ”Det gick helt enkelt inte”",
-      "description": "Det såg länge lovande ut för Therese Johaugs OS-ambitioner i Valencias maraton, men till slut sa musklerna ifrån.",
-      "link": "https://yle.fi/a/7-10109964?origin=rss",
-      "guid": "https://yle.fi/a/7-10109964",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796557140000
-    },
-    {
-      "title": "När Karin Collins flyttade tillbaka hem såg hon enorm potential i sitt Hangö",
-      "description": "Karin Collins är nominerad till Svenska Yles litteraturpris för romanen Bruno.",
-      "link": "https://yle.fi/a/7-10109610?origin=rss",
-      "guid": "https://yle.fi/a/7-10109610",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1796556302000
     },
     {
       "title": "Tekken och Nike släpper King-kollektion",
@@ -774,21 +824,21 @@
       "timestamp": 1796547600000
     },
     {
-      "title": "Livesänd hockeyfest - se söndagens matcher här",
-      "description": "Jakt på avancemang och kamp för överlevnad. På söndagen är det hockeyfest på Mitt i, med hela fyra livesända matcher i Hockeyettan här på sajten. Och du som är +Allt-kund missar inte en sekund av helgens hockeydramatik med ditt lokala lag.",
-      "link": "https://www.mitti.se/sport/livesand-hockeyfest-se-sondagens-drama-har/",
-      "guid": "db59f5d3-93d3-4175-b8e4-07376f6e9420",
-      "image": "https://static.bonniernews.se/ba/1b81bde4-6105-4f93-920d-7bf625d9f577.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1796547600000
-    },
-    {
       "title": "Så blev militärens ö en oas för barnfamiljer",
       "description": "Man hälsar på alla man möter, och hälsar de inte tillbaka så vet man att de inte är Rindöbor. Så kan man sammanfatta en del av andan på ön som gått från kamoflage till lediga fritidskläder.",
       "link": "https://www.mitti.se/stockholm/vaxholm/sa-blev-militarens-o-en-oas-for-barnfamiljer/",
       "guid": "4194efef-0c74-54b1-8b4f-1ffbf9aa83c4",
       "image": "https://static.bonniernews.se/ba/d6cc564b-e781-4956-acfc-5970fc6b216d.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1796547600000
+    },
+    {
+      "title": "Livesänd hockeyfest - se söndagens matcher här",
+      "description": "Jakt på avancemang och kamp för överlevnad. På söndagen är det hockeyfest på Mitt i, med hela fyra livesända matcher i Hockeyettan här på sajten. Och du som är +Allt-kund missar inte en sekund av helgens hockeydramatik med ditt lokala lag.",
+      "link": "https://www.mitti.se/sport/livesand-hockeyfest-se-sondagens-drama-har/",
+      "guid": "db59f5d3-93d3-4175-b8e4-07376f6e9420",
+      "image": "https://static.bonniernews.se/ba/1b81bde4-6105-4f93-920d-7bf625d9f577.jpeg?width=600",
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1796547600000
@@ -884,21 +934,21 @@
       "timestamp": 1796536800000
     },
     {
-      "title": "Rusning till nya maraton efter julklappsbeskedet",
-      "description": "När HUI Research meddelade att årets julklapp 2026 är startnumret blev det anstormning till norrorts första maratonlopp som arrangeras av Täby IS nästa år. – Plötsligt var det många som tänkte på löpning.",
-      "link": "https://www.mitti.se/stockholm/danderyd/rusning-till-nya-maraton-efter-julklappsbeskedet/",
-      "guid": "d846fe7c-4142-5446-8a10-d7fb9ddf50f6",
-      "image": "https://static.bonniernews.se/ba/ccb7cf9c-791d-4f41-bbd0-6e7025396c30.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1796536800000
-    },
-    {
       "title": "Isabella kan vara sig själv på pubkvällen",
       "description": "Vissa personer med funktionsnedsättning är sociala, andra har svårt att ta sig ut och träffa folk. Nu satsar kommunen på pubkvällar och fler aktiviteter i Upplands Väsby för målgruppen. – Här får alla vara som de är, säger Isabella Jörgensen.",
       "link": "https://www.mitti.se/stockholm/upplands-vasby/isabella-kan-vara-sig-sjalv-pa-pubkvallen/",
       "guid": "af678421-b646-505b-a04c-65941d8fb412",
       "image": "https://static.bonniernews.se/ba/3f0539b9-178d-44b3-ae79-3b118d200971.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1796536800000
+    },
+    {
+      "title": "Rusning till nya maraton efter julklappsbeskedet",
+      "description": "När HUI Research meddelade att årets julklapp 2026 är startnumret blev det anstormning till norrorts första maratonlopp som arrangeras av Täby IS nästa år. – Plötsligt var det många som tänkte på löpning.",
+      "link": "https://www.mitti.se/stockholm/danderyd/rusning-till-nya-maraton-efter-julklappsbeskedet/",
+      "guid": "d846fe7c-4142-5446-8a10-d7fb9ddf50f6",
+      "image": "https://static.bonniernews.se/ba/ccb7cf9c-791d-4f41-bbd0-6e7025396c30.jpeg?width=600",
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1796536800000
@@ -1374,26 +1424,6 @@
       "timestamp": 1796461200000
     },
     {
-      "title": "Polisen ryckte ut när försvunna paket såldes i ny popup",
-      "description": "Intresset var stort när popup öppnade i Kista galleria. Försäljningen av borttappade paket med hemligt innehåll väckte så stort intresse att polisen kallades dit.",
-      "link": "https://www.mitti.se/stockholm/jarva/polisen-ryckte-ut-nar-forsvunna-paket-saldes-i-ny-popup/",
-      "guid": "a96fad09-e5e3-47be-9802-a1a2b7ca9d75",
-      "image": "https://static.bonniernews.se/ba/a53e8e97-e76e-4a97-932b-8408e5d57beb.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1796461200000
-    },
-    {
-      "title": "Cykelpendlare vid E4:an får bredare bana",
-      "description": "En etapp i det viktiga cykelstråket längs Södertäljevägen/E4 är nu färdigbyggd i Västertorp.",
-      "link": "https://www.mitti.se/stockholm/hagersten-alvsjo/cykelpendlare-vid-e4-an-far-bredare-bana/",
-      "guid": "5309ef36-4361-43e4-97e2-2dd7c0ed69d6",
-      "image": "https://static.bonniernews.se/ba/c1682e32-eef3-4ecc-b0a7-8e5b772a3711.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1796460120000
-    },
-    {
       "title": "Det blir dyrare att åka buss i Östergötland",
       "description": "Men du får ta med en kompis på helgen Den som har levt de senaste åren har väl märkt att allt blir stadigt dyrare hela tiden och det är något som folk som åker kollektivt i Östergötland nu kommer märka av lite också. Från och med februari 2027 kommer det nämligen bli nya priser för kollektivtrafiken i länet. Den genomsnittliga kostnaden ökar med två procent vilket ju inte är så dramatiskt. För den som reser i städerna förblir priset på en enkelbiljett 35 kronor. Däremot får de som köper ett 30-dagarskort för hela länet räkna med en prislapp som stiger från dagens 1 390 kronor till 1 435 kronor. Östgötatrafiken säger dock att det finns en tydlig strategi bakom de nya priserna då de planerar att det ska bli mer förmånligt att välja bussen eller tåget framför bilen för de längre resorna. Detta vill man lyckas med genom att erbjuda ett något lägre pris till pendlare som reser från orter som Söderköping, Vikingstad, Ljungsbro eller Linghem in mot städerna. Genom detta hoppas man att få fler att ställa bilen och då försöka nå större miljövinster. Det populära helgerbjudandet \"Res 2 för 1\" ska dock bli en permanent del av utbudet, vilket innebär att alla med ett giltigt månads- eller årskort kan fortsätta ta med sig en vän utan extra kostnad under helger och röda dagar. Läs vidare och kommentera: https://feber.se/fordon/det-blir-dyrare-att-aka-buss-i-ostergotland/500464/ Läs mer om Östgötatrafiken , kollektivtrafik , Östergötland",
       "link": "https://feber.se/fordon/det-blir-dyrare-att-aka-buss-i-ostergotland/500464/?utm_source=rss&utm_medium=feed",
@@ -1412,16 +1442,6 @@
       "source": "Världens Historia",
       "sourceKey": "https://varldenshistoria.se/feed/rss",
       "timestamp": 1796457600000
-    },
-    {
-      "title": "Drygt 1 100 fritidskort i Järfälla brinner inne",
-      "description": "Fler än vart femte beviljat fritidskort i Järfälla blir liggande oanvänt, enligt ny statistik.",
-      "link": "https://www.mitti.se/stockholm/jarfalla/drygt-1-100-fritidskort-i-jarfalla-brinner-inne/",
-      "guid": "a8c06494-43a7-4212-85df-534dacc8f98b",
-      "image": "https://static.bonniernews.se/ba/ac1ca1a8-8e00-4b38-90cb-5c046b4dc9f6.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1796454420000
     },
     {
       "title": "YouTube slutar betala för AI-musik",
@@ -2384,16 +2404,6 @@
       "timestamp": 1796214320000
     },
     {
-      "title": "Miljardsmäll för Microsoft efter Outlook-kaoset",
-      "description": "För några veckor sedan låg Outlook och andra Microsoft 365-tjänster nere under nästan ett dygn, något som skapade stor frustration runt om i världen. Enligt Microsofts egna beräkningar kan tillväxten under det nuvarande räkenskapsåret komma att sänkas med 1-2 procent som en direkt följd av driftstörningarna. Det innebär att företaget går miste om uppemot 500 miljoner dollar (5,2 miljarder svenska kronor) i intäkter, rapporterar CNBC . – Vårt varumärke bygger på förtroende och för att tala klarspråk så gjorde vi världen besviken, säger Microsofts affärschef Judson Althoff i en kommentar. Som en reaktion på beräkningarna backade Microsoft-aktien med två procent under tisdagens handel på Nasdaq-börsen.",
-      "link": "https://computersweden.se/article/4255656/miljardsmall-for-microsoft-efter-outlook-kaoset.html",
-      "guid": "https://computersweden.se/article/4255656/miljardsmall-for-microsoft-efter-outlook-kaoset.html",
-      "image": "https://computersweden.se/wp-content/uploads/2026/11/4248356-0-65707300-1794570875-shutterstock_2108335628.jpg?quality=50&#038;strip=all",
-      "source": "Computer Sweden",
-      "sourceKey": "https://computersweden.se/feed/",
-      "timestamp": 1796212570000
-    },
-    {
       "title": "Rostad rödkål med lingonvinägrett och rökta mandlar",
       "description": "En vacker och fräsch rätt som bryter av julbordets tyngre smaker. Rödkålen rostas tills den får lätt krispiga kanter och serveras med en syrlig lingonvinägrett och rökta mandlar som ger både crunch och djup.",
       "link": "https://alltommat.expressen.se/recept/rostad-rodkal-med-lingonvinagrett-och-rokta-mandlar/",
@@ -2632,16 +2642,6 @@
       "source": "Världens Historia",
       "sourceKey": "https://varldenshistoria.se/feed/rss",
       "timestamp": 1796061600000
-    },
-    {
-      "title": "”Varje skattjägares dröm”: Amatörarkeologer hittar tre olika pistoler från andra världskriget",
-      "description": "De tre vapnen är så välbevarade att amatörarkeologerna undrade om de verkligen var från andra världskriget. Nu hoppas de kunna blottlägga historien bakom det ovanliga fyndet.",
-      "link": "https://varldenshistoria.se/krig/andra-varldskriget/varje-skattjagares-drom-amatorarkeologer-hittar-tre-olika-pistoler-fran-andra-varldskriget/",
-      "guid": "06bab027-2b97-40eb-97dc-c009440f52b7",
-      "image": "https://static.bonniernews.se/ba/21a18981-b5d7-4405-a6f9-ad17e6970879.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1796050800000
     },
     {
       "title": "HTV: Sammandrag | Västerås 1-0 Hammarby",
