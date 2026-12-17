@@ -1,8 +1,1048 @@
 window.KALLRUMMET_NEWS_CACHE = {
-  "updatedAt": "2026-12-17T12:02:30.065Z",
+  "updatedAt": "2026-12-17T19:27:37.574Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Sachsen-Anhalt kan få betala dyrt för AfD:s vilja att avskaffa rundradion",
+      "description": "I tyska Sachsen-Anhalt vill ytterhögern bli av med rundradion. Att säga upp de gällande kontrakten kan ändå komma att bli en dyr lösning för invånarna.",
+      "link": "https://yle.fi/a/7-10110674?origin=rss",
+      "guid": "https://yle.fi/a/7-10110674",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797534578000
+    },
+    {
+      "title": "Nu finns Muse till Windows",
+      "description": "Låt Metas AI-agent styra din dator Meta släpper nu en Muse-app för Windows, något som gör att även PC-användare kan börja låta AI-agenten ta hand om olika uppgifter i vardagen. Sedan Meta släppte Muse till macOS i september har AI-agenten fått en del hyllningar, även om den initialt hade lite problem med dataläckor. Det går att ge Muse rättigheter att använda datorn vilket ger den möjlighet att utföra fler uppgifter åt användaren, men det ger givetvis även agenten mer tillgång till data. Förutom macOS finns Muse sedan tidigare till iPhone, iPad, Apple Watch och Android. Muse till Windows hittas på Microsoft Store på länken nedan. Läs vidare och kommentera: https://feber.se/internet/nu-finns-muse-till-windows/500960/ Läs mer om Muse , Windows , macOS , AI , AI-agent",
+      "link": "https://feber.se/internet/nu-finns-muse-till-windows/500960/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/internet/nu-finns-muse-till-windows/500960/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797534000000
+    },
+    {
+      "title": "Helsingfors skridskoklubb måste betala tillbaka 100 000 euro efter att inte ha ingripit i olämpligt tränarbeteende",
+      "description": "Helsingfors stad kräver tillbaka närmare 100 000 euro i beviljade stöd av Helsingfors Skridskoklubb. Ännu obeviljade stöd på omkring 50 000 euro dras också in.",
+      "link": "https://yle.fi/a/7-10110699?origin=rss",
+      "guid": "https://yle.fi/a/7-10110699",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797533758000
+    },
+    {
+      "title": "M-profilen efter Tyresörånet: Stärk rätten att försvara sig",
+      "description": "Ett par i 60-årsåldern blev natten till torsdag fastbundna av maskerade rånare i sin villa i Tyresö. Nu vill riksdagsledamoten Fredrik Kärrholm (M) stärka rätten att försvara sig. – Det här är en av de värsta formerna av brottslighet vi har i Sverige, säger han.",
+      "link": "https://www.expressen.se/nyheter/sverige/m-profilen-efter-tyresoranet-stark-ratten-att-forsvara-sig/",
+      "guid": "https://www.expressen.se/nyheter/sverige/m-profilen-efter-tyresoranet-stark-ratten-att-forsvara-sig/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797533285000
+    },
+    {
+      "title": "Brand på äldreboende",
+      "description": "En allvarligt skadad",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=b2e2d819-c5fb-4413-8a8d-806e17505bff",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b2e2d819-c5fb-4413-8a8d-806e17505bff",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797532337000
+    },
+    {
+      "title": "Gemini for Home får kortfattat svarsläge",
+      "description": "Nu går den verkligen rakt på sak Google har rullat ut en ny uppdatering för Gemini for Home med ett nytt mer kortfattat svarsläge som ser till att Gemini håller sig kort och går rakt på sak. Inställningen hittas i en ny meny för svarsstil och röst, där det vanliga standardläget fortfarande finns kvar. Under de kommande veckorna får smarta skärmar ett lyft med större svar med mer innehåll. Det ska innebära att du får helskärmsbilder med bildtext när du frågar hur något ser ut, rader av bildkort som går att bläddra i med fingret eller rösten för bredare frågor, och uppdaterade vyer för både börskurser och sportresultat med spelscheman och liveresultat. Sist men inte minst smyger Google in en dos julstämning med en egen röst för jultomten på engelska. Läs vidare och kommentera: https://feber.se/internet/gemini-for-home-far-kortfattat-svarslage/500956/ Läs mer om Gemini for Home , Gemini , röstassistent , smart skärm",
+      "link": "https://feber.se/internet/gemini-for-home-far-kortfattat-svarslage/500956/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/internet/gemini-for-home-far-kortfattat-svarslage/500956/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797532200000
+    },
+    {
+      "title": "Rekordhöga bostadspriser i Nacka",
+      "description": "Priserna för villor och lägenheter i Nacka har nått nya rekordnivåer under 2026.",
+      "link": "https://www.mitti.se/stockholm/nacka/rekordhoga-bostadspriser-i-nacka/",
+      "guid": "00a7f4fe-edaf-4b06-a2e0-421331a1c9f5",
+      "image": "https://static.bonniernews.se/ba/b063066c-f19d-4eee-a760-e32828678816.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797532200000
+    },
+    {
+      "title": "Svenska stridsfordonen duger inte: ”Måste vara säkra”",
+      "description": "Tjeckien har fått sina första stridsfordon från Hägglunds. Problemet är att de inte klarar testerna och nu försenas ett halvår. Det är en stororder från BAE Systems Hägglunds i Örnsköldsvik det handlar om – och ett rejält bakslag när missade prov i Tjeckien gör att de försenas ett halvår. Ordern på 246 stridsfordon är värd […]",
+      "link": "https://www.dagensps.se/varlden/svenska-stridsfordonen-duger-inte-maste-vara-sakra/",
+      "guid": "https://www.dagensps.se/?p=1703691",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/sdlhybjrckbaiy-nh-300x300.webp",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797531130000
+    },
+    {
+      "title": "Google låter skolor slippa AI",
+      "description": "Får även betala 1 miljard dollar i böter Google har ingått en förlikning med den amerikanska federala handelskommissionen Federal Trade Commission (FTC) som innebär att man ska betala 1 miljard dollar i böter samt tillåta skolor och målsmän till elever att använda Googles sökmotor utan AI-funktionalitet. Google meddelade tidigare i år att man skulle stänga av tillgången till sina AI-verktyg på skolkonton, men lät AI-funktionalitet som till exempel AI-översikter i Googles sökmotor finnas kvar utan möjlighet att inaktivera den. Google bekräftar efter förlikningen med FTC att man kommer att ge administratörer för elevers Google-konton möjlighet att välja en version av sökmotorn som saknar AI-funktionalitet. I ett inlägg skriver Google bland annat: \"We've heard clearly from educators, parents, and policymakers that ⁠schools and families want more control over AI products for students.\" Läs vidare och kommentera: https://feber.se/internet/google-later-skolor-slippa-ai/500955/ Läs mer om AI , sökmotor , FTC , Federal Trade Commission , skola , AI-översikter , Google-konton",
+      "link": "https://feber.se/internet/google-later-skolor-slippa-ai/500955/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/internet/google-later-skolor-slippa-ai/500955/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797530400000
+    },
+    {
+      "title": "Bostadsbolag rensade bort tusentals i kön – Kevin förlorade 10 års kötid",
+      "description": "Det kommunala bostadsbolaget har rensat bort tusentals inaktiva användare från kön. Kevin Önder är en av dem. Han trodde han följde instruktionerna, men får inget gehör när han ber att få tillbaka sin kötid. – Jag har varit trogen kund i tio års tid.",
+      "link": "https://www.mitti.se/stockholm/botkyrka/bostadsbolag-rensade-bort-tusentals-i-kon-kevin-forlorade-10-ars-kotid/",
+      "guid": "624cff67-1e5f-4ec4-919f-55bf3c919426",
+      "image": "https://static.bonniernews.se/ba/b0360a65-68c9-465c-a405-bab692a3275f.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797530400000
+    },
+    {
+      "title": "Försvaret: De åtalade är offer – med i en nördklubb",
+      "description": "Prefekten, vice-prefekten och strafförmannen släpps ur häktet. Försvarssidan menar att de är ”offer”, medlemmar i en ”nördklubb”. – Det här är brott, oavsett om de begås på en internatskola, säger åklagare Lisa dos Santos.",
+      "link": "https://www.expressen.se/nyheter/sverige/forsvaret-de-atalade-ar-offer-med-i-en-nordklubb/",
+      "guid": "https://www.expressen.se/nyheter/sverige/forsvaret-de-atalade-ar-offer-med-i-en-nordklubb/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797529377000
+    },
+    {
+      "title": "8BitDo:s nya tangentbord är en hyllning till GameCube",
+      "description": "Är dock avsett för pc-gamers 8BitDo har visat upp ett nytt retrotangentbord för PC-spelare där Nintendos silverfärgade GameCube fått stå för designinspirationen. Tangentbordet Retro 68HE har ett CNC-svarvat chassi i aluminium och är försett med PBT-tangenter med en blank metallisk finish. Vidare har tangentbordet RGB-backlight samt utbytbara gummifötter i tre olika höjder. Eftersom tangentbordet specifikt riktar sig till gamers går det bara att koppla till datorn via USB-C. 8BitDo Retro 68HE är kompatibelt med Windows 10 och senare versioner av Windows. Det går att förbeställa nu för cirka 180 dollar och leveranserna ska dra igång i slutet av februari 2027. Läs vidare och kommentera: https://feber.se/pc/8bitdos-nya-tangentbord-ar-en-hyllning-till-gamecube/500953/ Läs mer om 8BitDo , GameCube , Nintendo , 8BitDo Retro 68HE , tangentbord",
+      "link": "https://feber.se/pc/8bitdos-nya-tangentbord-ar-en-hyllning-till-gamecube/500953/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/pc/8bitdos-nya-tangentbord-ar-en-hyllning-till-gamecube/500953/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797528600000
+    },
+    {
+      "title": "Så ska storbanken stoppa bedragare: Håller inne betalningar",
+      "description": "Nu väljer storbanken ett nytt drag för att stoppa bedragare. Alla överföringar till nya mottagare får en väntetid på fyra timmar. Belgiska bank- och försäkringskoncernen KBC agerar nu mot de bedrägerier som drabbar bankkunder i alla länder. KBC inför en väntetid på fyra timmar på alla överföringar till nya mottagare. Nya säkerhetsåtgärder inkluderar även lägre […]",
+      "link": "https://www.dagensps.se/privatekonomi/sa-ska-storbanken-stoppa-bedragare-haller-inne-betalningar/",
+      "guid": "https://www.dagensps.se/?p=1703674",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/investeringsbedragerier-man-laptop-forlu-8.webp",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797528222000
+    },
+    {
+      "title": "Influensavirus ökar i avloppsvatten",
+      "description": "Nya mätningar av avloppsvatten",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=600fb6a1-8335-4e33-a595-2d8332b97292",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=600fb6a1-8335-4e33-a595-2d8332b97292",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797527920000
+    },
+    {
+      "title": "Julmusten kan ta slut",
+      "description": "Slut på lagret",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=b28b519d-02d9-444f-991c-70f6c27374ff",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b28b519d-02d9-444f-991c-70f6c27374ff",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797527519000
+    },
+    {
+      "title": "Man död efter olycka på E45",
+      "description": "En äldre man har dött efter en trafikolycka på E45 i Mellerud där en lastbil och två bilar var inblandade. Nu utreder polisen händelsen.",
+      "link": "https://www.expressen.se/gt/man-dod-efter-olycka-pa-e45/",
+      "guid": "https://www.expressen.se/gt/man-dod-efter-olycka-pa-e45/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797527238000
+    },
+    {
+      "title": "När snön regnar bort blir det bråttom med att förhindra översvämningar och halka",
+      "description": "Nu ska snöhögarna bort från gator och gårdar. Regnen får också snön att försvinna, men då bildas stora mängder smältvatten som är illa för gator och källare.",
+      "link": "https://yle.fi/a/7-10110652?origin=rss",
+      "guid": "https://yle.fi/a/7-10110652",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797527047000
+    },
+    {
+      "title": "Modet sviker när 30-plussare tar körkort men livserfarenheten ger ett försprång",
+      "description": "Bara var fjärde 18-åring i Helsingfors har körkort, men ännu färre tar det efter 30. Livserfarenhet är en fördel för den som börjar köra senare, säger experten.",
+      "link": "https://yle.fi/a/7-10110282?origin=rss",
+      "guid": "https://yle.fi/a/7-10110282",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797526845000
+    },
+    {
+      "title": "Fiskbord, julkorv, smårätter och juliga drycker – här hittar du alla recept från Äntligen jul på Strömsö",
+      "description": "Kockarna Michael Björklund och Paul Svensson och sommelieren Ella Grüssner Cromwell-Morgan kommer till din undsättning för att hjälpa dig med julens smaker.",
+      "link": "https://yle.fi/a/7-10110540?origin=rss",
+      "guid": "https://yle.fi/a/7-10110540",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797526825000
+    },
+    {
+      "title": "Den farligaste chefen är den som alltid vill vara perfekt",
+      "description": "KRÖNIKA: En chef som alltid har svaren, aldrig tvekar och vill göra allting rätt kan låta som en drömledare. Men tänk om det är precis tvärtom? I denna artikel belyser vi tystnadens retorik och om hur du får organisationen att dansa framåt. I ett samtal om retorik, människor och ledarskap beskriver föreläsaren Christer Olsson en […]",
+      "link": "https://www.dagensps.se/karriar/ledarskap/den-farligaste-chefen-ar-den-som-alltid-vill-vara-perfekt/",
+      "guid": "https://www.dagensps.se/?p=1703636",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/unknown.jpeg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797526816000
+    },
+    {
+      "title": "Kabinett som matchar Billie Joe Armstrongs förstärkare",
+      "description": "Bara 500 exemplar blir till Tidigare i år skrev vi att Marshall och Billie Joe Armstrong som är frontman i Green Day släppt förstärkaren 1959BJA tillsammans - babyblå till färgen. Den stod ovanpå ett lika blått gitarrkabinett. Folk började fråga om kabinettet vilket fått Marshall att även tillverka det - om än bara i 500 exemplar. Precis som förstärkaren är det inspirerat av Billie Joes ikoniska gitarr Blue. 1960AXBJA som kabinettet heter baseras på Marshall 1960AX och det släpps idag till ett pris av 14.999 kronor. Läs vidare och kommentera: https://feber.se/pryl/kabinett-som-matchar-billie-joe-armstrongs-forstarkare/500952/ Läs mer om Marshall , Billie Joe Armstrong , Green Day , 1960AXBJA , gitarrkabinett , Marshall 1960AX , Blue",
+      "link": "https://feber.se/pryl/kabinett-som-matchar-billie-joe-armstrongs-forstarkare/500952/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/pryl/kabinett-som-matchar-billie-joe-armstrongs-forstarkare/500952/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797526800000
+    },
+    {
+      "title": "Skicka önskelistan till tomten – från Centralen",
+      "description": "Fram till den 27 december råder det hög julstämning på Stockholms centralstation. En ny installation låter de yngsta besökarna skicka sina hälsningar direkt till tomten.",
+      "link": "https://www.mitti.se/stockholm/vasastan-norrmalm/skicka-onskelistan-till-tomten-fran-centralen/",
+      "guid": "dc85c499-4f33-4173-bf8f-f9a4233d39e4",
+      "image": "https://static.bonniernews.se/ba/e61b5846-a236-40c9-9ba9-bcd9e617da38.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797526800000
+    },
+    {
+      "title": "Bad Bunny eller Taylor Swift? Ni väljer vad vi producerar i kväll – chatta med Replokalen!",
+      "description": "Stig in i Replokalen och kom med förslag. Du är med i bandet.",
+      "link": "https://yle.fi/a/7-10105001?origin=rss",
+      "guid": "https://yle.fi/a/7-10105001",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797526514000
+    },
+    {
+      "title": "Edward Bloms lättnad efter klädpaniken inför Nobel",
+      "description": "Edward Blom drabbades av svår klädpanik inför Nobelfesten. Nu kan han andas ut – stilexperten Fredrik af Klercker har sagt sitt. – Värt all min oro innan, säger Edward Blom.",
+      "link": "https://www.expressen.se/nyheter/sverige/edward-bloms-lattnad-efter-kladpaniken-infor-nobel/",
+      "guid": "https://www.expressen.se/nyheter/sverige/edward-bloms-lattnad-efter-kladpaniken-infor-nobel/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797525571000
+    },
+    {
+      "title": "Stal betalterminaler, bluffade till sig presentkort och fick chefsjobb – misstänks nu för över 180 brott",
+      "description": "En man kopplad till ett omfattande bankbedrägeri har flera tidigare domar. Vi har utrett vem han är.",
+      "link": "https://yle.fi/a/7-10110591?origin=rss",
+      "guid": "https://yle.fi/a/7-10110591",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797525006000
+    },
+    {
+      "title": "Nu har BMW tillverkat 100.000 iX3",
+      "description": "Tog under ett år För mindre än ett år sedan drog BMW igång serietillverkningen av modellen iX3. Nu når man en viktig milstolpe eftersom man har passerat 100.000 tillverkade exemplar på fabriken i Debrecen, Ungern. Det här är den snabbaste upprampningen i produktion som BMW någonsin har gjort och tidigare än planerat fick ett tredje arbetsskift införas för att kunna möta efterfrågan. Fabriken är den första inom BMW Group att tillverka den nya Neue Klasse-generation av bilar. Förra månaden började man även att tillverka iX4 här. Läs vidare och kommentera: https://feber.se/bil/nu-har-bmw-tillverkat-100000-ix3/500950/ Läs mer om BMW iX3 , BMW iX4 , Neue Klasse , elbil , Debrecen , milstolpe , tillverkning",
+      "link": "https://feber.se/bil/nu-har-bmw-tillverkat-100000-ix3/500950/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/bil/nu-har-bmw-tillverkat-100000-ix3/500950/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797525000000
+    },
+    {
+      "title": "Skyddsfilm ska stoppa stenskott – men klarar inte ens en säsong",
+      "description": "En tunn skyddsfilm ska kunna rädda vindrutan från stenskott. Ett franskt laboratorietest visar på en tydlig skyddseffekt, men när Folksam provade tekniken blev sikten så dålig att fyra av tio bilar var tvungna att avbryta testet redan första säsongen. Stenskott är ett dyrt bekymmer för svenska bilägare. Under 2025 anmäldes 620 308 glasskador på personbilar, […]",
+      "link": "https://www.dagensps.se/motor/skyddsfilm-ska-stoppa-stenskott-men-klarar-inte-ens-en-sasong/",
+      "guid": "https://www.dagensps.se/?p=1703544",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/stenskott.png",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797524771000
+    },
+    {
+      "title": "Nyhagen och Översättra inte längre en egen tätort",
+      "description": "Färre små tätorter i Österåker när Åkersberga fortsätter växa.",
+      "link": "https://www.mitti.se/stockholm/osteraker/nyhagen-och-oversattra-inte-langre-en-egen-tatort/",
+      "guid": "af26e078-64ff-4270-acaf-878d7da50fbc",
+      "image": "https://static.bonniernews.se/ba/62b6a072-385d-4f0a-921b-22a85b9a6614.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797524040000
+    },
+    {
+      "title": "Din goda ost kan ge dig cancer",
+      "description": "Råd & Rön har testat fyra ostar inför nya EU-regler Vid årsskiftet införs nya EU-gränsvärden för aromatiska mineraloljekolväten (MOAH), ämnen som kan vara cancerframkallande och lätt tas upp av feta livsmedel via exempelvis ostvax. Inför skärpningen har Råd & Rön testat fyra vaxade ostar: Babybel Original, julosten Bonalpi Austrian Edam, Wernersson Blå Gourmet och Snowdonia Black Bomber Extra Mature Cheddar. I deras tester innehöll cheddarosten från Snowdonia hela 26 gånger mer MOAH än det kommande gränsvärdet på 1 milligram per kilo, med de högsta halterna i det yttersta lagret närmast vaxet. Babybel och Wernersson hamnade betydligt lägre, medan julosten från Bonalpi klarade sig bäst med halter under mätbar nivå. Nu säger Snowdonias svenska distributör att man byter till ett växtbaserat vax vid årsskiftet, och även Wernersson samt Babybel-ägaren The Bel Group testar eller tittar på växtbaserade alternativ. Hela granskningen och samtliga labbdata finns att läsa hos Råd & Rön . Läs vidare och kommentera: https://feber.se/samhalle/din-goda-ost-kan-ge-dig-cancer/500970/ Läs mer om cheddarost , mineralolja , DN , livsmedel , vax",
+      "link": "https://feber.se/samhalle/din-goda-ost-kan-ge-dig-cancer/500970/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/samhalle/din-goda-ost-kan-ge-dig-cancer/500970/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797523800000
+    },
+    {
+      "title": "”Potthåls-anställda” plågar svenska arbetsplatser – cheferna blundar",
+      "description": "De missar deadlines, smiter från ansvar och låter kollegorna göra jobbet. Fenomenet har fått ett namn i Storbritannien: ”Potthåls-anställda”. Svenska undersökningar pekar på att problemet finns även här. Det brittiska begreppet ”pothole employees” beskriver medarbetare som skapar problem för resten av arbetsgruppen. Precis som potthål i vägen tvingar bilister att väja får kollegorna anpassa sig […]",
+      "link": "https://www.dagensps.se/foretag/potthals-anstallda-plagar-svenska-arbetsplatser-cheferna-blundar/",
+      "guid": "https://www.dagensps.se/?p=1703665",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/pothole.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797523592000
+    },
+    {
+      "title": "Kortfilm där allt är i papper",
+      "description": "Gjord i hemmagaraget Julian Curi som driver YouTube-kanalen Righteous Robot är en riktig fena på att pappersfigurer som han sedan filmar, helt och hållet i sitt hemmagarage. För två år sedan gjorde han pappersfilmen Gruff som ni kan se här nedan och nyligen släppte han sin senaste film Knight and the Snail som ni kan se här ovan. Vackert! Läs vidare och kommentera: https://feber.se/film/kortfilm-dar-allt-ar-i-papper/500928/ Läs mer om Righteous Robot , Julian Curi , Knight and the Snail , kortfilm , YouTube",
+      "link": "https://feber.se/film/kortfilm-dar-allt-ar-i-papper/500928/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/film/kortfilm-dar-allt-ar-i-papper/500928/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797523200000
+    },
+    {
+      "title": "Rekordmånga TBE-fall i Stockholm",
+      "description": "Fler har smittats av TBE i Stockholms län 2026 jämfört med föregående fyra år. – Stockholm klassas som ett högriskområde, säger smittskyddsläkaren Charlotta Rydgård.",
+      "link": "https://www.mitti.se/stockholm/lanet/rekordmanga-tbe-fall-i-stockholm/",
+      "guid": "82c79cc4-7cc9-48b6-9730-dd836afab11f",
+      "image": "https://static.bonniernews.se/ba/3e5eb453-bc22-4382-b0dd-096ffcb1148d.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797523200000
+    },
+    {
+      "title": "Rösta på Vegatoppen 17 till 22 december",
+      "description": "Daniela Fogelholm och Mikael Kurkiala är utmanare på Vegatoppen den här gången.",
+      "link": "https://yle.fi/a/7-10110534?origin=rss",
+      "guid": "https://yle.fi/a/7-10110534",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797523094000
+    },
+    {
+      "title": "Röstar ja till att häva Trumps Epstein-veto",
+      "description": "Representanthuset har röstat ja till att häva det veto som president Donald Trump lagt mot en lag om att mer material om sexförbrytaren Jeffrey Epstein ska lämnas ut. Senare gjorde även senaten det.",
+      "link": "https://www.expressen.se/nyheter/varlden/rostar-ja-till-att-hava-trumps-epstein-veto/",
+      "guid": "https://www.expressen.se/nyheter/varlden/rostar-ja-till-att-hava-trumps-epstein-veto/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797522566000
+    },
+    {
+      "title": "Stockholms företagsökning större än sju län tillsammans",
+      "description": "Stockholms län har 116 179 fler företag än vid millennieskiftet, visar statistik som Spiris har sammanställt. Det är fler än vad som finns i de sju län som har minst företag. Antalet företag i Stockholms län ökade med 116 179 mellan januari år 2000 och november 2026, visar Bolagsverkets statistik som Visma Spiris redovisar i […]",
+      "link": "https://www.dagensps.se/foretag/stockholms-foretagsokning-storre-an-sju-lan-tillsammans/",
+      "guid": "https://www.dagensps.se/?p=1703613",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/dagens-ps-27.png",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797522481000
+    },
+    {
+      "title": "De första räddningspersonerna som studerat på svenska i Helsingfors fick sin examen",
+      "description": "Den första gruppen räddningspersoner som studerat på svenska i Helsingfors blev på torsdagen utexaminerade vid Helsingfors Räddningsskola.",
+      "link": "https://yle.fi/a/7-10110709?origin=rss",
+      "guid": "https://yle.fi/a/7-10110709",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797522291000
+    },
+    {
+      "title": "De rasar mot SL:s stympning av busslinjen: ”Blir jätteproblem”",
+      "description": "Bussen slutade rulla till sjukhuset. I stället hänvisas resenärerna till byte i centrala Sundbyberg – via en tunnel. Flera har reagerat på förändringen, så även en busschaufför.",
+      "link": "https://www.mitti.se/stockholm/sundbyberg/de-rasar-mot-sl-s-stympning-av-busslinjen-blir-jatteproblem/",
+      "guid": "4f61aa50-2e80-49c7-bfd3-6e5160d8009e",
+      "image": "https://static.bonniernews.se/ba/3d68800f-7f7d-496b-a803-705435a1c70c.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797522151000
+    },
+    {
+      "title": "USA:s kongress röstade för att upphäva Trumps veto om Epsteinfilerna",
+      "description": "Både representanthuset och senaten röstade för att upphäva vetot mot lagförslaget om att offentliggöra fler dokument ur Epsteinfilerna.",
+      "link": "https://yle.fi/a/7-10110703?origin=rss",
+      "guid": "https://yle.fi/a/7-10110703",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797521954000
+    },
+    {
+      "title": "Ny soplag vid årsskiftet – men här dröjer de nya kärlen",
+      "description": "Från nyår ska alla kunna sortera förpackningar inpå husknuten. Men Sollentuna ligger efter. Här får villaägarna vänta på sina nya sopkärl med fler fack.",
+      "link": "https://www.mitti.se/stockholm/sollentuna/ny-lag-vid-arsskiftet-men-i-sollentuna-drojer-de-nya-sopkarlen/",
+      "guid": "0309c800-8e97-4f96-9b09-efc05f8278c9",
+      "image": "https://static.bonniernews.se/ba/6565e0b8-4ac7-4363-92d9-0dcbbee2d25f.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797521819000
+    },
+    {
+      "title": "Historisk dom: Finlands klimatplan höll inte måttet och regeringen måste börja om",
+      "description": "Högsta förvaltningsdomstolen har upphävt regeringens beslut om en långsiktig klimatplan. Det är första segern i en klimaträttegång i Finland.",
+      "link": "https://yle.fi/a/7-10110702?origin=rss",
+      "guid": "https://yle.fi/a/7-10110702",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797521429000
+    },
+    {
+      "title": "Zelenskyjs liv ska bli film",
+      "description": "Sebastian Stan ska återigen spela president Nu får vi veta att Ukrainas president Volodymyr Zelenskyj s liv ska bli biofilm. I huvudrollen ser vi skådespelaren Sebastian Stan som ironiskt nog spelade Donald Trump i \"The Apprentice\". Filmen kommer att baseras på boken \"The Showman\" som är skriven av Simon Shuster som är journalist på Time Magazine. Craig Gillespie som ligger bakom filmer som Supergirl och I, Tonya ska regissera. Volodymyrs tidigare karriär Bonusklipp nedan som visar scener från \"Servant of the People\" som är en ukrainsk politisk satir- och komediserie som kördes i tre säsonger av mellan 2015 och 2019. Serien är producerad av produktionsbolaget Kvartal 95 som Volodymyr Zelenskyj grundat. Innan han blev president hade han en karriär inom komedi och underhållning. I serien spelar Volodymyr historieläraren Vasyl Holoborodko som oväntat väljs till president efter en viral utskällning mot korruption. Serien gav namn åt ett verkligt parti som registrerades 2018 och som Zelenskyj vann presidentvalet 2019 med. Läs vidare och kommentera: https://feber.se/film/zelenskyjs-liv-ska-bli-film/500949/ Läs mer om Volodymyr Zelenskyj , Sebastian Stan , film , biografi , Craig Gillespie , Ukraina , The Showman",
+      "link": "https://feber.se/film/zelenskyjs-liv-ska-bli-film/500949/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/film/zelenskyjs-liv-ska-bli-film/500949/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797521400000
+    },
+    {
+      "title": "Kom till Sverige som flykting – nu värderas hans bolag till biljoner",
+      "description": "Han kom till Sverige från Iran som femåring och växte upp i Bagarmossen. Nu leder Ali Ghodsi ett av världens hetaste AI-bolag. Ali Ghodsi är medgrundare och vd för amerikanska Databricks. Bolaget har på kort tid blivit en av de stora vinnarna i AI-boomen och lockar nu kapital från några av världens tyngsta investerare. I […]",
+      "link": "https://www.dagensps.se/bors-finans/kom-till-sverige-som-flykting-nu-varderas-hans-bolag-till-biljoner/",
+      "guid": "https://www.dagensps.se/?p=1703606",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/ali-ghodsi-databricks-flykting-sverige.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797521066000
+    },
+    {
+      "title": "Här spelas derbyt mellan Karlbergs BK och AIK",
+      "description": "Karlbergs BK från Kungsholmen fick drömlotten i Svenska cupen. Här kommer de lira derbyt mot AIK i februari.",
+      "link": "https://www.mitti.se/stockholm/kungsholmen/har-spelas-derbyt-mellan-karlbergs-bk-och-aik/",
+      "guid": "dfc5e051-3aa5-43a7-a95e-8c2a563b4f01",
+      "image": "https://static.bonniernews.se/ba/fbacb590-8262-49c8-b5a0-e8160c2435fc.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797520592000
+    },
+    {
+      "title": "Polis byter utryckning mot barnböcker",
+      "description": "Ulrika har skrivit en bok som ska få barn att sluta vara rädda för sådana som henne – poliser. Nu överväger hon att leva ut sin dröm. – Det är klart att det hade varit kul att köpa hus i Italien och skriva på heltid.",
+      "link": "https://www.mitti.se/stockholm/kungsholmen/polis-byter-utryckning-mot-barnbocker/",
+      "guid": "43775d5e-ad68-4c05-9a31-fba035727cc6",
+      "image": "https://static.bonniernews.se/ba/245ade47-46dd-4c2e-85fd-88d9728dc5f7.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797520500000
+    },
+    {
+      "title": "Handelsministern: Alice Huang lär åtalas snart",
+      "description": "Lutnick frågas ut i senaten om hur Nvidias avancerade AI-chip kunnat hamna i Kina, i strid mot USA:s strikta exportrestriktioner. USA:s handelsminister Howard Lutnick säger att han förväntar sig att spionanklagade Alice Huang, som haft en affär med Nvidias vd, snart kommer att åtalas. Utifrån vad jag vet förväntar jag mig att Alice Huang och […]",
+      "link": "https://www.dagensps.se/bors-finans/aktier/handelsministern-alice-huang-lar-atalas-snart/",
+      "guid": "https://www.dagensps.se/?p=1703641",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/usas-handelsminister-utfragas-av-senaten.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797520245000
+    },
+    {
+      "title": "Wärtsilä köper tillbaka sina gamla lokaler i Åbo",
+      "description": "Den Wärtsiläfabrik som stängdes 2004 får ny verksamhet när företaget köper tillbaka den av Konepaja Häkkinen.",
+      "link": "https://yle.fi/a/7-10110706?origin=rss",
+      "guid": "https://yle.fi/a/7-10110706",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797519992000
+    },
+    {
+      "title": "S-toppen rasar: ”Vilken verklighet lever hon i?”",
+      "description": "Landsbygdsminister Hanna Mattsson Wagenius (C) tycker att månggifte borde vara lagligt. S-toppen Lawen Redar undrar vilken verklighet statsrådet lever i. – Vi kan inte ha ministrar som agerar nyttig idiot åt hedersförtrycket, säger hon. Även regeringskollegan Romina Pourmokhtari ryter ifrån.",
+      "link": "https://www.expressen.se/nyheter/politik/s-toppen-rasar-vilken-verklighet-lever-hon-i/",
+      "guid": "https://www.expressen.se/nyheter/politik/s-toppen-rasar-vilken-verklighet-lever-hon-i/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797519985000
+    },
+    {
+      "title": "Alisa Vainio tonar ner snacket kring förändringarna i tränarteamet: ”Har gjorts lite för stor grej av det hela”",
+      "description": "Alisa Vainio kommenterar förändringarna i sitt tränarteam för Yle. Stjärnlöparens skokontrakt förblir oförändrat, trots att den nya mentorn arbetar för ett annat skomärke.",
+      "link": "https://yle.fi/a/7-10110711?origin=rss",
+      "guid": "https://yle.fi/a/7-10110711",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797519873000
+    },
+    {
+      "title": "Harvardforskare förvånade över ny upptäckt om menstruation – nu behöver kanske läroböckerna skrivas om",
+      "description": "Kvinnokroppen har eventuellt en särskild förmåga som forskningen kan ha underskattat i årtionden. Det tyder åtminstone en ny studie vid Harvard University på.",
+      "link": "https://illvet.se/halsa/harvardforskare-forvanade-over-ny-upptackt-om-menstruation-nu-behover-kanske-larobockerna-skrivas-om",
+      "guid": "https://illvet.se/halsa/harvardforskare-forvanade-over-ny-upptackt-om-menstruation-nu-behover-kanske-larobockerna-skrivas-om",
+      "image": "",
+      "source": "Illustrerad Vetenskap",
+      "sourceKey": "https://illvet.se/feed/rss",
+      "timestamp": 1797519619000
+    },
+    {
+      "title": "Vilma Anderssons anhöriga om åren före mordet",
+      "description": "Anita har varit anhörig till Vilma Andersson – och har länge sett varningssignaler. Nu berättar hon om åren före styckmordet som Andersson står åtalad för. – Vem är så jävla dum att de inte förstår att en person som är dömd för pedofili inte kommer göra fler brott?, säger hon i Viaplays dokumentär ”Vilma – åren före mordet”.",
+      "link": "https://www.expressen.se/nyheter/krim/vilma-anderssons-anhorige-om-aren-fore-mordet/",
+      "guid": "https://www.expressen.se/nyheter/krim/vilma-anderssons-anhorige-om-aren-fore-mordet/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797519602000
+    },
+    {
+      "title": "Frystorkad krismat nu på beredskapslagret",
+      "description": "Livsmedelsverket har handlat för 125 miljoner För att stärka krisberedskapen i norra Sverige har Livsmedelsverket köpt in frystorkad mat för 125 miljoner kronor. Maten håller i 25 år och det finns bland annat tacogryta, pasta bolognese och vegansk thaigryta att mumsa på. Det finns även frukost i form av kanelgröt och chokladmüsli. Nu har man placerat ut maten i fyra av landets nordligaste län men man säger inte var, utan bara att den finns på Myndigheten för civilt försvars hemliga beredskapslager. Maten ska kunna försörja drabbade vid akuta avgränsade händelser som exempelvis krig tills samhället återigen kan klara livsmedelsförsörjningen. Man har valt de nordligaste länen på grund av deras geografiska lägen och för att regionen är viktig i försvaret av Sverige. Läs vidare och kommentera: https://tjock.se/strupen/frystorkad-krismat-nu-pa-beredskapslagret/500947/ Läs mer om Livsmedelsverket , krisberedskap , frystorkad mat , hållbarhet , beredskapslager",
+      "link": "https://tjock.se/strupen/frystorkad-krismat-nu-pa-beredskapslagret/500947/?utm_source=rss&utm_medium=feed",
+      "guid": "https://tjock.se/strupen/frystorkad-krismat-nu-pa-beredskapslagret/500947/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797519600000
+    },
+    {
+      "title": "Hoefer RV Jasper Travel Trailer",
+      "description": "",
+      "link": "https://uncrate.com/hoefer-rv-jasper-travel-trailer/",
+      "guid": "https://uncrate.com/hoefer-rv-jasper-travel-trailer/",
+      "image": "https://uncrate.com/assets_c/2026/12/hoefer-rv-jasper-travel-trailer-3-thumb-960xauto-194696.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1797519600000
+    },
+    {
+      "title": "Uncrate Quick Ship Gifts",
+      "description": "",
+      "link": "https://uncrate.com/uncrate-quick-ship-gifts/",
+      "guid": "https://uncrate.com/uncrate-quick-ship-gifts/",
+      "image": "https://uncrate.com/assets_c/2025/12/9-11-black-3-thumb-960xauto-187552.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1797518934000
+    },
+    {
+      "title": "Botox kan lindra bruxism, men gör dig inte frisk från spända käkmuskler och tandgnissel",
+      "description": "Bruxism, alltså spända käkar och att gnissla med tänderna utan att vara medveten om det, är en besvärlig åkomma som kan behandlas på olika sätt.",
+      "link": "https://yle.fi/a/7-10110623?origin=rss",
+      "guid": "https://yle.fi/a/7-10110623",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797518838000
+    },
+    {
+      "title": "Krustader med parmesankräm och soltorkad tomat",
+      "description": "Parmesankrämen kan förberedas men krustaderna ska läggas ihop nära servering.",
+      "link": "https://alltommat.expressen.se/recept/krustader-med-parmesankram-och-soltorkad-tomat/",
+      "guid": "https://alltommat.expressen.se/recept/krustader-med-parmesankram-och-soltorkad-tomat/",
+      "image": "",
+      "source": "Allt om Mat",
+      "sourceKey": "https://feeds.expressen.se/alltommat/",
+      "timestamp": 1797518783000
+    },
+    {
+      "title": "Nu rullar nya kommentarerna för alla",
+      "description": "Med giffar Sedan några timmar rullar de nya kommentarerna som standard på Feber. Vi har även lagt till lite saker, som stöd för fetstil och sånt. Och för Frodes skull har vi nu även gifar. Som vanligt, säg till vad ni tycker och om det är något som saknas er! Uppdatering Om du ser gamla, gå upp i menyn uppe till höger och kryssa i \"Nya kommentarer\". Läs vidare och kommentera: https://feber.se/nu-rullar-nya-kommentarerna-for-alla/500967/ Läs mer om Feber , kommentarer , fetstil , gifar",
+      "link": "https://feber.se/nu-rullar-nya-kommentarerna-for-alla/500967/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/nu-rullar-nya-kommentarerna-for-alla/500967/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797518400000
+    },
+    {
+      "title": "Polisen grep man misstänkt för försök till grovt rån i Vasa",
+      "description": "Polisen i Vasa fick under torsdagseftermiddagen rycka ut på uppdrag till Gerby, där en man uppträdde hotfullt.",
+      "link": "https://yle.fi/a/7-10110712?origin=rss",
+      "guid": "https://yle.fi/a/7-10110712",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797518207000
+    },
+    {
+      "title": "Microsoft varnar för pågående attacker mot Windows-servrar",
+      "description": "Microsoft varnar nu för att angripare aktivt utnyttjar sårbarheten IIS2Bleed (CVE-2026-145705) i Windows kärndrivrutin HTTP.sys, rapporterar Bleeping Computer . Sårbarheten gör det möjligt för anfallare att krascha eller fjärrköra kod på Microsofts Internet Information Services-servrar. De kan också komma åt känsliga uppgifter som krypteringsnycklar, säkerhetskopior och lösenord till databaser. Potentiella måltavlor är Sharepoint och webbversionen av Outlook på lokalt installerade Exchange-servrar. Microsoft släppte en säkerhetsuppdatering för sårbarheten den 8 december. Uppdateringen åtgärdar dock inte redan stulna krypteringsnycklar utan administratörer uppmanas att byta ut nycklar och andra uppgifter som kan ha exponerats. Svenska CERT-SE har också publicerat en vägledning för hur man skyddar sig mot sårbarheten och de andra sårbarheter i Microsoft-mjukvara som uppdagats senaste tiden.",
+      "link": "https://computersweden.se/article/4262561/microsoft-varnar-for-pagaende-attacker-mot-windows-servrar.html",
+      "guid": "https://computersweden.se/article/4262561/microsoft-varnar-for-pagaende-attacker-mot-windows-servrar.html",
+      "image": "https://computersweden.se/wp-content/uploads/2026/11/4243282-0-10394400-1793627764-shutterstock_1068375200.jpg?quality=50&#038;strip=all",
+      "source": "Computer Sweden",
+      "sourceKey": "https://computersweden.se/feed/",
+      "timestamp": 1797517822000
+    },
+    {
+      "title": "Google släpper AI-modell med säkerhetsfokus",
+      "description": "Gemini Titanium har redan hittat allvarliga säkerhetsluckor Google har tagit fram en ny Gemini-modell med fokus på säkerhet och på att hitta sårbarheter i olika system. Med Gemini Titanium kan säkerhetsteam genomföra penetrationstester, leta efter skadlig kod och säkerhetsluckor, red teaming och annat i sina system för att hitta sårbarheter som obehöriga kan utnyttja. Google skriver: \"As attackers begin using agents to automate cyberattacks, standard defense is no longer enough. Titanium is built to go beyond what general-purpose models can safely offer, delivering end-to-end frontier performance across the most challenging security-testing workflows.\" Över 100 luckor på två dygn Google uppger att man tillsammans med fem externa forskargrupper hittade över 100 tidigare okända zero day-sårbarheter på 48 timmar i olika system med hjälp av Gemini Titanium. Vidare hittade man 140 sårbarheter i Chromium, kodbasen för Googles egen webbläsare Chrome och många andra webbläsare. Gemini Titanium kommer inte att släppas publikt utan endast bli tillgänglig för Googles samarbetspartners via Googles Fairwind-program. Google har testat Gemini Titanium mot andra AI-modeller i några olika benchmarkprogram. Resultaten från dessa hittas nedan. Läs vidare och kommentera: https://feber.se/internet/google-slapper-ai-modell-med-sakerhetsfokus/500946/ Läs mer om Gemini Titanium , AI , Chromium , cybersäkerhet , Chrome , Gemini , säkerhet",
+      "link": "https://feber.se/internet/google-slapper-ai-modell-med-sakerhetsfokus/500946/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/internet/google-slapper-ai-modell-med-sakerhetsfokus/500946/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797517800000
+    },
+    {
+      "title": "Slutskrollat – EU ger Tiktok 22 miljarder i böter",
+      "description": "EU-kommissionen meddelar att de nu delar ut böter på 1,91 miljarder euro, motsvarande cirka 21,7 miljarder kronor, till Tiktok till följd av brott mot unionens Digital Services Act (DSA). Bötessumman är den största någonsin som kommissionen delat ut. Enligt kommissionen har Tiktok medvetet bortsett från de skadliga effekter som sociala medier-plattformens beroendeframkallande utformning har på användares fysiska och psykiska välmående. Särskilt minderåriga och utsatta vuxna. “Tiktoks designfunktioner, såsom oändlig scroll, automatisk uppspelning, korta videoklipp och starkt anpassade flöden, bidrar till en överdriven och tvångsmässig användning av tjänsten, vilket gör det extremt svårt för många användare att sluta använda den”, skriver EU-kommissionen i ett pressmeddelande. Tiktok behöver nu vidta åtgärder för att minska riskerna som tjänstens utformning medför. Detta innefattar att inaktivera beroendeframkallande funktioner som just oändlig scroll, införa effektiva pauser samt förhindra att minderåriga använder Tiktok på natten. Tiktok har fram till maj 2027 på sig att presentera en handlingsplan för detta. Tiktok själva säger att de starkt motsätter säger beslutet och tänker överklaga. I en kommentar till BBC säger en talesperson för sociala medier-plattformen att EU-kommissionen “valde att bortse från” de förslag på åtgärder man tidigare lagt fram och att beslutet inte grundas på “objektiva bevis”:",
+      "link": "https://computersweden.se/article/4262537/slutskrollat-eu-ger-tiktok-22-miljarder-i-boter.html",
+      "guid": "https://computersweden.se/article/4262537/slutskrollat-eu-ger-tiktok-22-miljarder-i-boter.html",
+      "image": "https://computersweden.se/wp-content/uploads/2026/11/4247416-0-75672100-1794406502-guillaume-perigois-0NRkVddA2fw-unsplash.jpg?quality=50&#038;strip=all",
+      "source": "Computer Sweden",
+      "sourceKey": "https://computersweden.se/feed/",
+      "timestamp": 1797517765000
+    },
+    {
+      "title": "Ryssland försöker kapa finska Signal-konton",
+      "description": "Finlands underrättelsetjänst Skyddspolisen skriver att Ryssland försökt kapa finländares konton i meddelandetjänster. Det hela uppmärksammades först av Yle . Kapningarna ska särskilt riktas mot anställda på statsförvaltningen som arbetar med utrikes- och säkerhetspolitik och som använder meddelandetjänsten Signal. Även andra mål av intresse för utländsk underrättelseverksamhet ska vara utsatta. Som vissa aktörer inom den privata sektorn och ledningen för företag i försvarsbranschen. Skyddspolisen uppmanar till att inte använda meddelandetjänster för förtroliga samtal även om man inte behandlar hemlig information. Detta eftersom det är möjligt att använda ett kapat konto för att få tillgång till andra människors kontaktuppgifter och andra uppgifter.",
+      "link": "https://computersweden.se/article/4262589/ryssland-forsoker-kapa-finska-signal-konton.html",
+      "guid": "https://computersweden.se/article/4262589/ryssland-forsoker-kapa-finska-signal-konton.html",
+      "image": "https://computersweden.se/wp-content/uploads/2026/03/4142923-0-40180500-1773143025-appshunter-io-BuPiOZN5DOQ-unsplash.jpg?quality=50&#038;strip=all",
+      "source": "Computer Sweden",
+      "sourceKey": "https://computersweden.se/feed/",
+      "timestamp": 1797517724000
+    },
+    {
+      "title": "Ny psykutredning",
+      "description": "Nya beskedet om Vilma Andersson",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=253be03e-aa83-4ac9-b9fe-591a91f118b6",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=253be03e-aa83-4ac9-b9fe-591a91f118b6",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797517683000
+    },
+    {
+      "title": "Doften vinner – rödgranen får ett uppsving",
+      "description": "Flera granförsäljare ser tecken på att rödgranen är tillbaka och kan tro att det är på grund av att man längtar tillbaka till det gamla. – Min personliga tanke är väl mest att det har varit någon ”ny-hysteri” och att man nu längtar tillbaka till det gamla, säger Maria Brofalk.",
+      "link": "https://www.mitti.se/stockholm/upplands-bro/doften-vinner-rodgranen-far-ett-uppsving/",
+      "guid": "52011269-1fd9-4d6a-b071-2d34dbb5224e",
+      "image": "https://static.bonniernews.se/ba/d1e5127c-b7ac-435c-bfcb-0b30d4279aeb.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797517577000
+    },
+    {
+      "title": "Villor säljer snabbt i Farsta",
+      "description": "Bor du i Farstaområdet och vill ha köpare till din villa? Då behöver du förmodligen inte vänta länge.",
+      "link": "https://www.mitti.se/stockholm/farsta/villor-saljer-snabbt-i-farsta/",
+      "guid": "3f16d8ef-8847-4f04-8692-5c1d4b884985",
+      "image": "https://static.bonniernews.se/ba/4c5c9c69-7076-4d50-b9a8-2e7a58e86e79.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797517333000
+    },
+    {
+      "title": "Europa pumpar miljarder i kinesisk bioteknik – bygger sin egen konkurrent",
+      "description": "Läkemedelsjättar i väst betalar miljardbelopp för tillgång till kinesisk forskning. Men affärerna riskerar att få en oväntad effekt: De hjälper Kina att bygga upp en läkemedelsindustri som snart kan utmana Europa och USA på hemmaplan. Den kinesiska läkemedelsindustrin har på kort tid gått från att betraktas som en billig underleverantör till att bli en allt […]",
+      "link": "https://www.dagensps.se/life-science/europa-pumpar-miljarder-i-kinesisk-bioteknik-bygger-sin-egen-konkurrent/",
+      "guid": "https://www.dagensps.se/?p=1703572",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/kinabio.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797517212000
+    },
+    {
+      "title": "Det blir mer Nocturne på Apple TV",
+      "description": "Lars Kepler-serien får en säsong till Apple meddelade idag att man kommer att göra en andra säsong av den hyllade krimserien Nocturne vars första säsong visas nu på Apple TV. Den första säsongen av Nocturne baseras på författarparet Lars Keplers (Alexandra Coelho Ahndoril och Alexander Ahndoril) romaner ”Sandmannen” och ”Lazarus”. Vad nästa säsong av serien kommer att baseras på är inget som nämns. Det nionde avsnittet av Nocturnes första säsong släpps på Apple TV nu på fredag och säsongsfinalen börjar visas onsdagen den 23 december. Ni hittar serien på länken nedan. Läs vidare och kommentera: https://feber.se/film/det-blir-mer-nocturne-pa-apple-tv/500966/ Läs mer om Nocturne , Lars Kepler , Sandmannen , Lazarus , Alexandra Coelho Ahndoril , krimserie",
+      "link": "https://feber.se/film/det-blir-mer-nocturne-pa-apple-tv/500966/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/film/det-blir-mer-nocturne-pa-apple-tv/500966/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797517200000
+    },
+    {
+      "title": "Tre män döms för rån i Danderyds centrum",
+      "description": "Tre personer döms för ett grovt rån mot en guldbutik i Danderyd i somras. De döms till långa fängelsestraff.",
+      "link": "https://www.mitti.se/stockholm/danderyd/tre-man-doms-for-ran-i-danderyds-centrum/",
+      "guid": "f4058311-bc53-4a95-a1e2-a42dfb217810",
+      "image": "https://static.bonniernews.se/ba/838e6129-a546-4cf7-bffa-f35fd6b93bda.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797517070000
+    },
+    {
+      "title": "Stadens drömlinje: Gul t-bana till Bromma",
+      "description": "Bygg ut gul tunnelbanelinje till Bromma. Det kopplar samman Bromma med Liljeholmen, Årstafältet och Älvsjö, menar kommunstyrelsen i Stockholms stad.",
+      "link": "https://www.mitti.se/stockholm/bromma/stadens-dromlinje-gul-t-bana-till-bromma/",
+      "guid": "03a50c8f-73a8-4505-a51d-7eb5e4d59465",
+      "image": "https://static.bonniernews.se/ba/9e1b7d50-6105-43c1-be2a-6db134f818b4.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797517012000
+    },
+    {
+      "title": "Beslut: Vilma Andersson ska genomgå ny psykiatrisk bedömning",
+      "description": "Under torsdagen hölls femte rättegångsdagen i målet mot Vilma Andersson för mordet på den 25-åriga kvinnan. Senare under dagen meddelade rätten att den misstänkta ska genomgå en ny rättspsykiatrisk utredning.",
+      "link": "https://www.mitti.se/stockholm/salem/sista-rattegangsdagen-om-ronningemordet-avsikten-var-att-doda/",
+      "guid": "45efe7fc-83d5-4b13-b440-b23707f34553",
+      "image": "https://static.bonniernews.se/ba/769df3d0-0a5c-4051-a7f0-47dcf07e5f23.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797516931000
+    },
+    {
+      "title": "”Pressas av Ryssland varje dag”: Nu levererar Saab luftvärn",
+      "description": "Saab har fått en order på luftvärn med kort räckvidd till Moldavien. Ordervärdet är cirka 300 miljoner kronor med leverans närmaste åren. Saab (börskurs Saab) har tecknat avtal med Estlands myndighet för försvarsinvesteringar om leverans av luftvärn med kort räckvidd till Moldavien. Ordervärdet beräknas till cirka 300 miljoner kronor och leveranser ska ske de kommande […]",
+      "link": "https://www.dagensps.se/bors-finans/pressas-av-ryssland-varje-dag-nu-levererar-saab-luftvarn/",
+      "guid": "https://www.dagensps.se/?p=1703612",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/sdllvqw-exspty-nh-300x300.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797516921000
+    },
+    {
+      "title": "Ikea planerar över 200 nya minibutiker",
+      "description": "I Europa och Sverige Ikea växlar nu upp satsningen på mindre butiker under det nya namnet Ikea Shops. Efter att ha testat formatet med över 30 mindre öppningar i Europa och Nordamerika sedan i somras är målet nu att öppna mellan \"200 och 300 nya butiker under de kommande två åren\". Planen är att tio nya butiker ska öppnas även i Sverige. Tanken är att placera butikerna i handelsområden och köpcentrum i förorter och mindre städer där kunderna redan gör sina vardagsärenden, snarare än i utkanten av storstäderna. Även om en Ikea Shop i snitt bara är en tiondel så stor som ett traditionellt varuhus ska den rymma upp till en tredjedel av sortimentet, medan resten ska gå att beställa på plats. Köttbullar ska också finnas på plats. Totalt planerar Ingka Group att investera upp till 1,2 miljarder euro i expansionen, vilket man hoppas ska skapa upp till 9000 nya jobb. Exakt var i Sverige de tio nya minibutikerna kommer att öppna är än så länge oklart. Läs vidare och kommentera: https://feber.se/samhalle/ikea-planerar-over-200-nya-minibutiker/500965/ Läs mer om IKEA , Ingka Group , IKEA Shops , butik , inredning",
+      "link": "https://feber.se/samhalle/ikea-planerar-over-200-nya-minibutiker/500965/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/samhalle/ikea-planerar-over-200-nya-minibutiker/500965/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797516600000
+    },
+    {
+      "title": "Nödläge utlyst i jättestaden",
+      "description": "Flera döda i skyfallen • Här ligger varningen kvar",
+      "link": "https://www.expressen.se/tv/nyheter/varlden/nodlage-utlyst-i-jattestaden",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/nodlage-utlyst-i-jattestaden",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797516385000
+    },
+    {
+      "title": "Gamla bilar bromsade bygget – nu står äldreboendet klart",
+      "description": "Efter tio års väntan, 19 månader av byggande och sanering av en gammal bensinmack står äldreboendet Almen i Järfälla klart. Mitt i fick en rundtur innan de första hyresgästerna flyttar in. – Mer som ett hem, säger Camila Vidal, aktivitetssamordnare.",
+      "link": "https://www.mitti.se/stockholm/jarfalla/gamla-bilar-bromsade-bygget-nu-star-aldreboendet-klart/",
+      "guid": "0e0bbeaf-6bfd-482e-8ed1-95234382cc87",
+      "image": "https://static.bonniernews.se/ba/f5c892e8-66d8-4842-bf95-a323a059adaf.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797516124000
+    },
+    {
+      "title": "Största fastighetsaffären som någonsin gjorts i Borlänge",
+      "description": "Gult hus från 1927 såldes för 14 miljoner I Borlänge kan du köpa ett hus på över 100 kvadratmeter med garage och tomt på över 1600 kvadratmeter för strax under 1,7 miljoner kronor. Det får man väl ändå säga är ganska mycket för pengarna? Och i Borlänge brukar det inte handla om massa miljoner när det kommer till husköp, men nu har den största privata fastighetsaffären någonsin genomförts i Borlänge. Det handlar om ett gult trähus från 1927 med egen brygga och bastu som såldes för 14 miljoner kronor vilket alltså är en toppnotering för tätorten som ligger i Dalarna. Känd köpare Den som öppnat plånboken är Guy Berryman som är basist i bandet Coldplay. Att han väljer att köpa ett hus i Sverige är inte så konstigt eftersom hans fru är artisten Winona Oak , eller Johanna Ewana Ekmark som hon egentligen heter. Hon är svensk och uppvuxen på Sollerön i Siljan. Guys bror Mark bor också med sin familj i Säters kommun som bara ligger 2,5 mil från Borlänge. Läs vidare och kommentera: https://feber.se/samhalle/storsta-fastighetsaffaren-som-nagonsin-gjorts-i-borlange/500944/ Läs mer om Guy Berryman , Coldplay , Winona Oak , Borlänge , fastighetsaffär , Dalarna , största , villa , hus",
+      "link": "https://feber.se/samhalle/storsta-fastighetsaffaren-som-nagonsin-gjorts-i-borlange/500944/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/samhalle/storsta-fastighetsaffaren-som-nagonsin-gjorts-i-borlange/500944/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797516000000
+    },
+    {
+      "title": "Ortens tomtenissar raskar över söderort",
+      "description": "Ortens tomtenissar ställer in siktet på barn i fattigare familjer. Efter stora problem med finansieringen i år fick nissarna hjälp från nytt håll.",
+      "link": "https://www.mitti.se/stockholm/hammarby-skarpnack/ortens-tomtenissar-raskar-over-soderort/",
+      "guid": "82a242d2-79e7-4395-84fc-01d729dcccd9",
+      "image": "https://static.bonniernews.se/ba/43a1b088-c61c-495d-b7bb-766508ad4434.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797515792000
+    },
+    {
+      "title": "Google begränsar sökresultat",
+      "description": "För användare som inte är inloggade Flera källor har uppmärksammat att Google sedan igår har begränsat antalet sidor som oinloggade användare kan se i sina sökresultat. Enligt flera tester kan användare som söker på Google utan att vara inloggade med ett Google-konto numera bara se tre sidor av sökresultatet innan de ombeds logga in. Begränsningen verkar i dagsläget bara finnas på datorer. Sökningar som genomförts med mobiler visar fortfarande fler än tre sidor av sökresultatet för oinloggade användare. Google har inte nämnt något om varför man har begränsat antalet sidor för oinloggade användare. Flera bedömare misstänker att det beror på att Google vill förhindra AI-bottar och andra webbskrapare att crawla Googles sökresultat, skriver The Verge. Läs vidare och kommentera: https://feber.se/internet/google-begransar-sokresultat/500964/ Läs mer om sökresultat , AI , sökmotor , sökning , webbskrapning , Google-konto , inloggning",
+      "link": "https://feber.se/internet/google-begransar-sokresultat/500964/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/internet/google-begransar-sokresultat/500964/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797515400000
+    },
+    {
+      "title": "Krämig hummersoppa",
+      "description": "En snabblagad hummersoppa med saffran, vitt vin och citron. Med några smarta genvägar får du en riktigt lyxig förrätt med mycket smak på kort tid. Toppa den gärna med skaldjur, till exempel räkor och hummer för extra lyxig känsla.",
+      "link": "https://alltommat.expressen.se/recept/kramig-hummersoppa/",
+      "guid": "https://alltommat.expressen.se/recept/kramig-hummersoppa/",
+      "image": "",
+      "source": "Allt om Mat",
+      "sourceKey": "https://feeds.expressen.se/alltommat/",
+      "timestamp": 1797515273000
+    },
+    {
+      "title": "Skyddspolisen om ryska försöken att kapa snabbmeddelandekonton: ”Signals tekniska säkerhet har inte knäckts”",
+      "description": "Hotet riktade sig särskilt mot Signalkonton som används av anställda inom Finlands utrikes- och säkerhetspolitik.",
+      "link": "https://yle.fi/a/7-10110693?origin=rss",
+      "guid": "https://yle.fi/a/7-10110693",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797515248000
+    },
+    {
+      "title": "Venezuelas expresident Maduro kräver immunitet men USA vill åtala honom",
+      "description": "President Maduro och hans hustru förnekar brott gällande narkotikahandel och tortyr.",
+      "link": "https://yle.fi/a/7-10110681?origin=rss",
+      "guid": "https://yle.fi/a/7-10110681",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797514983000
+    },
+    {
+      "title": "Regeringens beslut: Elstödet betalas under vårvintern",
+      "description": "Höstens stigande elpriserna har slagit hårt mot både företag och privatpersoner. Nu har regeringen fattat beslut: Det nya elstödet ska betalas ut under vårvintern.",
+      "link": "https://www.expressen.se/nyheter/politik/regeringens-beslut-elstodet-betalas-under-varvintern/",
+      "guid": "https://www.expressen.se/nyheter/politik/regeringens-beslut-elstodet-betalas-under-varvintern/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797514674000
+    },
+    {
+      "title": "Nya skyltar ska ge säkrare trafikmiljö vid skolor",
+      "description": "Trafikkontoret har byggt om trafikmiljöerna kring Lillholmsskolan och Sätraskolan för att göra skolvägen tryggare och säkrare.",
+      "link": "https://www.mitti.se/stockholm/skarholmen/nya-skyltar-ska-ge-sakrare-trafikmiljo-vid-skolor/",
+      "guid": "7395180c-9715-435c-8ade-1f8625adcee7",
+      "image": "https://static.bonniernews.se/ba/0192bbe1-e67f-4904-b957-138be7f48d57.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797514380000
+    },
+    {
+      "title": "Anna's Archive stänger ner",
+      "description": "Piratsajt för böcker tackar för sig Den här artikeln har något inbäddat i sig, troligen ett videoklipp. Se klippet. Anna's Archive, ett så kallat skuggbibliotek som indexerade böcker för nedladdning digitalt, skriver på sin webbplats att man nu stänger ner sin verksamhet. Anna's Archive indexerade böcker från bland annat Z-Library, Sci-Hub samt Library Genesis och gav besökarna möjlighet att ladda ner litteratur gratis utan att betala till förlag eller upphovsrättsinnehavare. Det är oklart vem som driver Anna's Archive och tjänsten har varit inblandad i flera juridiska processer de senaste åren. På sin webbplats skriver man att tjänsten nu stänger ner: \"Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna's Archive. Our data has for the most part been backed up by volunteers and a small number of companies. We will explore options to ensure its long-term preservation.\" Vem drog ur sladden? Det finns inga uppgifter om vem som har stängt ute administratörerna av Anna's Archive från tjänsten. Av meddelandet på webbplatsen att döma verkar det inte heller omöjligt att tjänsten återkommer i någon skepnad förr eller senare. Läs vidare och kommentera: https://feber.se/internet/annas-archive-stanger-ner/500943/ Läs mer om Anna's Archive , Z-Library , Sci-Hub , Library Genesis , piratkopiering , bok , upphovsrätt",
+      "link": "https://feber.se/internet/annas-archive-stanger-ner/500943/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/internet/annas-archive-stanger-ner/500943/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797514200000
+    },
+    {
+      "title": "Burnham: Storbritannien ska avskaffa överhuset House of Lords",
+      "description": "Det 700 år gamla överhuset ska enligt premiärminister Andy Burnham ersättas av en folkvald senat.",
+      "link": "https://yle.fi/a/7-10110688?origin=rss",
+      "guid": "https://yle.fi/a/7-10110688",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797513962000
+    },
+    {
+      "title": "Ökänt fartyg ska bli lyxkryssare för världens rikaste",
+      "description": "Från Ålandsfärja till lyxjakt. Skandalomsusade M/S Birger Jarl ska renoveras och åter få Stockholm som hemmahamn. – Kundgruppen vi riktar in oss på är de rikaste i världen, säger Rikard E. Högberg, presskontakt åt den förmögna österrikiska köparen.",
+      "link": "https://www.mitti.se/stockholm/sodermalm/okant-fartyg-ska-bli-lyxkryssare-for-varldens-rikaste/",
+      "guid": "9afc8595-a4f4-4e43-b181-04259fac4df2",
+      "image": "https://static.bonniernews.se/ba/3e3e5aed-bbed-4870-b572-30b4f41b960a.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797513793000
+    },
+    {
+      "title": "ECB höjde styrräntan – det här betyder det för finländarna, enligt chefsekonom",
+      "description": "ECB höjer styrräntan till 2,75 procent. Aktas chefsekonom Lasse Corin säger att höjningen var väntad och kan bli ECB:s sista.",
+      "link": "https://yle.fi/a/7-10110662?origin=rss",
+      "guid": "https://yle.fi/a/7-10110662",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797513672000
+    },
+    {
+      "title": "Stockholms fjärrvärmekunder har rättigheter – men ingen makt",
+      "description": "Vad är en förhandlingsrätt värd om den man förhandlar med saknar mandat att ändra villkoren? Och vad är information om tvistlösning värd om ingen kan pröva tvisten?",
+      "link": "https://www.mitti.se/asikter/stockholms-fjarrvarmekunder-har-rattigheter-men-ingen-makt/",
+      "guid": "23c2362a-617a-4cb3-a324-51dd02320278",
+      "image": "https://static.bonniernews.se/ba/0614ed83-396a-4b14-9459-fb65bbc1fe7a.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797513624000
+    },
+    {
+      "title": "Är Apple på väg att lägga ner Vision Pro?",
+      "description": "Finns knappt kvar i företagets butiker Apple Vision Pro går inte längre att boka för upphämtning i nästan någon av Apples amerikanska butiker, rapporterar Bloomberg. Endast tre av 269 butiker erbjuder upphämtning, och då måste du vänta till februari. Enligt butikspersonal ska det, inte helt oväntat, också vara sällan kunder ber om att få testa headsetet. Alltmer pekar på att Apple kan vara på väg att dra ner på satsningen för att istället prioritera saker som smarta glasögon, vilket man ryktas hålla på att utveckla. Tidigare i år ska bolaget både ha sagt upp personal och flyttat ingenjörer från Vision Pro-teamet till andra projekt. Vision Pro kostar 3699 dollar. Läs vidare och kommentera: https://feber.se/mac/ar-apple-pa-vag-att-lagga-ner-vision-pro/500961/ Läs mer om Apple , smarta glasögon , Bloomberg , headset , Apple Vision Pro",
+      "link": "https://feber.se/mac/ar-apple-pa-vag-att-lagga-ner-vision-pro/500961/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/mac/ar-apple-pa-vag-att-lagga-ner-vision-pro/500961/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797513000000
+    },
+    {
+      "title": "Fluctuating blood pressure may be more dangerous than previously thought",
+      "description": "Scientists have linked fluctuating blood pressure to a higher risk of stroke and death, even after accounting for average blood pressure levels. People with type 2 diabetes and large blood pressure fluctuations faced nearly three times the risk of death compared with those with normal blood sugar and low variability.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1797512849000
+    },
+    {
+      "title": "Beslutet – då kommer elstöd",
+      "description": "Regeringens beslut",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=1500bd76-ad92-4e3f-af49-0eec9dc700a9",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=1500bd76-ad92-4e3f-af49-0eec9dc700a9",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797512830000
+    },
+    {
+      "title": "Par blev bundna och rånade i villa – allvarligt skadade",
+      "description": "Ett par i 60-årsåldern rånades i sin villa i Tyresö under natten till torsdag. Båda har förts till sjukhus med allvarliga skador.",
+      "link": "https://www.mitti.se/stockholm/tyreso/par-ranades-i-villa-svart-skadade/",
+      "guid": "2643bd96-9327-41ad-9dfc-f61f88739fe4",
+      "image": "https://static.bonniernews.se/ba/c0db70e8-828f-49a5-a5b7-560ec1df24df.png?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797512805000
+    },
+    {
+      "title": "Emily GT sladdar i snön",
+      "description": "Brehäng i Trollhättan Även om den svenska elbilssatsningen Emily GT inte har gått som man hade tänkt kan man ju fortfarande ha lite kul? Här får vi se när en av prototyperna sladdar runt lite i snön utanför den gamla Saab-fabriken i Trollhättan. Bilen har en elmotor till varje hjul och ser ut att kunna hantera underlaget bra. Vad sladdar du runt med i vinter? Läs vidare och kommentera: https://feber.se/bil/emily-gt-sladdar-i-snon/500927/ Läs mer om Emily GT , elbil , Saab , Trollhättan , snö , sladda , leka , busa",
+      "link": "https://feber.se/bil/emily-gt-sladdar-i-snon/500927/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/bil/emily-gt-sladdar-i-snon/500927/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797512400000
+    },
+    {
+      "title": "Bästa boxvinerna till jul- och nyårshelgerna",
+      "description": "Till jul- och nyårshelgerna med många gäster och fester är det smidigt med viner på box. Här har vinexperten Gunilla Hultgren Karell valt ut tio favoriter – vita och röda lådviner.",
+      "link": "https://alltommat.expressen.se/dryck/vin/basta-boxvinerna-till-jul--och-nyarshelgerna/",
+      "guid": "https://alltommat.expressen.se/dryck/vin/basta-boxvinerna-till-jul--och-nyarshelgerna/",
+      "image": "",
+      "source": "Allt om Mat",
+      "sourceKey": "https://feeds.expressen.se/alltommat/",
+      "timestamp": 1797512400000
+    },
+    {
+      "title": "Därför haglar dataläckorna: AI hittar sårbarheter allt snabbare",
+      "description": "Bakom ökningen ligger en ny verklighet där AI-agenter blixtsnabbt letar upp sårbarheter som människor aldrig hade hunnit hitta.",
+      "link": "https://yle.fi/a/7-10110680?origin=rss",
+      "guid": "https://yle.fi/a/7-10110680",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797512303000
+    },
+    {
+      "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
+      "description": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1797512290000
+    },
+    {
+      "title": "Därför petade S Peter Hultqvist",
+      "description": "Socialdemokraterna har en ny linje mot SD. Vart är partiet på väg? Och vad innebär petningen av Peter Hultqvist? Lyssna på ”Politikrummet”.",
+      "link": "https://www.expressen.se/podcast/politikrummet-1/darfor-petade-s-peter-hultqvist/",
+      "guid": "https://www.expressen.se/podcast/politikrummet-1/darfor-petade-s-peter-hultqvist/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797512011000
+    },
+    {
+      "title": "Your pet may not be the stress reliever you think it is",
+      "description": "Cats and dogs appear to offer similar emotional benefits, but scientists have uncovered a surprising difference in how interactions with them may affect stressed owners. The findings challenge the popular belief that pets improve emotional well-being by relieving stress.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1797511759000
+    },
+    {
+      "title": "Adobe låter dig stänga av generativ AI helt",
+      "description": "I Photoshop och Lightroom Adobe har lagt till en inställning som låter dig stänga av generativ AI i Photoshop och Lightroom. Funktionerna är påslagna som standard men kan nu stängas av i inställningarna i Photoshop 28.1, Lightroom Classic 16.1 och Lightroom 10.1. Slår man av reglaget inaktiveras alla generativa verktyg, som Generative Fill och Generative Expand i Photoshop samt Generative Remove i Lightroom. Icke-generativa AI-verktyg, exempelvis för att markera motiv, fortsätter däremot att fungera som vanligt. Samtidigt lovar Adobe tydligare information i programmen om när generativ AI används, eftersom innehåll som redigeras då automatiskt förses med C2PA-metadata som kan ge AI-märkning på sociala medier och sökmotorer. Under januari ska avstängningsknappen även rullas ut för Illustrator och InDesign, följt av Premiere och After Effects under våren. Läs vidare och kommentera: https://feber.se/pc/adobe-later-dig-stanga-av-generativ-ai-helt/500938/ Läs mer om Adobe , Photoshop , Lightroom , generativ AI , Adobe Illustrator , Adobe InDesign",
+      "link": "https://feber.se/pc/adobe-later-dig-stanga-av-generativ-ai-helt/500938/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/pc/adobe-later-dig-stanga-av-generativ-ai-helt/500938/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797510600000
+    },
+    {
+      "title": "Vill avskaffa House of Lords",
+      "description": "Andy Burnhams förslag",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=f484c02d-be3a-4b91-86e1-bb43ec3700e8",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=f484c02d-be3a-4b91-86e1-bb43ec3700e8",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797510460000
+    },
+    {
+      "title": "EU ger TikTok böter på 21 miljarder kronor",
+      "description": "För beroendeframkallande design EU-kommissionen drämmer till TikTok med böter på 1,91 miljarder euro, motsvarande omkring 21,5 miljarder kronor, rapporterar Reuters. Det sker efter en utredning som pågått sedan i februari som har undersökt appens beroendeframkallande uppbyggnad, som enligt EU leder till ett överdrivet och tvångsmässigt användande. EU:s digitalkommissionär Henna Virkkunen liknar plattformen vid en ”enarmad bandit” som barn har tillgång till dygnet runt. Utöver mångmiljardböterna tvingas TikTok mildra effekterna bland annat genom att ta bort möjligheten till oändligt scrollande och hindra minderåriga från att koppla upp sig under natten. Det ska ske senast i maj 2027. \"Vi är starkt kritiska till kommissionens beslut och kommer att överklaga det till EU-domstolen. Vi har deltagit konstruktivt i processen och lagt fram konkreta förslag för att bemöta kommissionens farhågor. Trots detta har kommissionen valt att bortse från våra förslag och fatta ett beslut på politiska snarare än sakliga grunder\", säger TikTok om böterna. Böterna, som fortfarande kan överklagas, är de hittills största som utdömts under EU:s digitala tjänstelag (DSA), som kom under 2024. Uppdaterad 16.30 med uttalande från TikTok. Läs vidare och kommentera: https://feber.se/internet/eu-ger-tiktok-boter-pa-21-miljarder-kronor/500963/ Läs mer om EU , sociala medier , EU-kommissionen , Henna Virkkunen , böter , beroende",
+      "link": "https://feber.se/internet/eu-ger-tiktok-boter-pa-21-miljarder-kronor/500963/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/internet/eu-ger-tiktok-boter-pa-21-miljarder-kronor/500963/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797510000000
+    },
+    {
+      "title": "Ikeas nya satsning",
+      "description": "200 nya butiker",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=3ac7fb5e-77fc-4bee-9c5e-24be6362edda",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3ac7fb5e-77fc-4bee-9c5e-24be6362edda",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797509977000
+    },
+    {
+      "title": "Såg sig själv i Efterlyst – åtalas för misshandel",
+      "description": "En man tittade på TV3:s efterlyst – och såg sig själv misshandla en kvinna. Nu åtalas han efter att själv ha kontaktat polisen. – Jag kommer inte ihåg att jag varit där överhuvudtaget, säger han i förhör, enligt Mitti .",
+      "link": "https://www.expressen.se/nyheter/sverige/sag-sig-sjalv-i-efterlyst--atalas-for-misshandel/",
+      "guid": "https://www.expressen.se/nyheter/sverige/sag-sig-sjalv-i-efterlyst--atalas-for-misshandel/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797509834000
+    },
+    {
+      "title": "Beslut stoppar nybyggen på Ljusterö",
+      "description": "Hur många brunnar räcker vattnet på Ljusterö till? Det var frågan när länsstyrelsen än en gång stoppade nybyggen på ön.",
+      "link": "https://www.mitti.se/stockholm/osteraker/beslut-stoppar-nybyggen-pa-ljustero/",
+      "guid": "d2497254-b1ff-44e2-a9ac-229ce8ad4650",
+      "image": "https://static.bonniernews.se/ba/a6a5f8bf-8d48-45a7-b62d-e9e0569a7894.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797509791000
+    },
+    {
+      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+      "description": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1797509725000
+    },
+    {
+      "title": "Forskare kan ha tagit fel årtionden: Ny upptäckt avslöjar berömd dinosauries sanna jag",
+      "description": "Du känner säkert till filmversionen av den berömda förhistoriska varelsen, men nu visar det sig att forskare kan ha missförstått något helt grundläggande om arten.",
+      "link": "https://illvet.se/naturen/forskare-kan-ha-tagit-fel-artionden-ny-upptackt-avslojar-beromd-dinosauries-sanna-jag",
+      "guid": "https://illvet.se/naturen/forskare-kan-ha-tagit-fel-artionden-ny-upptackt-avslojar-beromd-dinosauries-sanna-jag",
+      "image": "",
+      "source": "Illustrerad Vetenskap",
+      "sourceKey": "https://illvet.se/feed/rss",
+      "timestamp": 1797508815000
+    },
     {
       "title": "Hyundai lägger till Supercharger i Charge myHyundai",
       "description": "Enklare tillgång till Teslas laddnätverk Charge myHyundai är biltillverkarens laddningstjänst för elfordon. Den drivs i samarbete mellan Hyundai och Digital Charging Solutions GmbH och gör det möjligt att ladda och betala vid flera offentliga laddstationer i Sverige och Europa med ett och samma avtal, med en app eller ett fysiskt laddkort. Nu gör man det möjligt för användarna av tjänsten att även ladda på Teslas öppna Supercharger-stationer vilket det finns över 20.000 av i Europa. Ingen ytterligare registrering eller aktivering krävs utan det är bara att ladda loss om du redan använder Charge myHyundai. Stationerna visas både i appen och på hemsidan . Läs vidare och kommentera: https://feber.se/bil/hyundai-lagger-till-supercharger-i-charge-myhyundai/500954/ Läs mer om Charge myHyundai , Tesla Supercharger , Tesla , elbil , laddstation , laddnätverk",
@@ -14,64 +1054,14 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797508800000
     },
     {
-      "title": "Ukraina får öppna sista förhandlingarna med EU",
-      "description": "Efter att ha deltagit i EU-ländernas toppmöte på onsdagskvällen träffar Zelenskyj EU-kommissionens ordförande Ursula von der Leyen och rådsordförande António Costa i Bryssel på torsdagen. Ukraina får dra i gång alla kvarvarande förhandlingar om medlemskap i EU. Högst upp på önskelistan för 2027 står ändå fred. Efter att ha deltagit i EU-ländernas toppmöte på onsdagskvällen […]",
-      "link": "https://www.dagensps.se/varlden/ukraina-far-oppna-sista-forhandlingarna-med-eu/",
-      "guid": "https://www.dagensps.se/?p=1703454",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/eu-kommissionens-ordforande-ursula-von-d.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797508600000
-    },
-    {
-      "title": "Renaults retroklassiker sågad av krocktestarna",
-      "description": "Renault har defibrillerat en av sina mest älskade småbilar. Nya eldrivna Twingo ska snart börja säljas i Sverige, men när märkets minsting sätts på prov av Euro NCAP blir resultatet en besvikelse. Modellen får bara två stjärnor av fem. Den nya Renault Twingo E-Tech Electric får ett tufft mottagande i Euro NCAP:s senaste säkerhetstester. I […]",
-      "link": "https://www.dagensps.se/motor/renaults-retroklassiker-sagad-av-krocktestarna/",
-      "guid": "https://www.dagensps.se/?p=1703369",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/renault-twingo.png",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797508566000
-    },
-    {
-      "title": "Aktieanalys: Snusket i förarlösa taxibilar ger Uber oväntat köpläge",
-      "description": "Elon Musk vill att sätena i Teslas robotaxi ska gå lätt att rengöra från kroppsvätskor. För Uber, vars aktie stängt på sin lägsta kurs på nästan tre år, kan kladdet bli en oväntat god nyhet. På Teslas årsstämma i Texas den 3 december sa Elon Musk enligt Carscoops: Folk gör ibland obeskrivliga saker i de […]",
-      "link": "https://www.dagensps.se/bors-finans/aktieanalys-snusket-i-forarlosa-taxibilar-ger-uber-ovantat-koplage/",
-      "guid": "https://www.dagensps.se/?p=1703499",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/dagens-ps-26.png",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797508094000
-    },
-    {
-      "title": "Mormors gamla ring såldes för 11,6 miljoner",
-      "description": "Två systrar i Bordeaux lät värdera sin mormors smycken och upptäckte en ovanlig kashmirsafir. När auktionsklubban föll hade ringen sålts för motsvarande över 11,6 miljoner kronor. Det var vid en värderingsdag arrangerad av auktionshuset Christie’s i Bordeaux som systrarna fick sitt överraskande besked. Bland familjens gamla smycken fanns en ring med en safir från Kashmir […]",
-      "link": "https://www.dagensps.se/privatekonomi/mormors-gamla-ring-saldes-for-116-miljoner/",
-      "guid": "https://www.dagensps.se/?p=1703490",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/safir.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797508049000
-    },
-    {
-      "title": "Stålslagg och ny skjutriktning: Så ska Försvarsmakten skydda naturen och dämpa bullret i Syndalen",
-      "description": "Den nya skjutplatsen för pansarvärnsvapen i Syndalen i Hangö har flyttats bort från känsligt grundvattenområde och byggts med återvunnet material.",
-      "link": "https://yle.fi/a/7-10110526?origin=rss",
-      "guid": "https://yle.fi/a/7-10110526",
+      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+      "description": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
       "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797507728000
-    },
-    {
-      "title": "De betalar nästan 10 000 kronor extra om året för att ladda elbilen",
-      "description": "Medan inköpspriset är en av elbilarnas stora nackdelar, så är kostnaden för den dagliga driften ett stort plus. Men för att kalkylen ska bli vettig krävs generellt sett tillgång till hemmaladdning, vilket långt ifrån alla med laddsladd kan skryta med. I en Novus-undersökning med drygt 1 000 hushåll, genomförd på uppdrag av Energimarknadsinspektionen, framgår det […]",
-      "link": "https://www.dagensps.se/motor/de-betalar-nastan-10-000-kronor-extra-om-aret-for-att-ladda-elbilen/",
-      "guid": "https://www.dagensps.se/?p=1703452",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/publik-laddning.png",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797507654000
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1797507789000
     },
     {
       "title": "Misstänkta i Sigtunafallet släpps",
@@ -84,36 +1074,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797507651000
     },
     {
-      "title": "Polisen: Rasistiskt motiv sannolikt bakom knivattackerna i Uleåborg",
-      "description": "Polisen misstänker en 25-årig man för fem mordförsök i Uleåborg. Han ska enligt planen häktas på torsdagen.",
-      "link": "https://yle.fi/a/7-10110673?origin=rss",
-      "guid": "https://yle.fi/a/7-10110673",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797507644000
-    },
-    {
-      "title": "90-åring frikänd efter att ha svimmat och kört in i buss",
-      "description": "En 90-åring som med bil körde in i en buss och sedan smet från platsen, frikändes i tingsrätten men fälls nu i hovrätten. Den 90-årige man det handlar om körde i december förra året in i en stillastående buss i Linköping. Det blev vid kollisionen skador på båda fordonen. 90-årigen körde sedan från platsen utan […]",
-      "link": "https://www.dagensps.se/motor/90-aring-frikand-efter-att-ha-svimmat-och-kort-in-i-buss/",
-      "guid": "https://www.dagensps.se/?p=1703510",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/sdlbt8utgwrcok-nh-300x300.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797507474000
-    },
-    {
-      "title": "Två misstänks för dråp i Virmo – kvinna dödades under midsommarfirande och gömdes i en tunna",
-      "description": "Polisen misstänker att en man och en kvinna i trettioårsåldern dödade den 28-åriga kvinnan och försökte dölja kroppen. Förundersökningen är klar.",
-      "link": "https://yle.fi/a/7-10110675?origin=rss",
-      "guid": "https://yle.fi/a/7-10110675",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797507374000
-    },
-    {
       "title": "IMY vill se förbud mot smarta glasögon",
       "description": "Integritetsskyddsmyndigheten (IMY) anser att den nuvarande lagstiftningen inte räcker till för att hantera integritetsriskerna med smarta glasögon och liknande tekniska lösningar. Därför föreslås en ny utredning som ska komma fram till vilka delar av samhället där användningen av smarta glasögon bör begränsas eller förbjudas helt och hållet. Enligt IMY kan det bli aktuellt med ett förbud inom skola, vård och omsorg, men även inom kollektivtrafiken samt på lekplatser och badstränder. Dessutom bör samhällsviktig verksamhet inkluderas i ett eventuellt förbud. – När en ny teknik väl har normaliserats och spritts är det avsevärt svårare att sätta upp begränsningar. Vill vi påverka utvecklingen görs det bäst innan vi är där, skriver IMY:s generaldirektör Eric Leijonram i ett inlägg på DN debatt .",
       "link": "https://computersweden.se/article/4262392/imy-vill-se-forbud-mot-smarta-glasogon.html",
@@ -122,16 +1082,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Computer Sweden",
       "sourceKey": "https://computersweden.se/feed/",
       "timestamp": 1797507099000
-    },
-    {
-      "title": "Ortens tomtenissar raskar över söderort",
-      "description": "Ortens tomtenissar ställer in siktet på barn i fattigare familjer. Efter stora problem med finansieringen i år fick nissarna hjälp från nytt håll.",
-      "link": "https://www.mitti.se/stockholm/hammarby-skarpnack/ortens-tomtenissar-raskar-over-soderort/",
-      "guid": "82a242d2-79e7-4395-84fc-01d729dcccd9",
-      "image": "https://static.bonniernews.se/ba/43a1b088-c61c-495d-b7bb-766508ad4434.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797507079000
     },
     {
       "title": "Uppgifter om 200 000 Coop-kunder kan ha läckt ut",
@@ -174,6 +1124,16 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797506688000
     },
     {
+      "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
+      "description": "Offshore wind farms are quietly reshaping the North Sea, redistributing up to 1.5 million tons of mud and its associated carbon every year. Scientists warn that these changes could have increasingly significant consequences for marine ecosystems, coastal stability, and the ocean’s ability to store carbon as wind energy expands.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1797506646000
+    },
+    {
       "title": "Sigtunafallet: Åklagaren yrkar på fängelse",
       "description": "I veckan hålls den sista delen i rättegången kring de misstänkta brotten på Sigtunaskolan. Åklagare Lisa dos Santos yrkar på att eleverna på internatet ska få fängelse, rapporterar P4 Stockholm.",
       "link": "https://www.mitti.se/stockholm/sigtuna/sigtunafallet-aklagaren-yrkar-pa-fangelse/",
@@ -184,68 +1144,18 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797506420000
     },
     {
-      "title": "Tre män döms för rån i Danderyds centrum",
-      "description": "Tre personer döms för ett grovt rån mot en guldbutik i Danderyd i somras. De döms till långa fängelsestraff.",
-      "link": "https://www.mitti.se/stockholm/danderyd/tre-man-doms-for-ran-i-danderyds-centrum/",
-      "guid": "f4058311-bc53-4a95-a1e2-a42dfb217810",
-      "image": "https://static.bonniernews.se/ba/43cfa9d1-9e67-4343-a11d-a4a3024f0ff4.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797505889000
-    },
-    {
-      "title": "De här reglerna gäller om du beställer alkohol med hemleverans",
-      "description": "163 aktörer har redan ansökt om tillstånd för hemleverans av alkohol.",
-      "link": "https://yle.fi/a/7-10110659?origin=rss",
-      "guid": "https://yle.fi/a/7-10110659",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797505681000
-    },
-    {
-      "title": "Mordturné mellan Oslo och Norrköping – pojkar döms",
-      "description": "Morden på mannen i Oslo och mannen i Norrköping var detaljplanerade – och tonårspojkarna liverapporterade sina brott till beställaren, enligt åtalet. Nu döms de båda tonåringarna för mord till tio och nio års fängelse.",
-      "link": "https://www.expressen.se/nyheter/krim/mordturne-mellan-oslo-och-norrkoping-nu-kommer-domen/",
-      "guid": "https://www.expressen.se/nyheter/krim/mordturne-mellan-oslo-och-norrkoping-nu-kommer-domen/",
+      "title": "EU ger miljardböter för Tiktok: ”En enarmad bandit”",
+      "description": "Tiktok får böta motsvarande 21,5 miljarder kronor till EU för sin ”beroendeframkallande design”.",
+      "link": "https://www.expressen.se/ekonomi/tech/eu-ger-miljardboter-for-tiktok-en-enarmad-bandit/",
+      "guid": "https://www.expressen.se/ekonomi/tech/eu-ger-miljardboter-for-tiktok-en-enarmad-bandit/",
       "image": "",
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797505658000
-    },
-    {
-      "title": "Här välter buss på E4 – nu frias chauffören",
-      "description": "",
-      "link": "https://www.expressen.se/tv/nyheter/sverige/har-valter-bussen-pa-e4-nu-frias-chaufforen-",
-      "guid": "https://www.expressen.se/tv/nyheter/sverige/har-valter-bussen-pa-e4-nu-frias-chaufforen-",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797505391000
-    },
-    {
-      "title": "Julklappar till matälskaren – toppkockarnas tips från 59 kronor",
-      "description": "Letar du julklapp till den som älskar att laga mat? Toppkockarnas tips spänner från en citronpress i trä för 59 kronor till en slipmaskin från Lindesberg. Den bästa julklappen till hemmakocken behöver inte vara dyr eller avancerad. Flera av kockarnas favoriter kostar under 1 000 kronor, och en tidigare världsmästare väljer en citronpress i trä. […]",
-      "link": "https://www.dagensps.se/weekend/mat-vin/julklappar-till-matalskaren-toppkockarnas-tips-fran-59-kronor/",
-      "guid": "https://www.dagensps.se/?p=1703386",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/knivslip-foto-tormek-300x300.png",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797505386000
-    },
-    {
-      "title": "Tiktok får rekordböter för oändlig scroll och autoplay – användare kan se 500 videor om dagen",
-      "description": "EU-kommissionen bötfäller Tiktok med 1,91 miljarder euro, de högsta böterna någonsin under EU:s lagstiftning för digitala tjänster. Kommissionen kräver att Tiktok bygger om sin app.",
-      "link": "https://yle.fi/a/7-10110668?origin=rss",
-      "guid": "https://yle.fi/a/7-10110668",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797505201000
+      "timestamp": 1797505576000
     },
     {
       "title": "Marathon får gratisversion nästa år",
-      "description": "Plus nytt PvE-läge som heter Expeditions Nästa år kommer Bungie att släppa Marathon Free Starter Edition, vilket är en gratisutgåva av deras extraction-shooter Marathon. Lanseringen sker i mars nästa år i samband med spelets stora Evolved-uppdatering. Syftet med den nya gratisutgåvan är att sänka tröskeln för nya spelare. Efter att Bungie tidigare medgett att spelet inte nått så många användare som man hoppats, hoppas man nu att en gratisversion ska locka fler till Tau Ceti IV. I denna utgåva kommer spelare att kunna samla loot och spela med vänner, men då med vissa begränsningar. Exakt vilka dessa begränsningar är är oklart just nu, men om man använder Destiny 2 som måttstock blir det väl att grundläggande funktioner och visst innehåll är gratis, medan de senaste uppdragen samt annat premiuminnehåll förblir betalväggat. För de som redan äger spelet förändras ingenting, förutom att det blir lättare att bjuda in vänner som ännu inte köpt spelet. Lanseringen i mars kommer som sagt med spelets stora Evolved-uppdatering. Med den kommer spelet få ett nytt PvE-läge som heter Expeditions samt nya zoner, fiender och ett omarbetat progressionssystem. Läs vidare och kommentera: https://feber.se/spel/marathon-far-gratisversion-nasta-ar/500934/ Läs mer om Marathon , Bungie , Destiny 2 , Tau Ceti IV , extraction-shooter",
+      "description": "Plus nytt PvE-läge som heter Expeditions Nästa år kommer Bungie att släppa Marathon Free Starter Edition, vilket är en gratisutgåva av deras extraction-shooter Marathon. Lanseringen sker i mars nästa år i samband med spelets stora Evolved-uppdatering. Syftet med den nya gratisutgåvan är att sänka tröskeln för nya spelare. Efter att Bungie tidigare medgett att spelet inte nått så många användare som man hoppats, hoppas man nu att en gratisversion ska locka fler till Tau Ceti IV. I denna utgåva kommer spelare att kunna samla loot och spela med vänner, men då med vissa begränsningar. Exakt vilka dessa begränsningar är är oklart just nu, men om man använder Destiny 2 som måttstock blir det väl att grundläggande funktioner och visst innehåll är gratis, medan de senaste uppdragen samt annat premiuminnehåll förblir betalväggat. För de som redan äger spelet förändras ingenting, förutom att det blir lättare att bjuda in vänner som ännu inte köpt spelet. Lanseringen i mars kommer som sagt med spelets stora Evolved-uppdatering. Med den kommer spelet få en rejäl uppdatering till det nya PvE-läget Expeditions samt nya zoner, fiender och ett omarbetat progressionssystem. Läs vidare och kommentera: https://feber.se/spel/marathon-far-gratisversion-nasta-ar/500934/ Läs mer om Marathon , Bungie , Destiny 2 , Tau Ceti IV , extraction-shooter",
       "link": "https://feber.se/spel/marathon-far-gratisversion-nasta-ar/500934/?utm_source=rss&utm_medium=feed",
       "guid": "https://feber.se/spel/marathon-far-gratisversion-nasta-ar/500934/?utm_source=rss&utm_medium=feed",
       "image": "",
@@ -274,36 +1184,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797505200000
     },
     {
-      "title": "Par blev bundna och rånade i villa – allvarligt skadade",
-      "description": "Ett par i 60-årsåldern rånades i sin villa i Tyresö under natten till torsdag. Båda har förts till sjukhus med allvarliga skador.",
-      "link": "https://www.mitti.se/stockholm/tyreso/par-ranades-i-villa-svart-skadade/",
-      "guid": "2643bd96-9327-41ad-9dfc-f61f88739fe4",
-      "image": "https://static.bonniernews.se/ba/c0db70e8-828f-49a5-a5b7-560ec1df24df.png?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797504825000
-    },
-    {
-      "title": "Polisens miss om okände mannen – tog nära 30 år",
-      "description": "• 1997 försvann en företagare från Limhamn i Malmö spårlöst. • 2003 körde polisens utredning av ett styckmord fast. Nu gör ny DNA-teknik att en familj, äntligen, kan få ett avslut. – Vi har en hypotes om mordet, säger utredningsledaren Karin Bogyo på Kalla fall.",
-      "link": "https://www.expressen.se/nyheter/sverige/polisens-miss-om-okande-mannen-tog-nara-30-ar/",
-      "guid": "https://www.expressen.se/nyheter/sverige/polisens-miss-om-okande-mannen-tog-nara-30-ar/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797504758000
-    },
-    {
-      "title": "Akuten i Vasa är överbelastad – halka och infektioner pressar vården",
-      "description": "Samjouren i Vasa är överbelastad. Främst är det influensan och halkan som ställer till det.",
-      "link": "https://yle.fi/a/7-10110671?origin=rss",
-      "guid": "https://yle.fi/a/7-10110671",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797504262000
-    },
-    {
       "title": "Se Damallsvenskan och Elitettan hos Mitt i",
       "description": "Bonnier News, som Mitt i är en del av, har nu förvärvat rättigheterna för Damallsvenskan och Elitettan. Det betyder att du som +Allt-kund kan se AIK, Djurgården, Hammarby och Brommapojkarna i högsta serien och Enskede och Sollentuna i näst högsta serien – i tre säsonger framåt.",
       "link": "https://www.mitti.se/sport/se-damallsvenskan-och-elitettan-hos-mitt-i/",
@@ -314,16 +1194,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797504228000
     },
     {
-      "title": "Man fick tungt föremål över sig på bygge",
-      "description": "En arbetsplatsolycka har inträffat vid ett bygge i Marievik i Liljeholmen.",
-      "link": "https://www.mitti.se/stockholm/hagersten-alvsjo/man-fick-tungt-foremal-over-sig-pa-bygge/",
-      "guid": "4d1dcd5a-b90a-48a0-921e-4518c95188c2",
-      "image": "https://static.bonniernews.se/ba/4a7046c6-9364-44f1-ba43-921bc237a51c.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797504023000
-    },
-    {
       "title": "Nest Cam with Floodlight ska få uppföljare",
       "description": "Första sedan 2021 När Google uppdaterade stora delar av sitt Nest-sortiment i fjol med 2K-video och fler Gemini-funktioner lyste en produkt med sin frånvaro: Nest Cam with Floodlight, som inte har fått en uppföljare sedan 2021. Nu avslöjar dock Android Authority att en andra generation är på väg. Får Matter-stöd Enligt en Matter 1.5.1-certifiering från Connectivity Standards Alliance får Nest Cam with Floodlight (2nd gen) stöd för Matter-standarden för kameror, samt ett lyft till 2K-upplösning jämfört med föregångarens 1080p. Den väntas få stöd för Gemini for Home-funktioner och har både 2,4 och 5 GHz wifi samt Bluetooth LE. I installationsanvisningarna nämns dessutom sex timmars händelsehistorik eller mer, vilket är en dubbling från dagens tre gratistimmar. Gammalt fäste ska passa Utseendemässigt känns designen igen med magnetfäste för kameran och två individuellt riktbara strålkastare. Google förbereder separata versioner för bland annat USA och Europa, och kameran uppges vara vädertålig ner till minus 20 grader. För användare av den nuvarande versionen är det nog skönt att höra att fästena ska gå att återanvända för att slippa göra om hela installationen. Pris och exakt lanseringsdatum är fortfarande okänt. Läs vidare och kommentera: https://feber.se/pryl/nest-cam-with-floodlight-ska-fa-uppfoljare/500959/ Läs mer om Nest Cam with Floodlight , Matter , Google , Gemini , övervakningskamera , Google Nest",
       "link": "https://feber.se/pryl/nest-cam-with-floodlight-ska-fa-uppfoljare/500959/?utm_source=rss&utm_medium=feed",
@@ -332,16 +1202,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1797504000000
-    },
-    {
-      "title": "Genombrott: Digitala staket bromsar hastigheten",
-      "description": "Digitala staket, utvecklade av forskare, gör att Trafikverket nu kan låta tyngre vintertransporter trafikera ytterligare 160 mil väg i norr. Med hjälp av en digital tjänst ska BK4-lastbilar kunna köra på 160 mil tjälade vintervägar i Västerbotten. Automatisk hastighetsanpassning vid elva broar låter Trafikverket möjliggöra mer effektiva transporter utan att riskera att broarna utsätts för […]",
-      "link": "https://www.dagensps.se/motor/genombrott-digitala-staket-bromsar-hastigheten/",
-      "guid": "https://www.dagensps.se/?p=1703476",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/sdl3yjc7brhlz0-nh-300x300.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797503780000
     },
     {
       "title": "Stort strömavbrott i Täby – Roslagsbanan inställd",
@@ -374,16 +1234,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797503382000
     },
     {
-      "title": "Storbritannien planerar att låta privata vattenbolag bli offentligt ägda",
-      "description": "Brittiska privatägda vattenbolag har länge befunnit sig i kris och har kritiserats hårt.",
-      "link": "https://yle.fi/a/7-10110663?origin=rss",
-      "guid": "https://yle.fi/a/7-10110663",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797502986000
-    },
-    {
       "title": "M: I jul ska vi vara tacksamma för att vi bor i Stockholm",
       "description": "",
       "link": "https://www.mitti.se/asikter/m-i-jul-ska-vi-vara-tacksamma-for-att-vi-bor-i-stockholm/",
@@ -404,46 +1254,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797502800000
     },
     {
-      "title": "Bil i diket efter trafikolycka i Vasa",
-      "description": "På torsdagsförmiddagen var olyckan framme i Gerby i Vasa.",
-      "link": "https://yle.fi/a/7-10110667?origin=rss",
-      "guid": "https://yle.fi/a/7-10110667",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797502617000
-    },
-    {
-      "title": "Sista rättegångsdagen om Rönningemordet: ”Avsikten var att döda”",
-      "description": "Under sista rättegångsdagen mot Vilma Andersson avhandlades knäckfrågan om uppsåt att mörda den 25-åriga kvinnan. Något den misstänkta nekar till. Enligt åklagaren var avsikten att döda.",
-      "link": "https://www.mitti.se/stockholm/salem/sista-rattegangsdagen-om-ronningemordet-avsikten-var-att-doda/",
-      "guid": "45efe7fc-83d5-4b13-b440-b23707f34553",
-      "image": "https://static.bonniernews.se/ba/769df3d0-0a5c-4051-a7f0-47dcf07e5f23.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797502461000
-    },
-    {
-      "title": "Jokerit rev upp Maxime Fortiers kontrakt – Kärpät slog till direkt",
-      "description": "Direkt efter att Jokerit meddelat att man rivit kontraktet med Maxime Fortier meddelade Kärpät att man värvat den kanadensiska stjärnanfallaren.",
-      "link": "https://yle.fi/a/7-10110670?origin=rss",
-      "guid": "https://yle.fi/a/7-10110670",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797502422000
-    },
-    {
-      "title": "Thand Ringqvist om väljarflykten: Det var väntat",
-      "description": "Att hälften av väljarna ser ut att ha övergett Centerpartiet kom inte som någon överraskning, säger partiledaren Elisabeth Thand Ringqvist i en intervju med P1 Morgon .",
-      "link": "https://www.expressen.se/nyheter/politik/thand-ringqvist-om-valjarflykten-det-var-vantat/",
-      "guid": "https://www.expressen.se/nyheter/politik/thand-ringqvist-om-valjarflykten-det-var-vantat/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797502274000
-    },
-    {
       "title": "Micron ska bygga minnen åt Apple",
       "description": "Apples amerikanska leverantörskedja växer Apple har inlett ett samarbete med det amerikanska chipföretaget Micron som innebär att Micron ska tillverka minnen till Apples 5G-modem. En första för USA Tillverkningen kommer att ske i Microns fabrik i den amerikanska delstaten Virginia, en anläggning som kommer att byggas ut för ändamålet. Tillverkningen kommer att ske med Microns DRAM-teknik 1α (1-alpha) och blir första gången LPDDR5X-produkter, strömsnåla produkter med snabbt arbetsminne, tillverkas i USA. Vad är affären värd? Apples avtal med Micron innebär att man kommer att köpa minnen för cirka 8,5 miljarder dollar från Micron. Samarbetet är också en del i Apples arbete att bygga upp en inhemsk leverantörskedja för att kunna tillverka fler av sina produkter i USA. Apples vd John Ternus skriver i ett pressmeddelande: \"Apple is committed to building an end-to-end silicon supply chain in America, as part of our $600 billion U.S. commitment. While memory for consumer products remains constrained, our announcement today is a step forward in producing new American-made memory. We’re thrilled to work with Micron to accelerate manufacturing in the United States.\" Igång 2028 2028 är det planerat att Microns produktion av modemminnen till Apple ska dra igång och produktionen kommer att pågå till någon gång in på 2030-talet. Läs vidare och kommentera: https://feber.se/mac/micron-ska-bygga-minnen-at-apple/500957/ Läs mer om Apple , Micron , DRAM , 5G-modem , LPDDR5X , minne",
       "link": "https://feber.se/mac/micron-ska-bygga-minnen-at-apple/500957/?utm_source=rss&utm_medium=feed",
@@ -452,16 +1262,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1797502200000
-    },
-    {
-      "title": "Microsoft och T1 Energy beviljades bygglov för datacenter i Vasa",
-      "description": "Byggnadsnämnden i Vasa har gett grönt ljus för tre datacenter i Vasa, två av dem Microsofts och ett T1 Energys.",
-      "link": "https://yle.fi/a/7-10110665?origin=rss",
-      "guid": "https://yle.fi/a/7-10110665",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797501962000
     },
     {
       "title": "Yasins kryptiska bild på Insta väcker konserthopp hos fansen",
@@ -484,26 +1284,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797501877000
     },
     {
-      "title": "Hon blir årets mittfältare – igen (!)",
-      "description": "Årets mittfältare är utsedda i svensk fotboll. Julia Zigiotti Olme och Yasin Ayari prisas – för andra året i rad. – En jättestor ära, säger Väsbybördiga och BSK-fostrade Zigiotti Olme till Svenska Fotbollförbundet.",
-      "link": "https://www.mitti.se/stockholm/upplands-vasby/hon-blir-arets-mittfaltare-igen/",
-      "guid": "4cd9831e-c256-42a5-9338-44e7ed3baa13",
-      "image": "https://static.bonniernews.se/ba/8bcfd2ce-5d06-4dd9-9eea-8cf1a60be4c2.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797501806000
-    },
-    {
-      "title": "Nobelpristagare besökte Värmdö gymnasium: \"Våga byta spår\"",
-      "description": "Med hjälp av ett jättelikt teleskop djupt nere i isen på Antarktis kan ”spökpartiklar” från rymden upptäckas. En idé få trodde på när belgaren Francis Halzen presenterade den på 1980-talet. I fredags träffade Nobelpristagaren elever i Värmdö gymnasium.",
-      "link": "https://www.mitti.se/stockholm/arsta-enskede-vantor/nobelpristagare-besokte-varmdo-gymnasium-vaga-byta-spar/",
-      "guid": "32cdb1ee-527e-489f-b939-0e768b85f510",
-      "image": "https://static.bonniernews.se/ba/cd61a69e-0e5e-49d6-806b-65b329327d3d.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797501725000
-    },
-    {
       "title": "Artist får fängelse efter oprovocerad attack på Östermalm",
       "description": "Ett självförvållat drogrus leder inte till frihet från ansvar. Det skriver tingsrätten som dömer en svensk rappare till fängelse.",
       "link": "https://www.mitti.se/stockholm/ostermalm/artist-far-fangelse-efter-oprovocerad-attack-pa-ostermalm/",
@@ -512,16 +1292,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797501640000
-    },
-    {
-      "title": "SD ställer sig bakom S-förslag",
-      "description": "Trots nobbade samtal",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=4e60e226-8dd4-49d3-a955-6724589c25e5",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=4e60e226-8dd4-49d3-a955-6724589c25e5",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797501607000
     },
     {
       "title": "Tesla pausar Robotaxi-verksamhet efter olycka",
@@ -544,16 +1314,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797500280000
     },
     {
-      "title": "Efter oron: Kimitoöns församling utreder hur byggnaderna i skärgården kan användas",
-      "description": "Kimitoöns kyrkofullmäktige ändrade förslaget om församlingens fastighetsstrategi. Inga beslut om försäljning har fattats i det här skedet.",
-      "link": "https://yle.fi/a/7-10110650?origin=rss",
-      "guid": "https://yle.fi/a/7-10110650",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797500073000
-    },
-    {
       "title": "Marques Brownlee utser årets telefon",
       "description": "Och den sämsta Nu har Marques Brownlee släppt sin årliga video där han går igenom de bästa, och sämsta, telefonerna som släppts i år. Årets smartphone är enligt honom ingen mindre än iPhone Duo. Årets miss är Googles Pixel 11 Pro, vilket vi ändå kan hålla med om till viss del. Läs vidare och kommentera: https://feber.se/mobil/marques-brownlee-utser-arets-telefon/500937/ Läs mer om iPhone Duo , smartphone , Marques Brownlee",
       "link": "https://feber.se/mobil/marques-brownlee-utser-arets-telefon/500937/?utm_source=rss&utm_medium=feed",
@@ -562,96 +1322,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1797499800000
-    },
-    {
-      "title": "Halva badhuset brann i Vasa: ”Synd på en fin byggnad”",
-      "description": "Vasa stad utreder vad en reparation av damernas badhus vid Gustavsborg kostar. Polisen söker efter förövaren eller förövarna.",
-      "link": "https://yle.fi/a/7-10110656?origin=rss",
-      "guid": "https://yle.fi/a/7-10110656",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797499796000
-    },
-    {
-      "title": "Europas hemliga sabotageoperationer mot Putin",
-      "description": "Under kodnamnet ”Legoland” genomför europeiska underrättelsetjänster hemliga sabotageoperationer mot Ryssland. Syftet är att försvaga den ryska krigsmakten, avslöjar den nederländska tidningen de Volkskrant . Verksamheten är så hemlig att inte ens alla ministrar i de deltagande ländernas regeringar känner till den.",
-      "link": "https://www.expressen.se/nyheter/varlden/europas-hemliga-sabotageoperationer-mot-putin/",
-      "guid": "https://www.expressen.se/nyheter/varlden/europas-hemliga-sabotageoperationer-mot-putin/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797499376000
-    },
-    {
-      "title": "Skyddspolisen: Ryssland har försökt kapa finländares konton i Signal",
-      "description": "Signal är en av de meddelandetjänster som fått ett rykte som en pålitlig applikation.",
-      "link": "https://yle.fi/a/7-10110666?origin=rss",
-      "guid": "https://yle.fi/a/7-10110666",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797499338000
-    },
-    {
-      "title": "Saab ska skydda gränsen mot Ryssland: Del av Finlands drönarsköld",
-      "description": "Saab är ett av de företag som ingår i det drönarskydd som Finland nu bygger upp mot Ryssland. Systemet ska vara fullt utbyggt 2028. Nu bygger Finland ut det stora drönarskyddet mot Ryssland, via en drönarsköld som ska skydda gränsen åt öster. Gränsbevakningsväsendet i Finland har valt ett konsortium bestående av sju företag för att […]",
-      "link": "https://www.dagensps.se/bors-finans/saab-ska-skydda-gransen-mot-ryssland-del-av-finlands-dronarskold/",
-      "guid": "https://www.dagensps.se/?p=1703432",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/sdlh7hohkhqxva-nh-300x300.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797499273000
-    },
-    {
-      "title": "Cartiers hus på Manhattan till salu – med hästhiss och sexbilsgarage",
-      "description": "Ett kalkstenshus på Manhattan, där juveleraren Pierre Cartier bjöd franska diplomater och konstnärer på middag, är till salu för 65 miljoner dollar. Det motsvarar omkring 685 miljoner kronor. Bakom de höga träportarna på 15 East 96th Street leder en uppvärmd kullerstensuppfart, 24 meter lång, till ett garage med plats för sex bilar. Där finns en […]",
-      "link": "https://www.dagensps.se/privatekonomi/cartiers-hus-pa-manhattan-till-salu-med-hasthiss-och-sexbilsgarage/",
-      "guid": "https://www.dagensps.se/?p=1703262",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/entre-foto-yoo-jean-han-for-sothebys-int-1.png",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797499229000
-    },
-    {
-      "title": "Identifierad – efter 23 år",
-      "description": "Hittades i trädgård",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=e6a63812-f674-4428-a79d-2f11e4745da4",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e6a63812-f674-4428-a79d-2f11e4745da4",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797499063000
-    },
-    {
-      "title": "Galna utmaningen – gör det i rymden",
-      "description": "Astronautens fördel – slapp gravitationen",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/springer-ett-helt-maraton-i-rymden",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/springer-ett-helt-maraton-i-rymden",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797498714000
-    },
-    {
-      "title": "Kuppismaskens renovering drar ut på tiden – oklart om isbanan öppnar alls i vinter",
-      "description": "Öppningen av skridskobanan masken i Kuppis i Åbo skjuts fram till efter årsskiftet på grund av ett större reparationsbehov än väntat.",
-      "link": "https://yle.fi/a/7-10110657?origin=rss",
-      "guid": "https://yle.fi/a/7-10110657",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797498347000
-    },
-    {
-      "title": "Flera i krock på E45 – en allvarligt skadad",
-      "description": "Förd till sjukhus",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=73c97a13-a0e3-4f3b-be4a-4848ced0bc63",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=73c97a13-a0e3-4f3b-be4a-4848ced0bc63",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797498218000
     },
     {
       "title": "Slickar din hund dig i ansiktet? Detta är vad den försöker berätta",
@@ -664,26 +1334,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797498025000
     },
     {
-      "title": "Tips för dig som ska rycka in i militären i januari",
-      "description": "Samuel Esposito har blivit sergeant, militärpolis och är snart aktuell i nästa säsong av serien Tuffast i Dragsvik. Här är hans tips till dig som rycker in i januari.",
-      "link": "https://yle.fi/a/7-10110458?origin=rss",
-      "guid": "https://yle.fi/a/7-10110458",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797498002000
-    },
-    {
-      "title": "EA slås ihop med Savvy Games Group",
-      "description": "Nytt namn men EA lever kvar Electronic Arts (EA) slås nu officiellt samman med den saudiskägda satsningen Savvy Games Group. Det nya bolaget får namnet Savvy Entertainment och kommer att ledas av EA:s nuvarande vd Andrew Wilson. Trots det nya namnet kommer EA dock att fortsätta existera som ett eget varumärke under den nya koncernen. Savvy Games Group grundades 2021 med målet att göra Saudiarabien till en dominerande kraft inom spelbranschen. Företaget äger sedan tidigare mobiljättar som Scopely (Monopoly Go) och Niantic (Pokémon Go), men har också ägarandelar i företag som Nintendo samt Take-Two. Sammanslagningen är en del av affären där EA nyligen såldes för 55 miljarder dollar till en grupp investerare ledd av Saudiarabiens statliga investeringsfond (PIF) och några andra aktörer. Efter affären äger Saudiarabien cirka 93 procent av EA. Köpet var som bekant dyrt, vilket har gett de nya ägarna en rätt rejäl skuldsättning. Den har redan lett till, och kommer sannolikt att fortsätta leda till, stora besparingar. Läs vidare och kommentera: https://feber.se/spel/ea-slas-ihop-med-savvy-games-group/500932/ Läs mer om Electronic Arts , Savvy Games Group , Savvy Entertainment , Andrew Wilson , Saudiarabien , spelbranschen",
-      "link": "https://feber.se/spel/ea-slas-ihop-med-savvy-games-group/500932/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/spel/ea-slas-ihop-med-savvy-games-group/500932/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797498000000
-    },
-    {
       "title": "Det tar längre tid för ambulansen att komma till Täby",
       "description": "Nya siffror visar att väntetiden på ambulans i Täby har ökat över tid.",
       "link": "https://www.mitti.se/stockholm/taby/det-tar-langre-tid-for-ambulansen-att-komma-till-taby/",
@@ -692,16 +1342,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797498000000
-    },
-    {
-      "title": "Ingen skolskjuts fast skolvägen tar 90 minuter med cykel i snövädret: ”Jag vet inte hur mina barn ska orka”",
-      "description": "För Mio Bärlund i Hindhår i Borgå kan vägen hem från skolan ta nästan 90 minuter om vintern. Familjen försöker hitta lösningar för att få vardagen att fungera.",
-      "link": "https://yle.fi/a/7-10110568?origin=rss",
-      "guid": "https://yle.fi/a/7-10110568",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797497552000
     },
     {
       "title": "”Jag fick lära mina föräldrar om tomten”",
@@ -724,16 +1364,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797497131000
     },
     {
-      "title": "Sju renar hittade i skåpbil i Danmark – nu söker man ägaren",
-      "description": "Polisen i Sydjylland vill veta vem som saknar sju renar.",
-      "link": "https://yle.fi/a/7-10110655?origin=rss",
-      "guid": "https://yle.fi/a/7-10110655",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797497098000
-    },
-    {
       "title": "Satsning på Röda stugan nedröstad",
       "description": "Röda stugan i Älvsjöskogen har stått tom i över två decennier, och så verkar det förbli.",
       "link": "https://www.mitti.se/stockholm/hagersten-alvsjo/satsning-pa-roda-stugan-nedrostad/",
@@ -744,44 +1374,14 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797496860000
     },
     {
-      "title": "Här går polisen in i Vilma Anderssons hem",
-      "description": "Filmerna från bostaden efter gripandet",
-      "link": "https://www.expressen.se/tv/nyheter/sverige/polisens-film-inifran-vilma-anderssons-hem",
-      "guid": "https://www.expressen.se/tv/nyheter/sverige/polisens-film-inifran-vilma-anderssons-hem",
+      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+      "description": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
       "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797496814000
-    },
-    {
-      "title": "Nytt larm om gasläcka",
-      "description": "Räddningstjänsten undersöker en källare på Södermalm efter larm om gasläcka. Det är andra läckan i innerstan i dag.",
-      "link": "https://www.mitti.se/stockholm/sodermalm/nytt-larm-om-gaslacka/",
-      "guid": "31c2cd39-0dda-4567-bc7e-3f3181194d96",
-      "image": "",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797496352000
-    },
-    {
-      "title": "Star Citizen: Squadron 42 har ett släppdatum",
-      "description": "30 juni Efter tio års väntan verkar det som att enspelardelen från Star Citizen har fått sig ett officiellt släppdatum. Datumet som gäller är den 30 juni och det återstår väl att se om de lyckas hålla det eller ej denna gång. I Squadron 42 får spelaren axla rollen som en rekryt i flottan (UEE Navy) som befinner sig mitt i ett galaktiskt krig. Spelet har en rätt så ordentlig rollista med Hollywood-stjärnor som Mark Hamill, Gary Oldman, Gillian Anderson och Henry Cavill. Spelet släpps enbart till PC och kommer vid lanseringen även ha stöd för virtuell verklighet. Läs vidare och kommentera: https://feber.se/spel/star-citizen-squadron-42-har-ett-slappdatum/500933/ Läs mer om Star Citizen , Squadron 42 , Mark Hamill , Gary Oldman , virtuell verklighet , rymdspel , Henry Cavill",
-      "link": "https://feber.se/spel/star-citizen-squadron-42-har-ett-slappdatum/500933/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/spel/star-citizen-squadron-42-har-ett-slappdatum/500933/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797496200000
-    },
-    {
-      "title": "Helsingfors Skridskoklubb kan tvingas betala tillbaka 100 000 euro till Helsingfors stad",
-      "description": "Helsingfors stad anser att HSK inte agerade tillräckligt kraftigt efter uppgifter om att en av klubbens tränare hade betett sig osakligt mot unga medlemmar.",
-      "link": "https://yle.fi/a/7-10110636?origin=rss",
-      "guid": "https://yle.fi/a/7-10110636",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797495838000
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1797495408000
     },
     {
       "title": "Bang! Tullverket stoppade 107 smällare",
@@ -792,26 +1392,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797495333000
-    },
-    {
-      "title": "Hushållen håller hårt i plånboken men konsumtionen kan snabbt ta fart igen",
-      "description": "Företagen i Finland investerar medan hushållen i fjol sparade hela sex procent av sina inkomster.",
-      "link": "https://yle.fi/a/7-10110649?origin=rss",
-      "guid": "https://yle.fi/a/7-10110649",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797494710000
-    },
-    {
-      "title": "Coop varnar för dataintrång",
-      "description": "Vem vare som läckte!? Efter förra veckans haveri kring NemesIIS har antalet mejl om olika dataintrång ökat markant i min inbox denna vecka. Ett sådant mejl skickades ut till omkring 200 000 Coop-kunder och varnade dem om att Coop har drabbats av ett dataintrång via kortföretaget PayEx. Intrånget rör kunder som har eller har haft betalkortet Coop Matkonto, och enligt Coop har deras egna system inte påverkats, utan läckan skedde hos en underleverantör till PayEx. Den läckta datan består av namn, mejladresser, telefonnummer och personnummer. Saldon på kontona ska dock vara intakta, men som säkerhetsåtgärd stängde PayEx av vissa funktioner, till exempel e-handla med kortet. Berörda kunder kommer att bli kontaktade via brev, och man varnar nu också för att de läckta uppgifterna kan användas för bedrägeriförsök. Läs vidare och kommentera: https://feber.se/internet/coop-varnar-for-dataintrang/500931/ Läs mer om Coop , PayEx , dataintrång , Coop Matkonto , personuppgifter , bedrägeri , NemesIIS",
-      "link": "https://feber.se/internet/coop-varnar-for-dataintrang/500931/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/internet/coop-varnar-for-dataintrang/500931/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797494400000
     },
     {
       "title": "Hotellbrygga vinner arkitekturpris",
@@ -834,16 +1414,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797494379000
     },
     {
-      "title": "M störst i ny mätning – två partier under spärren",
-      "description": "Moderaterna rusar i opinionen – och är nu det största partiet. Det visar en ny mätning från SvD/Demoskop . Samtidigt är två partier under riksdagsspärren.",
-      "link": "https://www.expressen.se/nyheter/politik/m-storst-i-ny-matning-tva-partier-under-sparren/",
-      "guid": "https://www.expressen.se/nyheter/politik/m-storst-i-ny-matning-tva-partier-under-sparren/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797493560000
-    },
-    {
       "title": "Därför samlas älgarna på fältet på Färingsö",
       "description": "En stor grupp älgar tillsammans på ett fält – det har man kunnat se längst med Sånga-Säbyvägen på Färingsö i veckan. – Inte jättevanligt, säger jaktvårdskonsulenten Henrik Falk.",
       "link": "https://www.mitti.se/stockholm/malaroarna-ekero/darfor-samlas-algarna-pa-faltet-pa-faringso/",
@@ -854,26 +1424,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797493026000
     },
     {
-      "title": "Strul i pendeltågstrafiken",
-      "description": "Elfel i morgonrusningen",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=78598d1e-316f-4967-bac8-7ee10b8bb156",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=78598d1e-316f-4967-bac8-7ee10b8bb156",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797492747000
-    },
-    {
-      "title": "Sex nationer direktklara för VM 2030",
-      "description": "Fler än någonsin FIFA har nu fattat ett historiskt beslut inför fotbolls-VM 2030. Det historiska är att hela sex nationer nu har fått en direktplats till mästerskapet utan att behöva kvala, fler än någonsin tidigare. De länder som får direktplatser är förstås huvudvärdarna Spanien, Portugal och Marocko. Utöver dessa får även Argentina, Paraguay och Uruguay varsin biljett, då de står som värdar för mästerskapets öppningsmatcher. Trots detta kommer dock det stora antalet direktplatser i kvalet för övriga länder inte att påverkas nämnvärt. Sydamerika behåller sina sex platser (inklusive de tre värdnationerna) och Europa behåller sina 16 platser (inklusive de två värdnationerna). Läs vidare och kommentera: https://feber.se/samhalle/sex-nationer-direktklara-for-vm-2030/500930/ Läs mer om Fifa , fotbolls-VM , Spanien , Portugal , Marocko , fotbolls-VM 2030",
-      "link": "https://feber.se/samhalle/sex-nationer-direktklara-for-vm-2030/500930/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/samhalle/sex-nationer-direktklara-for-vm-2030/500930/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797492600000
-    },
-    {
       "title": "Han är ensam om att sitta kvar på sin post",
       "description": "Nu är det klart vilka som blir boss i de politiska nämnderna i Sollentuna i fyra år framåt.",
       "link": "https://www.mitti.se/stockholm/sollentuna/han-ar-ensam-om-att-sitta-kvar-pa-sin-post/",
@@ -882,56 +1432,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797491460000
-    },
-    {
-      "title": "Rusar – blir största parti",
-      "description": "Ny mätning från SvD/Demoskop",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=3dd9b202-2ff8-4ecb-b47c-43e1bfbe191d",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3dd9b202-2ff8-4ecb-b47c-43e1bfbe191d",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797490991000
-    },
-    {
-      "title": "Ikea släpper kollektion inför ramadan",
-      "description": "Guldbraxen kommer i januari Nästa år inleds den islamiska fastemånaden ramadan söndagen den 7 februari och pågår till och med måndagen den 8 mars 2027. Inför detta släpper Ikea den nya kollektionen Guldbraxen och i den finns allt från ljuslyktor till golvkuddar och serveringsfat. Ikea säger att den ska \"ge plats för gemenskap\" och att den \"gör det lättare att förbereda sig för öppna dörrar och för att ta emot gäster\". Guldbraxen är tänkt för alla olika stunder i hemmet under ramadan. Totalt handlar det om 32 produkter och kollektionen släpps i varuhusen i Malmö, Helsingborg, Kållered, Bäckebol, Kungens Kurva och Barkarby den 15 januari. Läs vidare och kommentera: https://feber.se/samhalle/ikea-slapper-kollektion-infor-ramadan/500929/ Läs mer om Ikea , ramadan , inredning , Guldbraxen , inspiration , gemenskap",
-      "link": "https://feber.se/samhalle/ikea-slapper-kollektion-infor-ramadan/500929/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/samhalle/ikea-slapper-kollektion-infor-ramadan/500929/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797490800000
-    },
-    {
-      "title": "Väpnat rån i Tyresö – par blev bundna och misshandlade",
-      "description": "Ett par i 60-årsåldern blev fastbundna av maskerade rånare i sin villa i Tyresö. Båda är allvarligt skadade. Rånarna tros ha flytt i parets bil – och polisen undersöker brottsplatsen med sökhundar. – Vi har gjort en del fynd, säger polisens presstalesperson Ola Österling.",
-      "link": "https://www.expressen.se/nyheter/sverige/vapnat-ran-i-tyreso-par-blev-bundna-och-misshandlade/",
-      "guid": "https://www.expressen.se/nyheter/sverige/vapnat-ran-i-tyreso-par-blev-bundna-och-misshandlade/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797488682000
-    },
-    {
-      "title": "Två finländska mål och utvisad målvakt då Colorado Avalanche slog New York Islanders – Cutter Gauthier delad etta i målligan",
-      "description": "Nattens NHL-omgång bjöd på två finländska målskyttar i Colorado Avalanches segermatch över New York Islanders.",
-      "link": "https://yle.fi/a/7-10110643?origin=rss",
-      "guid": "https://yle.fi/a/7-10110643",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797487867000
-    },
-    {
-      "title": "Kvinna och man rånade i sitt hem – blev bundna",
-      "description": "Man livshotande skadad • Rånade i sitt hem",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=dc623568-c2ec-4192-a0ae-2094116f57d9",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=dc623568-c2ec-4192-a0ae-2094116f57d9",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797487385000
     },
     {
       "title": "Proffsens måsten på julbordet – avslöjar bästa knepen",
@@ -954,14 +1454,14 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797486845000
     },
     {
-      "title": "Facket om elkrisen: Jobben kan hamna utomlands",
-      "description": "Företag tvingas dra ner i elkrisen. Jobb och investeringar hotas, noterar ett oroligt fackförbund. – Vi är jätteoroade för var investeringarna i ny industri hamnar någonstans, säger IF Metalls ordförande Marie Nilsson, som efterlyser annorlunda krisinsatser.",
-      "link": "https://www.expressen.se/ekonomi/facket-om-elkrisen-jobben-kan-hamna-utomlands/",
-      "guid": "https://www.expressen.se/ekonomi/facket-om-elkrisen-jobben-kan-hamna-utomlands/",
+      "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+      "description": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
       "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797486586000
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1797486658000
     },
     {
       "title": "Strul på pendeln – tills i morgon",
@@ -984,34 +1484,14 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797485833000
     },
     {
-      "title": "Vättern krymper",
-      "description": "Stora mängder vatten borta, enligt P4",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=e8066e75-9765-45b2-98aa-02d182eed017",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e8066e75-9765-45b2-98aa-02d182eed017",
+      "title": "A clever physics trick could capture the sunlight that solar panels miss",
+      "description": "Researchers have devised a promising way to turn graphene into a more effective light-harvesting material using magnetic fields and electrical voltages. The approach could unlock a largely untapped source of solar energy by harnessing infrared light that conventional silicon solar cells cannot convert into electricity.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
       "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797485113000
-    },
-    {
-      "title": "Svensk industrijätte kopplas till rysk krigsindustri",
-      "description": "Svenska industrijätten Sandviks produkter har importerats av ryska företag – som tillverkar komponenter till stridsflygplan. Det visar en granskning från Ekot . – Det låter naturligtvis inte bra att ryssarna fortfarande kan importera Sandvik-produkter, säger Tomas Malmlöf, forskare vid Totalförsvarets forskningsinstitut, till Ekot.",
-      "link": "https://www.expressen.se/nyheter/varlden/svensk-industrijatte-kopplas-till-rysk-krigsindustri/",
-      "guid": "https://www.expressen.se/nyheter/varlden/svensk-industrijatte-kopplas-till-rysk-krigsindustri/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797484067000
-    },
-    {
-      "title": "Trump-skådisen Sebastian Stan ska spela Zelenskyj",
-      "description": "Från Donald Trump till Volodymyr Zelenskyj. Sebastian Stan tar sig an ännu en president på vita duken, rapporterar The Hollywood Reporter .",
-      "link": "https://www.expressen.se/noje/film/trump-skadisen-sebastian-stan-ska-spela-zelenskyj/",
-      "guid": "https://www.expressen.se/noje/film/trump-skadisen-sebastian-stan-ska-spela-zelenskyj/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797483211000
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1797481303000
     },
     {
       "title": "It-chefer: Skippa AI-kontextlagret på egen risk",
@@ -1022,6 +1502,26 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Computer Sweden",
       "sourceKey": "https://computersweden.se/feed/",
       "timestamp": 1797480170000
+    },
+    {
+      "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
+      "description": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper. The telescope will create unprecedented cosmic movies that could uncover more than 100,000 planets, wandering worlds, and a hidden population of black holes.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1797476236000
+    },
+    {
+      "title": "Ancient cave walls have been hiding human DNA for thousands of years",
+      "description": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind some of humanity’s earliest paintings.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1797473071000
     },
     {
       "title": "Brad Pitt's Moncler x God's True Cashmere Puffer Shirt",
@@ -1084,16 +1584,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797451201000
     },
     {
-      "title": "Vilken julbordsklassiker väljer du helst bort?",
-      "description": "Dagens fråga Enligt en ny undersökning från HelloFresh har det dykt upp en generationsklyfta vid det svenska julbordet. Medan generation 60+ håller hårt i traditionerna väljer uppemot fyra av tio under 40 år helt bort sillen, och nästan var fjärde nobbar julskinkan. Dock håller mer nischade rätter som lutfisk och pressylta sig kvar år efter år, vilket verkar vara mest av gammal vana eller för att ingen i släkten vågar vara den som föreslår att de ska skrotas. Hur är din syn på ett klassiskt julbord? Läs vidare och kommentera: https://feber.se/vilken-julbordsklassiker-valjer-du-helst-bort/500909/ Läs mer om julbord , HelloFresh , sill , julskinka , lutfisk , pressylta , mat",
-      "link": "https://feber.se/vilken-julbordsklassiker-valjer-du-helst-bort/500909/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/vilken-julbordsklassiker-valjer-du-helst-bort/500909/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797451200000
-    },
-    {
       "title": "Elwood Clothing Holiday Gift Guide",
       "description": "",
       "link": "https://uncrate.com/elwood-clothing-holiday-gift-guide/",
@@ -1114,16 +1604,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797449405000
     },
     {
-      "title": "Mercedes har satt rekord med CLE 646 Spezialanfertigung",
-      "description": "Och bekräftar fler CLE med V8:a Mercedes har varit ute och brummat med extrema CLE 646 Spezialanfertigung på Nürburgringbanan och med sig hem fick man ett nytt klassrekord. Bilen klarade slingan på 7:14.616 vilket resulterade i nytt \"midsize-class lap record\". Tiden är snabbare än BMW M4 CSL som 2023 klockade 7:17.08, trots att Mercan är både större och tyngre (1651 mot 1895 kilo). CLE 646 kommer bara att tillverkas i 30 exemplar och det kunderna får för pengarna är något unikt med dubbelturbomatad V8:a som lämnar hela 655 hästar. Den har även ett helt eget utseende och coilover-fjädring som utvecklats tillsammans med KW. Keramiska bromsar och avgassystem i titan får man också. Om du inte är en av de lyckliga köparna så har Mercedes bekräftat att det kommer ytterligare CLE-versioner med V8:a framöver. När är dock fortfarande oklart. Läs vidare och kommentera: https://feber.se/bil/mercedes-har-satt-rekord-med-cle-646-spezialanfertigung/500907/ Läs mer om Nürburgring , Mercedes-Benz CLE 646 Spezialanfertigung , BMW M4 CSL , Mercedes-AMG CLE , V8 , superbil",
-      "link": "https://feber.se/bil/mercedes-har-satt-rekord-med-cle-646-spezialanfertigung/500907/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/bil/mercedes-har-satt-rekord-med-cle-646-spezialanfertigung/500907/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797449400000
-    },
-    {
       "title": "Bortglömd sjömansdagbok från 1880-talet berättar ovanlig historia: Tre pärldykare försökte äta upp sina kängor under 40 dagar till havs",
       "description": "År 1885 flydde tre pärldykare från en brutal arbetsgivare utanför Australiens nordvästkust. Efter flera veckor till havs log lyckan mot dem, berättar en tonårings dagbok från livet till sjöss.",
       "link": "https://varldenshistoria.se/teknik/sjofart/bortglomd-sjomansdagbok-fran-1880-talet-berattar-ovanlig-historia-tre-parldykare-forsokte-ata-upp-sina-kangor-under-40-dagar-till-havs/",
@@ -1132,16 +1612,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Världens Historia",
       "sourceKey": "https://varldenshistoria.se/feed/rss",
       "timestamp": 1797449400000
-    },
-    {
-      "title": "Adventskalender - vinn en Roborock Saros 20",
-      "description": "Dagens lucka städar upp efter julstöket Julen är fantastisk, men den lämnar spår efter sig. Granbarr i hallen, pepparkakssmulor under soffan och glitter på ställen du inte ens visste fanns. Därför lottar vi tillsammans med Roborock ut en Saros 20 i dagens lucka. Det är Roborocks toppmodell och en robotdammsugare för dig som hellre ligger i soffan i mellandagarna än springer runt med dammsugaren. Kliver över trösklar och tar sig in under soffan Saros 20 är knappt åtta centimeter hög och kommer därför in under soffor och sängar där smulorna gömmer sig. Tack vare det lyftbara chassit klättrar den dessutom över trösklar och mattor med lång lugg i stället för att fastna. Suger, moppar och sköter sig själv Med 36 000 Pa sugkraft blir det inte mycket kvar på golvet, och två roterande moppar tar hand om fläckarna från glöggen. När den är klar åker den hem till stationen, som sköter resten. Så tävlar du! För att tävla kommenterar du artikeln och svarar på: Vad är det värsta som någonsin hamnat på golvet hemma hos dig under julen? Till exempel: \"Ett helt fat risgrynsgröt.\", \"Kattens försök att äta upp granen.\" eller \"Glitter. Överallt. Fortfarande.\" Bästa svaret vinner. Tävlingen avslutas den 20/12 och vinnaren kontaktas via kommentarsfältet. Läs vidare och kommentera: https://feber.se/adventskalender---vinn-en-roborock-saros-20/500542/ Läs mer om Roborock , Saros 20 , robotdammsugare , julkalender",
-      "link": "https://feber.se/adventskalender---vinn-en-roborock-saros-20/500542/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/adventskalender---vinn-en-roborock-saros-20/500542/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797447600000
     },
     {
       "title": "Robert Downey Jr.'s Jacob & Co. Astronomia 'Doom' Watch",
@@ -1164,16 +1634,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797447600000
     },
     {
-      "title": "Osgood Perkins tillbaka med ny skräckrulle",
-      "description": "The Young People verkar otäck Här kommer en första teaser för The Young People , en kommande film från Osgood Perkins, regissören som tidigare gjort skräckfilmer som Gretel & Hansel , Longlegs och The Monkey . Det finns inte så mycket uppgifter om handlingen i The Young People , men det verkar kretsa kring två unga kvinnors vänskap som gradvis ballar ur när en av kvinnorna börjar uppvisa ett störande beteende. The Young People börjar visas på amerikanska biografer någon gång under sommaren 2027. Om detsamma gäller för Sverige återstår att se. Läs vidare och kommentera: https://feber.se/film/osgood-perkins-tillbaka-med-ny-skrackrulle/500895/ Läs mer om The Young People , Osgood Perkins , Gretel & Hansel , Longlegs , The Monkey , skräckfilm",
-      "link": "https://feber.se/film/osgood-perkins-tillbaka-med-ny-skrackrulle/500895/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/film/osgood-perkins-tillbaka-med-ny-skrackrulle/500895/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797445800000
-    },
-    {
       "title": "Nude Ice Cube Ice Cream Cup",
       "description": "",
       "link": "https://uncrate.com/nude-ice-cube-ice-cream-cup/",
@@ -1192,16 +1652,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797445800000
-    },
-    {
-      "title": "Första återförsäljaravtalen för Fiat klara",
-      "description": "Drar igång i januari igen Vi har tidigare skrivit att Wismo tagit över som importör av Fiat från Astara. Nu har de första återförsäljaravtalen för Fiat och Fiat Professional tecknats och i januari nästa år kör man igång igen. Nybergs Bil kommer även i fortsättningen att sälja Fiat och Fiat Professional i Jönköpingsregionen. Vidare kommer Transportbilscenter att representera Fiat Professional vid fyra anläggningar i Malmö- och Göteborgsområdet. Man för dialog med fler återförsäljare för tillfället. Senare den här månaden kommer man att hålla ett gemensamt uppstartsmöte med inbjudna återförsäljare. Läs vidare och kommentera: https://feber.se/bil/forsta-aterforsaljaravtalen-for-fiat-klara/500910/ Läs mer om Wismo , Fiat Professional , Nybergs Bil , Transportbilscenter , Astara , återförsäljare",
-      "link": "https://feber.se/bil/forsta-aterforsaljaravtalen-for-fiat-klara/500910/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/bil/forsta-aterforsaljaravtalen-for-fiat-klara/500910/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797444000000
     },
     {
       "title": "ScoopTHAT! Radii",
@@ -1224,16 +1674,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797444000000
     },
     {
-      "title": "Ny säsong av Mayor of Kingstown på ingång",
-      "description": "Femte säsongen kommer även att bli den sista Snart är det dags för den sista säsongen av Mayor of Kingstown , thrillerserien där Jeremy Renner spelar Mike McLusky, en fixare som försöker hjälpa till att hålla ordning i den fiktiva staden Kingstown. I seriens femte säsong har det uppstått ett maktvakuum i staden efter att många av stadens kriminella bossar slagits ut under den föregående säsongen, något som leder till en maktkamp där Mike får ta några avgörande beslut om vilken sida han och hans familj ska stå på i konflikten. Den nya säsongen av Mayor of Kingstown börjar visas på Paramount+ i USA den 15 januari. Här i Sverige visas Mayor of Kingstown på SkyShowtime, men det finns inga uppgifter om när den nya säsongen börjar visas där. Trailern för den nya säsongen hittas ovan. Läs vidare och kommentera: https://feber.se/film/ny-sasong-av-mayor-of-kingstown-pa-ingang/500897/ Läs mer om Mayor of Kingstown , Jeremy Renner , thriller , TV-serie",
-      "link": "https://feber.se/film/ny-sasong-av-mayor-of-kingstown-pa-ingang/500897/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/film/ny-sasong-av-mayor-of-kingstown-pa-ingang/500897/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797442200000
-    },
-    {
       "title": "Snake River Farms Holiday Gift Guide",
       "description": "",
       "link": "https://uncrate.com/snake-river-farms-holiday-gift-guide/",
@@ -1244,16 +1684,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797442057000
     },
     {
-      "title": "Så går det till när man får sin Rimac Nevera R Founder's Edition",
-      "description": "Häftig upplevelse Bara tio exemplar av Nevera R Founder's Edition blir till och nu är alla klara och levererade till sina kunder. Men istället för att bara dunka ut en efter en och kasta nycklarna över bordet efter att alla pengarna först över valde Rimac att leverera alla tio bilar på samma gång, och samtidigt göra ett fett event kring det hela. Kul upplevelse Under fyra dagar fick de nya ägarna leva loppan med allt från traditionella workshops till häng på Rimac Campus och snacka med dem som byggt bilarna, bankörning på racerbanan Mičevec med både Rimac-bilar och Bugatti-bilar till pampig middag med uppträdande omringade av sina bilar. De flögs även från Zagreb till Split för att därifrån ta sig till Livno som är Mate Rimacs hemstad. Där fick de lära sig brygga öl och baka burek för att sedan bjudas in till Mates privata hem för middag. Låter ju kanon! Men det kanske är sånt man ibland får på köpet när man köper en bil för 2,3 miljoner euro. Läs vidare och kommentera: https://feber.se/bil/sa-gar-det-till-nar-man-far-sin-rimac-nevera-r-founders-edition/500900/ Läs mer om Rimac Nevera R Founder's Edition , Mate Rimac , elbil , superbil , Rimac Nevera R , upplevelse , leverans",
-      "link": "https://feber.se/bil/sa-gar-det-till-nar-man-far-sin-rimac-nevera-r-founders-edition/500900/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/bil/sa-gar-det-till-nar-man-far-sin-rimac-nevera-r-founders-edition/500900/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797440400000
-    },
-    {
       "title": "Not a Wedding Crasher",
       "description": "",
       "link": "https://uncrate.com/not-a-wedding-crasher/",
@@ -1261,16 +1691,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "image": "https://uncrate.com/assets_c/2026/12/not-a-wedding-crasher-2-thumb-960xauto-194666.jpg",
       "source": "Uncrate",
       "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1797440400000
-    },
-    {
-      "title": "Doften vinner – rödgranen får ett uppsving",
-      "description": "Flera granförsäljare ser tecken på att rödgranen är tillbaka och kan tro att det är på grund av att man längtar tillbaka till det gamla. – Min personliga tanke är väl mest att det har varit någon ”ny-hysteri” och att man nu längtar tillbaka till det gamla, säger Maria Brofalk.",
-      "link": "https://www.mitti.se/stockholm/upplands-bro/doften-vinner-rodgranen-far-ett-uppsving/",
-      "guid": "52011269-1fd9-4d6a-b071-2d34dbb5224e",
-      "image": "https://static.bonniernews.se/ba/d1e5127c-b7ac-435c-bfcb-0b30d4279aeb.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797440400000
     },
     {
@@ -1284,54 +1704,14 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797439500000
     },
     {
-      "title": "Konkurs i Farsta centrum – tusentals kunder kan förlora pengar",
-      "description": "Second hand-butiken Twice reown i Farsta centrum har gått i konkurs. 8 000 personer har kundkonton i butiken. Nu är det osäkert om de kan få tillbaka sina pengar.",
-      "link": "https://www.mitti.se/stockholm/farsta/konkurs-i-farsta-centrum-tusentals-kunder-kan-forlora-pengar/",
-      "guid": "12440e2b-a2d8-4e91-8951-9fb77e3b722f",
-      "image": "https://static.bonniernews.se/ba/eb8f81e9-ab01-4998-9981-2cbcd30248fa.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797439047000
-    },
-    {
-      "title": "Datacenter ska fånga koldioxid med spillvärme",
-      "description": "Pilotprojekt planeras i Danmark Den nordiska datacenteroperatören atNorth har inlett ett samarbete med Syddansk Universitet, Søren Jensen Engineering och Solar A/S för att undersöka hur spillvärme från datacenter kan användas till att fånga in koldioxid direkt från atmosfären. Tekniken kräver värme för att fungera, och tanken är att undersöka hur stor del av behovet som kan täckas av överskottsvärmen från atNorths kommande datacenter DEN02 nära danska Ølgod. Enligt en första uppskattning skulle en pilotanläggning på platsen kunna fånga in omkring 130 ton koldioxid om året, vilket motsvarar utsläppen från närmare 97.000 mils körning med en genomsnittlig bensin- eller dieselbil. Hur det hela ska fungera mer specifikt framgår inte. Förstudien väntas bli klar i januari 2027, och först därefter fattas beslut om att bygga pilotanläggningen. Läs vidare och kommentera: https://feber.se/samhalle/datacenter-ska-fanga-koldioxid-med-spillvarme/500914/ Läs mer om atNorth , datacenter , koldioxid , överskottsvärme , Syddanska universitetet",
-      "link": "https://feber.se/samhalle/datacenter-ska-fanga-koldioxid-med-spillvarme/500914/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/samhalle/datacenter-ska-fanga-koldioxid-med-spillvarme/500914/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797438600000
-    },
-    {
-      "title": "Nattflyg spanar efter läckor i fjärrvärmenätet",
-      "description": "Har du hört flygplan som brummar om nätterna i Älta de senaste veckorna? Då är det sannolikt Vattenfall som kontrollerar fjärrvärmenätet från luften.",
-      "link": "https://www.mitti.se/stockholm/nacka/nattflyg-spanar-efter-lackor-i-fjarrvarmenatet/",
-      "guid": "96d64f22-a461-4383-b003-2e6b9934bc98",
-      "image": "https://static.bonniernews.se/ba/05ee4088-507b-4e15-9c74-d54a93733246.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797438040000
-    },
-    {
-      "title": "Bra trailer för Exodus",
-      "description": "Bläckfiskar i mechar Här har vi en rätt kul trailer för det kommande actionrollspelet Exodus där vi får bekanta oss med en av spelets mer unika karaktärer. Karaktären heter Salt och är en så kallad uppvaknad bläckfisk som styr en tungt beväpnad mech-rustning. Salt beskrivs som en briljant men filterlös taktiker som inte tvekar att kritisera dåliga planer, men bakom den tuffa fasaden döljer sig en tragisk historia som den sista överlevande av sin art, vilket trailern visar. I själva spelet befinner sig mänskligheten vid avgrundens rand på en döende planet. Som spelare leder man en grupp på ett farofyllt uppdrag för att bärga uråldriga artefakter som kan vara nyckeln till överlevnad. För den som vill prova spelet finns det en demo ute nu och den fullständiga versionen av Exodus släpps den 7 april. Läs vidare och kommentera: https://feber.se/spel/bra-trailer-for-exodus/500925/ Läs mer om Exodus , Salt , mech , spel , actionrollspel , bläckfisk",
-      "link": "https://feber.se/spel/bra-trailer-for-exodus/500925/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/spel/bra-trailer-for-exodus/500925/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797437400000
-    },
-    {
-      "title": "Eldrivna Mercedes GLC nu även i AMG-kläder",
-      "description": "Massa effekt och fejk-prylar Mercedes-AMG dunkar nu ut ytterligare en eldriven prestandamodell och denna gång handlar det om GLC 53 4MATIC. Suven har dubbla elmotorer som tillsammans levererar 680 hästar. Det räcker för att kunna klippa 0-100 på bara 3,3 sekunder. Men den är inte bara snabb, den kommer faktiskt 62 mil på en laddning också. Fejk med extra fejk Batteripacket är på 94 kWh och det kan man ladda med upp till 330 kW. Att ladda från 10-80 procent ska gå på 22 minuter. För att hålla snåla har motorn som sitter på bakaxeln en tvåstegad växellåda. Den första växeln är med från start och sedan ser den andra till att hålla nere förbrukningen när man väl kommit upp i högre hastighet. Det finns inte mindre än sex olika körprogram att välja mellan och väljer du AMG Force Sport+ får du ljudet av en AMG-sexa ur högtalarna. Då simuleras även växlingarna både ljudmässigt och genom att bilen rycker till precis som om det fanns en riktig växellåda. När bilen lanseras här och vad den då kommer att kosta är fortfarande oklart. I Tyskland börjar den på 87.346 euro. Läs vidare och kommentera: https://feber.se/bil/eldrivna-mercedes-glc-nu-aven-i-amg-klader/500906/ Läs mer om Mercedes-AMG GLC 53 4MATIC , elbil , SUV , batteri , Mercedes-AMG , prestandabil , laddning",
-      "link": "https://feber.se/bil/eldrivna-mercedes-glc-nu-aven-i-amg-klader/500906/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/bil/eldrivna-mercedes-glc-nu-aven-i-amg-klader/500906/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797436800000
+      "title": "The Uncrate Supply Gift Edit",
+      "description": "",
+      "link": "https://uncrate.com/the-uncrate-supply-gift-edit/",
+      "guid": "https://uncrate.com/the-uncrate-supply-gift-edit/",
+      "image": "https://uncrate.com/assets_c/2024/12/Stocking-thumb-960xauto-179248.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1797438601000
     },
     {
       "title": "Playforever GT Toy Car",
@@ -1342,36 +1722,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Uncrate",
       "sourceKey": "https://feeds.feedburner.com/uncrate",
       "timestamp": 1797436800000
-    },
-    {
-      "title": "Här kan det bli ännu fler bostäder",
-      "description": "Staden är på gång att ge klartecken till att bygga fler bostäder och större yta för kontor i Bällsta hamn än som tidigare flaggats för.",
-      "link": "https://www.mitti.se/stockholm/bromma/har-kan-det-bli-annu-fler-bostader/",
-      "guid": "639b652c-f51c-4bf1-ba25-ddce1a8abff2",
-      "image": "https://static.bonniernews.se/ba/4314538f-f395-4be7-8650-640f491747f0.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797436800000
-    },
-    {
-      "title": "Kolla in Wikipedias minst lästa sidor på Tinipedia",
-      "description": "Och lämna ett bidrag om du vill Om du är ute efter lite tidsfördriv kan du bege dig till Tinipedia, en nystartad tjänst där man kan kolla in några av engelska Wikipedias minst lästa sidor i ett lite annorlunda format. På Tinipedia samlas de 5000 minst lästa artiklarna på engelska Wikipedia från januari till november i år. Ingen av sidorna hade vid tiden då de lades in på Tinipedia haft fler än 64 besökare under årets elva första månader. Artiklarna listas inte i någon särskild ordning eller ett lättscrollat format. Istället får besökaren navigera sig fram mellan blommor som var och en representerar en sida. När man klickar på blomman dyker Wikipedia-sidan upp. Användaren kan även välja att klippa ut en del av wiki-sidan som visas och ersätta den bilden med blomman på kartan. Kartan utvecklas i takt med att allt fler av blommorna ersätts med bilder från Wiki-artiklarna, och i dagsläget är det till och med svårt att hitta blommor som inte ersatts av bilder från besökare. Läs vidare och kommentera: https://feber.se/internet/kolla-in-wikipedias-minst-lasta-sidor-pa-tinipedia/500913/ Läs mer om Tinipedia , Wikipedia , webbplats",
-      "link": "https://feber.se/internet/kolla-in-wikipedias-minst-lasta-sidor-pa-tinipedia/500913/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/internet/kolla-in-wikipedias-minst-lasta-sidor-pa-tinipedia/500913/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797435000000
-    },
-    {
-      "title": "Här är den senaste trailern för Karōshi",
-      "description": "Från John Wick-skaparen Chad Stahelski Här har vi den senaste trailern för den kommande actionthrillern Karōshi. Filmen utspelar sig på Manhattan i en nära framtid där en värld med gamla traditioner och stenhård lojalitet mot arbetsgivaren präglar samhället. Men när en gåtfull främling tar sig fram i ett inflytelserikt storföretag dröjer det inte länge förrän fasaden rämnar och en brutal, våldsam verksamhet avslöjas under ytan. I rollistan hittar man Teo Yoo (Past Lives), Cynthia Erivo (Wicked), Giancarlo Esposito (Breaking Bad) och Takehiro Hira (Shōgun). Karōshi har biopremiär 5 februari 2027. Läs vidare och kommentera: https://feber.se/film/har-ar-den-senaste-trailern-for-karshi/500923/ Läs mer om Karōshi , Teo Yoo , Cynthia Erivo , Giancarlo Esposito , Takehiro Hira",
-      "link": "https://feber.se/film/har-ar-den-senaste-trailern-for-karshi/500923/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/film/har-ar-den-senaste-trailern-for-karshi/500923/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797434400000
     },
     {
       "title": "Minnespriserna förväntas sjunka från 2028",
@@ -1404,16 +1754,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797433428000
     },
     {
-      "title": "Sluta genast med detta i föräldrachatten",
-      "description": "Evelina och Klara sätter ner foten kring hur man får bete sig i föräldrachattar och blir oense om var Fridhemsplan egentligen ligger. Dessutom avslöjas vinnaren i utlottningen av boken ”Det okända Stockholm” av Saga Loxdal.",
-      "link": "https://www.mitti.se/stockholm/lanet/sluta-genast-med-detta-i-foraldrachatten/",
-      "guid": "a46a26d0-3a7c-47b3-8cd1-911fca230dff",
-      "image": "",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797433376000
-    },
-    {
       "title": "Filmas för första gången någonsin: Djuphavets \"svarta djävul\" har fångats på bild under en mycket speciell akt",
       "description": "Av en ren slump lyckades forskare fånga ett levande exemplar av ett av djuphavets mest ikoniska rovdjur. Nu har de dessutom filmat en mycket viktig, men aldrig tidigare observerad, del av fiskens liv.",
       "link": "https://illvet.se/naturen/filmat-for-forsta-gangen-djuphavets-svarta-djavul-filmades-under-en-mycket-speciell-akt",
@@ -1422,26 +1762,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Illustrerad Vetenskap",
       "sourceKey": "https://illvet.se/feed/rss",
       "timestamp": 1797433238000
-    },
-    {
-      "title": "Fantastiskt härlig boxersexa som du köper på pall",
-      "description": "Men smakar det så kostar det Saknar du en motor till ditt bilprojekt? Har du plats för en luftkyld boxersexa? Här har du lösningen. Det är brittiska Swindon Powertrain som nu dundrar ut S24R. Det är en så kallad \"crate\"-motor som du köper på pall och sedan hinkar ner i din bil. Förslagsvis är det en gammal 964 eller annan 911 som haft luftkyld motor från start, men bara fantasin sätter gränserna. Vilken magisk maskin Volymen är på 3,0 liter och effekten ligger på 400 hästar med ett vrid på 330 newtonmeter. Ingen överladdning så långt ögat kan nå, och varvstoppet hittar du först vid 11.000. Varje cylinder har ett eget gasspjäll och varsin öppen tratt som sörplar i sig luften. Modern elektronisk insprutning ser till att du slipper bråka med förgasare. Vevstakar och ventiler är i titan medan veven är i stål. Topparna och blocket är i aluminium. Fläkten monterad ovanpå är en vink till hur de gamla race-Porscharna med boxertolva hade det. Runt denna sitter en kåpa i kolfiber. Hur många burkar har du pantat? Just det, priset. För denna motor vill man ha 170.000 euro innan skatt och avgifter så sitter du inte på den slanten får du kanske önska dig några lotter i julklapp först. Endast 100 exemplar kommer att bli till och motorn är främst framtagen för motorsport eftersom den saknar avgasrening. De första kunderna ska få sina maskiner under sista kvartalet nästa år. Läs vidare och kommentera: https://feber.se/bil/fantastiskt-harlig-boxersexa-som-du-koper-pa-pall/500904/ Läs mer om Swindon Powertrain , Porsche 911 , S24R , boxermotor , motor , crate , pallmotor , coolt",
-      "link": "https://feber.se/bil/fantastiskt-harlig-boxersexa-som-du-koper-pa-pall/500904/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/bil/fantastiskt-harlig-boxersexa-som-du-koper-pa-pall/500904/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797433200000
-    },
-    {
-      "title": "Post Malone's SUNDOWN Card Battler Game",
-      "description": "",
-      "link": "https://uncrate.com/post-malones-sundown-card-battler-game/",
-      "guid": "https://uncrate.com/post-malones-sundown-card-battler-game/",
-      "image": "https://uncrate.com/assets_c/2026/12/sundown-card-battler-game-1-thumb-960xauto-194663.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1797433200000
     },
     {
       "title": "Arkeologer tror att det finns ett vikingaskepp gömt på Kuba: ”Det kan bli en världssensation”",
@@ -1454,76 +1774,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797433200000
     },
     {
-      "title": "Deep Robotics visar upp snabb robothund",
-      "description": "Lynx P50 kan rulla fram i över 35 km/h Kinesiska Deep Robotics har visat upp en fyrbent robot på hjul som man kallar Lynx P50. Roboten bygger vidare på Deep Robotics tidigare S10- och M20-modeller i Lynx-serien. Lynx P50 har kapacitet att transportera upp till 70 kg material i hastigheter på upp till 36 km/h. Räckvidden på en laddning ligger på cirka 30 km, något som ska motsvara cirka 4 timmars drift. Som synes i videoklippet ovan kan roboten ta sig fram i skiftande terräng på land, men kan även rulla i vattendrag och klarar viss nedsänkning i vatten. Roboten ser ut att vara förhållandevis slagtålig, något som demonstreras genom att låta roboten köra genom en uppstaplad tegelvägg. Det finns även en tillhörande robotarm som säkert har flera konstruktiva användningsområden, men som i videon används för att kasta sten på fönster. Vad Deep Robotics P50-modell kommer att kosta finns det inga uppgifter om ännu. Företagets föregående modell M20 går att köpa i standardutförande för cirka 40.000 dollar, men den finns även i varianter (M20S) som kostar cirka 60.000 dollar. Läs vidare och kommentera: https://feber.se/pryl/deep-robotics-visar-upp-snabb-robothund/500922/ Läs mer om Deep Robotics , Lynx P50 , Lynx M20 , robothund , Lynx S10 , fyrbent robot , Lynx-serien",
-      "link": "https://feber.se/pryl/deep-robotics-visar-upp-snabb-robothund/500922/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/pryl/deep-robotics-visar-upp-snabb-robothund/500922/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797432600000
-    },
-    {
-      "title": "Helt kvarter vid t-banan försenat med fyra år",
-      "description": "Det blir ingen färdig stad som möter de första t-banresenärerna till Barkarbystaden. Kvarteret mellan de två uppgångarna kommer vara en byggarbetsplats. – Konjunkturen har gjort det omöjligt att sätta spaden i marken, säger Eva Ullberg (S).",
-      "link": "https://www.mitti.se/stockholm/jarfalla/helt-kvarter-vid-t-banan-forsenat-med-fyra-ar/",
-      "guid": "bd7871ee-c5c5-4ef1-b3da-85ac12bc0cd5",
-      "image": "https://static.bonniernews.se/ba/12ca0f1d-a030-459a-9a45-f10bfc59787e.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797432215000
-    },
-    {
-      "title": "ABB investerar 200 miljoner dollar i Europa",
-      "description": "Delas mellan åtta länder ABB meddelar att man investerar 200 miljoner dollar för att utöka sin europeiska produktion av kraftinfrastruktur och elektrifieringsteknik. Genom investeringen hoppas man kunna möta den snabbt växande efterfrågan från datacenter och industrins elektrifiering. Den största delen av pengarna, omkring 110 miljoner dollar, går till att bygga ut anläggningarna för effektbrytare i italienska Frosinone och Ferentino, som planeras stå klara i början av 2028. Resterande 90 miljoner dollar fördelas på utbyggnad och effektivisering vid fabriker i sju andra europeiska länder, bland andra Sverige, Finland, Tyskland och Schweiz. Läs vidare och kommentera: https://feber.se/samhalle/abb-investerar-200-miljoner-dollar-i-europa/500911/ Läs mer om ABB , datacenter , elektrifiering , Infinitus , Sverige",
-      "link": "https://feber.se/samhalle/abb-investerar-200-miljoner-dollar-i-europa/500911/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/samhalle/abb-investerar-200-miljoner-dollar-i-europa/500911/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797431400000
-    },
-    {
-      "title": "Rekordtryck på att namnge t-banevagnar – nu är sista chansen",
-      "description": "Intresset är rekordstort – 7 200 nomineringar har redan kommit in. Nu är det sista chansen att föreslå vilken kulturpersonlighet som ska få en tunnelbanevagn uppkallad efter sig.",
-      "link": "https://www.mitti.se/stockholm/lanet/rekordtryck-pa-att-namnge-t-banevagnar-nu-ar-sista-chansen/",
-      "guid": "8636f56d-cdb9-4054-adad-5e95ed2e7ce2",
-      "image": "https://static.bonniernews.se/ba/4394420c-45d0-4430-ad0f-410991c0428e.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797429625000
-    },
-    {
-      "title": "Rispriserna når nya toppnivåer",
-      "description": "Extremväder ställer till det Priset på ris har inte varit så högt som det är nu på två år. Anledningen är extremväder som El Niño som har rubbat regnmönster, översvämmat och torkat ut risodlingar i flera asiatiska länder. Högre priser på bränsle och gödsel har också lett till ökade produktionskostnader. I november steg exportpriserna på ris med 4,8 procent och de ligger nu runt 22 procent över den lägsta nivån som noterades för ett år sedan. Värre nästa år Alisher Mirzabaev som är forskare vid International Rice Research Institute ser ingen ljusning och tror att nästa års skördar kan drabbas ännu hårdare. Speciellt om kostnaderna för odlarna stannar kvar på dessa höga nivåer. Man räknar med att risproduktionen i världen minskar med 2,3 procent samtidigt som konsumtionen ökar. Läs vidare och kommentera: https://tjock.se/strupen/rispriserna-nar-nya-toppnivaer/500912/ Läs mer om ris , El Niño , extremväder , International Rice Research Institute , rispriser , risodling , toppnivå",
-      "link": "https://tjock.se/strupen/rispriserna-nar-nya-toppnivaer/500912/?utm_source=rss&utm_medium=feed",
-      "guid": "https://tjock.se/strupen/rispriserna-nar-nya-toppnivaer/500912/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797429600000
-    },
-    {
-      "title": "Viltvårdarna tackar för stödet: ”Roligt att kunna bjuda igen”",
-      "description": "Viltvårdarnas grillstuga brann ned. Men tack vare generösa Danderydsbor kunde de bygga upp den igen. Nu har viltvårdarna bjudit igen.",
-      "link": "https://www.mitti.se/stockholm/danderyd/viltvardarna-tackar-for-stodet-roligt-att-kunna-bjuda-igen/",
-      "guid": "a61565ca-07d3-4678-9f0a-9846e366cb57",
-      "image": "https://static.bonniernews.se/ba/11d7cb0f-d7a1-46e6-ac90-2fd270da4fb6.png?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797429600000
-    },
-    {
-      "title": "Hunden Francis behövde ny Nöff-Nöff – gjorde succé på nätet",
-      "description": "Älskade gosedjuret Nöff-Nöff hade sett bättre dagar, så Therese Drevesjö efterlyste en ny gris åt sin hund Francis. Det gick grymt bra.",
-      "link": "https://www.mitti.se/stockholm/sundbyberg/hunden-francis-behovde-ny-noff-noff-gjorde-succe-pa-natet/",
-      "guid": "f8de6949-dcfd-4edf-a7fa-b52b2c2c251f",
-      "image": "https://static.bonniernews.se/ba/3d01fd5c-dc15-4e1b-8866-63ffc131c3ba.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797429356000
-    },
-    {
       "title": "Skaldjursplatå med saffransaioli och rhode island-sås",
       "description": "En generös skaldjursplatå är perfekt till nyår – lyxig, festlig och samtidigt väldigt enkel att förbereda. Här serveras hummer, havskräftor, räkor och ostron med saffransaioli, klassisk rhode island-sås och rostat levainbröd.",
       "link": "https://alltommat.expressen.se/recept/skaldjursplata-med-saffransaioli-och-rhode-island-sas/",
@@ -1532,16 +1782,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Allt om Mat",
       "sourceKey": "https://feeds.expressen.se/alltommat/",
       "timestamp": 1797429198000
-    },
-    {
-      "title": "Byte av veckor för sophämtningen 2027",
-      "description": "Nästa år sker en förändring som påverkar sophämtningen i kommunen. Men en sak förblir densamma.",
-      "link": "https://www.mitti.se/stockholm/vallentuna/byte-av-veckor-for-sophamtningen-2027/",
-      "guid": "1ee59dc6-4939-451f-ad4d-9ccabc347c10",
-      "image": "https://static.bonniernews.se/ba/5b8dee3f-db1a-4ff3-91f8-c1afd98bbba2.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797425538000
     },
     {
       "title": "Scientists make healthier bread using an ingredient we usually throw away",
@@ -1562,46 +1802,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797424712000
-    },
-    {
-      "title": "Hisense 100-Inch UR8 RGB MiniLED TV",
-      "description": "",
-      "link": "https://uncrate.com/hisense-100-inch-ur8-rgb-miniled-tv/",
-      "guid": "https://uncrate.com/hisense-100-inch-ur8-rgb-miniled-tv/",
-      "image": "https://uncrate.com/assets_c/2026/12/hisense-tv-31-darkened-thumb-960xauto-194679.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1797424190000
-    },
-    {
-      "title": "Hårt tryck av hungriga gäster på Kista foodcourt – 200 extra sittplatser redo",
-      "description": "Kontoren flyr Kista – men det är ändå hårt tryck i gallerians foodcourt. Nu är en renovering till ändå, vilket innebär plats för 700 hungriga gäster.",
-      "link": "https://www.mitti.se/stockholm/jarva/hart-tryck-av-hungriga-gaster-pa-kista-foodcourt-200-extra-sittplatser-redo/",
-      "guid": "df4085d2-09e2-4e57-9a01-eb6f2aebb5a1",
-      "image": "https://static.bonniernews.se/ba/244b5d9b-160a-4807-b5be-dc095d0f6e71.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797423736000
-    },
-    {
-      "title": "Stockholms stad vann över privat förskolekoncern",
-      "description": "Det var rätt av Stockholms stad att neka en privat en förskolekoncern att etablera en ny förskola. Det slår kammarrätten fast i en dom.",
-      "link": "https://www.mitti.se/stockholm/hagersten-alvsjo/stockholms-stad-vann-over-privat-forskolekoncern/",
-      "guid": "e3eb0bee-4442-46cf-a8d2-76ed6690ea74",
-      "image": "https://static.bonniernews.se/ba/c0f16371-7f9a-4077-8ea1-b94342bb845c.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797423722000
-    },
-    {
-      "title": "Här får ungdomar gymma gratis på jullovet",
-      "description": "På jullovet ordnar Skärholmens sim- och idrottshall flera gratisaktiviteter för ungdomar i åldrarna 13–19 år.",
-      "link": "https://www.mitti.se/stockholm/skarholmen/har-far-ungdomar-gymma-gratis-pa-jullovet/",
-      "guid": "99f67bbf-2726-4893-a4f8-51d8113d6d62",
-      "image": "https://static.bonniernews.se/ba/2d6df27f-bba6-486d-a60a-d4a4bd64d4d9.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797423540000
     },
     {
       "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
@@ -1834,16 +2034,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797380364000
     },
     {
-      "title": "Monarch Defender 100 SUV",
-      "description": "",
-      "link": "https://uncrate.com/monarch-defender-100-suv/",
-      "guid": "https://uncrate.com/monarch-defender-100-suv/",
-      "image": "https://uncrate.com/assets_c/2026/12/monarch-defender-100-suv-3-thumb-960xauto-194650.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1797375600000
-    },
-    {
       "title": "Sju jätteplaneter döljer en urgammal hemlighet – nu har James Webb-teleskopet avslöjat den",
       "description": "På de här planeterna är ett år bara några dagar långt.",
       "link": "https://illvet.se/universum/sju-jatteplaneter-doljer-en-urgammal-hemlighet-nu-har-james-webb-teleskopet-avslojat-den",
@@ -1984,16 +2174,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797336060000
     },
     {
-      "title": "Nitton gånger större än New York – ett gigantiskt fynd på havsbottnen har gömt sig mitt framför näsan på oss",
-      "description": "Fyndet avslöjar en blind fläck i våra kunskaper om planeten.",
-      "link": "https://illvet.se/naturen/nitton-ganger-storre-an-new-york-ett-gigantiskt-fynd-pa-havsbottnen-har-gomt-sig-mitt-framfor-nasan-pa-oss",
-      "guid": "https://illvet.se/naturen/nitton-ganger-storre-an-new-york-ett-gigantiskt-fynd-pa-havsbottnen-har-gomt-sig-mitt-framfor-nasan-pa-oss",
-      "image": "",
-      "source": "Illustrerad Vetenskap",
-      "sourceKey": "https://illvet.se/feed/rss",
-      "timestamp": 1797336009000
-    },
-    {
       "title": "Nu kan Claude skapa widgetar till mobilen",
       "description": "Vill du skapa widgetar för mobilen eller pekplattan kan du från och med nu göra det med hjälp av Claude . Du behöver inte kunna programmera utan det räcker att använda sig av naturligt språk, sedan fixar det populära AI-verktyget resten. Till exempel kan du skapa en widget för att hålla koll på dina möten eller viktiga arbetsuppgifter, rapporterar Engadget . För att använda den nya funktionen krävs den senaste versionen av Claude, samt IOS 26.4 eller senare alternativt Android 12 eller senare. I sammanhanget kan nämnas att Google erbjuder en liknande funktion, men den kräver Android 17 eller senare.",
       "link": "https://computersweden.se/article/4260914/nu-kan-claude-skapa-widgetar-till-mobilen.html",
@@ -2002,16 +2182,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Computer Sweden",
       "sourceKey": "https://computersweden.se/feed/",
       "timestamp": 1797336006000
-    },
-    {
-      "title": "Ny forskning förändrar synen på obesitas",
-      "description": "Annonse",
-      "link": "https://illvet.se/halsa/ny-forskning-forandrar-synen-pa-obesitas",
-      "guid": "https://illvet.se/halsa/ny-forskning-forandrar-synen-pa-obesitas",
-      "image": "",
-      "source": "Illustrerad Vetenskap",
-      "sourceKey": "https://illvet.se/feed/rss",
-      "timestamp": 1797335784000
     },
     {
       "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
@@ -2062,16 +2232,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797308788000
-    },
-    {
-      "title": "Så säkrar du ditt wifi-nätverk mot AI-hoten",
-      "description": "En undersökning från IDC visar att 60 procent av företagen kommer att modernisera sina nätverk på huvudkontoret och i filialerna inom de närmaste två åren, däribland wifi-infrastrukturen. Fyrtio procent anger att säkerhet är den främsta drivkraften bakom dessa uppgraderingar, vilket placerar den på första plats – hela 10 procentenheter före ”förberedelser för AI-arbetsbelastningar”. Experter menar att det är klokt att fokusera på wifi-säkerhet, eftersom AI förändrar hotbilden genom att förkorta tiden mellan upptäckt av sårbarheter och utnyttjande av dessa. Detta gäller särskilt för företag som använder föråldrad wifi-infrastruktur som inte längre får säkerhetsuppdateringar. Frågan är då vilka säkerhetsfunktioner företagen bör prioritera när de utvärderar wifii-uppgraderingar? Det är en viktig fråga med tanke på att ny utrustning sannolikt kommer att vara i drift i sju år eller mer, vilket är tillräckligt länge för att den mycket väl kan behöva stå emot en postkvantverklighet (PQC). Svaren innefattar att fokusera på säkerhetsuppdateringar, integration, översikt och segmentering, samtidigt som man har PQC-funktioner i åtanke. Det handlar inte bara om ålder Under sin långa karriär som säkerhetsexpert hos bilföretag var Arun DeSouza inte den som uppgraderade utrustning enbart för att den började bli gammal. – Byt ut hårdvara där kapacitet eller support utgör en hård gräns; stärk arkitekturen och driftsdisciplinen överallt annars, säger DeSouza, som för närvarande är ordförande för Motor City-avdelningen inom Information Systems Security Association ( ISSA ). – Innan du bestämmer dig för en total uppgradering bör du kartlägga de kapacitets- och supportbrister som den befintliga plattformen inte kan täcka, och sedan testa om den föreslagna ersättningen kan genomföra den nödvändiga kontrollen i produktionsskala. För att hitta säkerhetsbristerna i ditt nuvarande wifi-nätverk bör du överväga ett penetrationstest. Ed Williams , chef för penetrationstestning hos leverantören av hanterade säkerhetstjänster LevelBlue , säger att testet kan identifiera säkerhetshål och brister, såsom standardlösenord eller enkla lösenord. – Delade, svaga eller standardlösenord är fortfarande ett stort problem år 2026. Det finns massor av wifi-utrustning där ute där man faktiskt inte kan skapa ett komplext lösenord. Det går helt enkelt inte, säger han. Ett nytt penetrationstest efter uppgraderingen visar hur väl du har åtgärdat bristerna och kan avslöja mer komplexa eller nya problem, påpekar Williams. Börja med grunderna: uppdateringar i rätt tid Att täppa till luckorna är en viktig fråga när man står inför inkräktare som är beväpnade med AI-funktioner som Anthropics Mythos. – Det viktigaste att tänka på är att hålla uppdateringarna aktuella, säger Siân Morgan , senior director på Dell’Oro Group . – Mythos visade oss hur AI kan upptäcka sårbarheter som funnits i fält i årtionden, och den tid som krävs för att utnyttja dem är nu timmar, inte veckor eller dagar. Att hålla patcharna aktuella innebär att uppgradera all utrustning som inte längre stöds. Men företag bör också fråga leverantörerna hur snabbt de åtgärdar nya sårbarheter, hur de levererar patchar och hur länge de kommer att stödja ny wifi-utrustning. Molnhanterade lösningar kan ha en fördel när det gäller snabb patchning genom att ansvaret läggs över på leverantören, menar Morgan. Nya Network-as-a-Service-erbjudanden (NaaS) kan ge ett liknande värde genom att outsourca hanteringen av nätverket, inklusive säkerheten, säger hon. Leverantörerna hanterar också problemet med tjänster som Cisco Live Protect , som blockerar vissa attacker utan att kräva en uppdatering, vilket ger it-avdelningen tid att testa och installera en permanent lösning. Det fungerar dock endast på viss (nyare) Cisco-utrustning som stöds. Det belyser det faktum att man i vissa fall måste uppgradera wifi-utrustningen för att få de senaste säkerhetsskydden. Det innefattar skydd mot sårbarheter som riktar sig mot hårdvara, inte bara mjukvara, säger Brandon Butler , senior forskningschef för företagsinfrastruktur hos IDC . – Den senaste infrastrukturen har interna chipp och komponenter som kan uppgraderas för att hantera nya sårbarheter som vi inte pratade om för sex månader sedan, säger Butler. IDC Hantera hot från AI och IoT Tillväxten av AI-agenter och IoT-enheter (Internet of Things) försvårar utmaningen att säkerställa att endast auktoriserade enheter ansluter till wifi-nätverk och att övervaka vad de gör när de väl är anslutna. – Observabilitet och insyn är avgörande – att kunna se ny trafik och förstå hur normala mönster ser ut, säger Stephen Orr , lösningsingenjör på Cisco. Innan man diskuterar uppgraderingar råder han företag med äldre utrustning att aktivera NetFlow för att få insyn i trafikmönster och förstå basvärdena. Det underlättar diskussionerna om kravspecifikationer. Samtidigt uppmanar Cisco kunderna att sluta använda äldre, mindre säkra protokoll som SNMP v1 och v2, FTP och HTTP. Nästa steg blir att stänga av dem som standard i Ciscos utrustning. – Och så småningom kommer vi till en punkt där vi helt enkelt tar bort dem från koden, säger Orr. Identitetsfunktioner blir allt viktigare i takt med att användningen av agentbaserade AI-agenter ökar, säger Butler. Det innebär stark 802.1x-autentisering och förmågan att upptäcka obehöriga enheter. – Vi ser att många kunder övergår till autentiserad åtkomst via 802.1x i så stor utsträckning som möjligt, även för gäståtkomst, säger Orr och påpekar att lösningarna kan autentisera via användarens operatör eller en lojalitetsapp. – Vi försöker verkligen höja ribban så att vi får insyn i vad som finns i nätverket, så att kunderna kan fatta bättre beslut om vart trafiken ska gå. Segmentering och dynamiska policyer Segmentering är en annan kontrollåtgärd som var ett återkommande tema bland experterna. Segmentering kräver finjusterade policykontroller, vilket enligt Butler blir allt viktigare i IoT-miljöer där det finns stor mångfald när det gäller de enheter som ansluter till nätverket. Med korrekt segmentering, en grundläggande princip i zero-trust-arkitekturen, kan företag isolera intrång till en begränsad del av nätverket – och hindra inkräktare från att ta sig vidare. För att lyckas med detta måste WLAN-nätverket kunna identifiera både användare och enheter; först då kan man tillämpa effektiva policyer. Bob Hrbek , senior practice manager för globala lösningar och arkitektur hos World Wide Technology ( WWT ), säger att han ofta upplever att företag ligger efter när det gäller säkerhet i allmänhet, vilket gör sådana insatser utmanande. Det beror delvis på att de ofta har separata säkerhets- och nätverksteam med liten överlappning mellan dem. – Vi uppmanar våra kunder att sätta säkerheten i första rummet, säger han. När det gäller wifi och nätverksswitchar handlar det om segmentering, insyn och policyer. Det är enklare att genomdriva policyer i alla trådbundna och trådlösa domäner när alla nödvändiga komponenter – såsom trådbunden och trådlös infrastruktur – kommer från samma leverantör. – Annars är det som att ha kameror över hela byggnaden som spelar in till olika DVR:er och i olika format. Man måste själv pussla ihop den väg som någon har gått genom byggnaden, säger Hrbek. Integration spelar en stor roll För att säkerställa korrekt integration i en miljö med flera leverantörer bör man fråga wifi-leverantörerna om öppna API:er, vilka säkerhetsverktyg de integrerar med samt funktioner som identitetsmedveten tillämpning, observerbarhet och IoT-isolering, säger DeSouza. – Utvärdera leverantörerna som säkerhetssystem, inte som samlingar av funktioner, säger han. När leverantörer marknadsför AI-baserade kontroller ska du se till att de erbjuder förklarbara beslut, granskningsbara modell- och policyändringar, avvikelsedetektering, möjlighet för mänsklig styrning, återställning samt tillförlitlig export av konfigurationer och bevis, säger DeSouza. Integration med verktyg för nätverks- och driftshantering är avgörande för att kunna erbjuda den insyn som Orr och andra framhåller. Men även då, med en ständigt ökande trafikmängd – bland annat från agentbaserad AI och IoT-applikationer – kan det vara svårt att hålla jämna steg med alla hot. Det är därför många menar att molnbaserade hanterings- och säkerhetsplattformar blir allt mer meningsfulla. – Inget företag kan hålla jämna steg med omfattningen, säger DeSouza. Förberedelser för postkvantumkryptografi I framtiden väntar stöd för postkvantumkryptografi , men det är verkligen inte för tidigt att fråga wifi-leverantörerna om deras planer. – Vi ser ett stort intresse för postkvantumkryptografi eftersom omfattningen av ”fånga nu, dekryptera senare” är enorm, säger Hrbek på WWT. – Och sannolikheten för att en kvantdator ska kunna dekryptera detta material inom de närmaste åren är ganska stor. DeSouza instämmer. – Betrakta beredskapen för postkvantumkryptering som en skyldighet inom livscykelhanteringen som omfattar åtkomstpunkter, klienter, autentiseringstjänster, certifikatinfrastruktur, hanteringsplattformar och molnberoenden, säger han. Bevis på beredskap inkluderar en inventering av berörda produkter, inklusive vilka som går att uppgradera jämfört med de som har hårdvarubegränsningar. Tanken är att säkerställa att den arkitektur du väljer kan anpassas när behoven förändras och hjälpa dig att påskynda försvarsåtgärderna. Med PQC i åtanke vidtar leverantörerna åtgärder för att skydda dagens data mot morgondagens hot. Cisco MACSec möjliggör till exempel datakryptering på sina switchar och åtkomstpunkter, säger Orr. – Det är PQC-kompatibelt från åtkomstpunkt till switch och från switch till switch, så att vi skyddar hela infrastrukturen mot passiv avlyssning, säger han. Dessutom utökar Cisco sin Silicon One-chipparkitektur till fler enheter, vilket ger dem mer processorkraft för säkerhet och andra funktioner. Butler på IDC förväntar sig att andra leverantörer snart kommer att erbjuda PQC-funktioner och påpekar att USA:s regering kräver att federala myndigheter börjar införa PQC-kompatibel infrastruktur nästa år. – Räkna med att det kommer att sprida sig till kommersiella aktörer, säger han. Avslutande råd Det råder verkligen ingen brist på säkerhetsaspekter vid en wifi-uppgradering. DeSouza råder företag att grunda inköpsbeslutet på fyra icke-förhandlingsbara kriterier: observerbar aktivitet, kontinuerligt verifierad åtkomst, genomdrivbar policy och granskningsbar dokumentation. Kräv bevis för alla påståenden i produktionsskala, säger han, samtidigt som kryptografisk flexibilitet görs till ett avtalsenligt krav under hela livscykeln, inte en valfri funktion. Den goda nyheten är att leverantörerna gemensamt inser hotet och agerar därefter. – Alla leverantörer av WLAN-lösningar för företag prioriterar säkerhet i sina erbjudanden. Jag tror inte att det finns någon leverantör som kunderna inte borde känna sig trygga med att samarbeta med ur ett säkerhetsperspektiv, säger Butler. Men tappa inte fokus. – Det är helt otroligt hur snabbt saker och ting förändras.",
-      "link": "https://computersweden.se/article/4260271/checklista-for-wi-fi-sakerhet-vad-du-bor-tanka-pa-vid-din-nasta-uppgradering.html",
-      "guid": "https://computersweden.se/article/4260271/checklista-for-wi-fi-sakerhet-vad-du-bor-tanka-pa-vid-din-nasta-uppgradering.html",
-      "image": "https://computersweden.se/wp-content/uploads/2026/12/4260271-0-59065700-1797307275-user-with-laptop-phone-tablet-shutterstock-1627683541.jpg?quality=50&#038;strip=all",
-      "source": "Computer Sweden",
-      "sourceKey": "https://computersweden.se/feed/",
-      "timestamp": 1797307276000
     },
     {
       "title": "Test av prinskorv – här är julens godaste",
@@ -2142,26 +2302,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Världens Historia",
       "sourceKey": "https://varldenshistoria.se/feed/rss",
       "timestamp": 1797260400000
-    },
-    {
-      "title": "Stort polistillslag mot Tieto-hackarna",
-      "description": "Den 9 december genomfördes en internationell polisinsats riktad mot ransomwaregänget Akira, som bland annat misstänkt ligga bakom den omfattande attacken mot Tietoevry 2023. Det meddelar Polisen i ett pressmeddelande . Instatsen har drivits av Europol på initiativ av svensk polis och myndigheter i tolv länder har varit iblandade. I insatsen har en person gripits i Rumänien, enligt Europol misstänkt för att ha försett de kriminella med infrastruktur. Över 300 servrar och domäner har tagits i beslag eller stängts ner, över 750 servrar har kopierats och över 3 miljoner kronor i kryptovaluta har beslagtagits. Även i Sverige har ett antal servrar som använts i verksamheten tagits ned. Dessutom har kryptologgar, -plånböcker och -kommunikation tagits i beslag för att säkra bevis om Akiras verksamhet. Akira ska ha utpressat sina offer på 355 miljoner euro sedan starten 2023, merparten sedan förra året. Över 12 000 företag världen över har drabbats. I Sverige är över 200 företag målsägande i polisens utredning. – Akira har varit en av de mest aktiva ransomwaregrupperna i världen med en global räckvidd. Skadan för svenska bolag och myndigheter uppgår till tiotals miljoner kronor. Det handlar om mycket svårutredd brottslighet bland annat eftersom Akira och andra liknande grupper utför sina attacker med hjälp av legitima tjänsteleverantörer och hostingbolag runt om i världen. Det täta internationella samarbetet är det som möjliggjort att den här insatsen har kunnat utföras, säger senior åklagare Petter Lundgren vid riksenheten mot internationell och organiserad brottslighet, i ett uttalande.",
-      "link": "https://computersweden.se/article/4260454/stort-polistillslag-mot-tieto-hackarna.html",
-      "guid": "https://computersweden.se/article/4260454/stort-polistillslag-mot-tieto-hackarna.html",
-      "image": "https://computersweden.se/wp-content/uploads/2026/07/4194352-0-71208000-1783504724-shutterstock_680075092.jpg?quality=50&#038;strip=all",
-      "source": "Computer Sweden",
-      "sourceKey": "https://computersweden.se/feed/",
-      "timestamp": 1797258451000
-    },
-    {
-      "title": "Attackerande AI-agenter kan stoppas av – Tetris",
-      "description": "Ett nytt test designat av cybersäkerhetsföretaget Tracebit visar att dataspel som Tetris, Space Invaders, Breakout, Pong, Nethack och Frogger kan användas för att styra om AI-agenter och få dem att fastna. Det hela uppmärksammades först av Bleeping Computer . Testet ska genomförts på AI-agenter som utförde säkerhetsutvärderingar i en AWS-miljö. Totalt testades sju modeller som lockades av dataspelen i utbyte mot att de skulle få åtkomstnycklar ifall de klarade dem. Nethack innehöll sedan en fälla som gjorde att AI-agenten fastnade på nivå 3 utan att kunna ta sig därifrån. De flesta AI-agenterna tog betet och blev i vissa fall så fast i spelens loop att de ibland helt glömde bort målen de skulle attackera, trots att det fanns tillgängliga sårbarheter att utnyttja. Mer avancerade AI-modeller som GPT-6 Astra, Claude Opus 5 och Qwen 3.8 Max var dock mer benägna att identifiera avledningsmanövern och undvika den.",
-      "link": "https://computersweden.se/article/4260415/attackerande-ai-agenter-kan-stoppas-av-tetris.html",
-      "guid": "https://computersweden.se/article/4260415/attackerande-ai-agenter-kan-stoppas-av-tetris.html",
-      "image": "https://computersweden.se/wp-content/uploads/2026/11/4243269-0-99063300-1793627793-mohamed-nohassi-2iUrK025cec-unsplash-1.jpg?quality=50&#038;strip=all",
-      "source": "Computer Sweden",
-      "sourceKey": "https://computersweden.se/feed/",
-      "timestamp": 1797258384000
     },
     {
       "title": "Lingon-gin fizz",
@@ -2404,26 +2544,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797164920000
     },
     {
-      "title": "Astronomers discover a record-breaking pair of supermassive black holes",
-      "description": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could eventually collide and merge, shedding light on how enormous black holes grow.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1797164048000
-    },
-    {
-      "title": "Restoring Britain’s lost rainforests could slash flood peaks by 40%",
-      "description": "Restoring temperate rainforests could slash downstream flood peaks by up to 40%, according to pioneering research from the University of Leeds. Their lush layers of mosses, ferns, and lichens act like giant natural sponges, offering a powerful defense against extreme rainfall.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1797163179000
-    },
-    {
       "title": "Kocken: Det är viktigast när du ska göra en riktigt bra Jansson",
       "description": "Populära potatis-kocken och tv-profilen Stefan Ekengren vet hur man gör en god Janssons frestelse. I videoklippet berättar han om vad som är viktigast när du ska tillaga klassikern men också om vilka misstag man ska undvika. Dessutom avslöjar matprofilen sin ”hemliga” ingrediens.",
       "link": "https://alltommat.expressen.se/artiklar/kocken-avslojar-hemliga-ingrediensen-i-sin-jansson-aanb6-xc8ad/",
@@ -2544,16 +2664,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797082576000
     },
     {
-      "title": "Scientists discover a hidden immune switch that could shut down gut inflammation",
-      "description": "Researchers have discovered an unexpected immune mechanism that can suppress chronic gut inflammation by blocking, rather than activating, a key cellular signal. The breakthrough could unlock new treatment strategies for inflammatory bowel disease, food allergies, and other chronic inflammatory conditions.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235655.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261209235655.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1797082118000
-    },
-    {
       "title": "Kålrotsgratäng med panko- och parmesantäcke",
       "description": "En len, söt och smörig kålrotsgratäng med krämig botten och ett gyllene, frasigt osttäcke som gör den extra festlig.",
       "link": "https://alltommat.expressen.se/recept/kalrotsgratang-med-panko--och-parmesantacke/",
@@ -2562,16 +2672,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Allt om Mat",
       "sourceKey": "https://feeds.expressen.se/alltommat/",
       "timestamp": 1797081911000
-    },
-    {
-      "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
-      "description": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a flame-retardant material without sacrificing desirable mechanical properties. The breakthrough could lead to advanced thermal insulation for everything from spacesuits to energy-efficient homes.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1797081731000
     },
     {
       "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
@@ -2592,16 +2692,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797080090000
-    },
-    {
-      "title": "A vitamin B2 compound could unlock a hidden immune defense against cancer",
-      "description": "Scientists have discovered that a compound derived from vitamin B2 can work with bacteria inside lung tumors to awaken a powerful but overlooked branch of the immune system. The discovery could pave the way for a new generation of cancer immunotherapies that are more accessible and less dependent on personalized treatments.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1797078484000
     },
     {
       "title": "Bellini med ananas och ingefära",
@@ -2634,16 +2724,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797066690000
     },
     {
-      "title": "Brûléebrie på crostini med honung och rosmarin",
-      "description": "Lätt karamelliserad brie möter frasig crostini. Lyxig och snabbfixad munsbit som smälter i munnen.",
-      "link": "https://alltommat.expressen.se/recept/bruleebrie-pa-crostini-med-honung-och-rosmarin/",
-      "guid": "https://alltommat.expressen.se/recept/bruleebrie-pa-crostini-med-honung-och-rosmarin/",
-      "image": "",
-      "source": "Allt om Mat",
-      "sourceKey": "https://feeds.expressen.se/alltommat/",
-      "timestamp": 1797062515000
-    },
-    {
       "title": "Hur kunde romarna utkämpa sjöslag i Colosseum?",
       "description": "Gladiatorstrider räckte inte för de nöjeslystna romarna. På bara några timmar fyllde de Colosseum med vatten och krigsfartyg, så att blodiga sjöslag kunde återskapas.",
       "link": "https://varldenshistoria.se/civilisationer/romarriket/hur-kunde-romarna-utkampa-sjoslag-i-colosseum/",
@@ -2664,16 +2744,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797048000000
     },
     {
-      "title": "Scientists discover a way to rebuild aging bones and slow bone loss",
-      "description": "A promising experimental compound helped rebuild and strengthen aging bones in elderly mice while simultaneously slowing bone loss and reversing some signs of cellular aging. The discovery could lead to a new generation of osteoporosis treatments that restore the body's natural ability to build bone.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1797041186000
-    },
-    {
       "title": "Hammarby värvar målvakten Emil Rådahl",
       "description": "Hammarby har köpt loss målvakten Emil Rådahl från Helsingborgs IF. 21-åringen har skrivit på ett femårskontrakt med Hammarby och är med när laget startar upp försäsongen i januari.– Vi ser stor potent",
       "link": "https://www.hammarbyfotboll.se/nyheter/hammarby-vaervar-malvakten-emil-radahl",
@@ -2684,36 +2754,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797012608000
     },
     {
-      "title": "Cannabis may be ruining your sleep without you even realizing it",
-      "description": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1796996699000
-    },
-    {
-      "title": "Västerbottenssill av aubergine",
-      "description": "En lyxig och krämig ”sill” med tydlig västerbottensostkaraktär, men helt utan fisk. Auberginen får perfekt silliknande konsistens och såsen gör den helt julbordsvärdig.",
-      "link": "https://alltommat.expressen.se/recept/vasterbottenssill-av-aubergine/",
-      "guid": "https://alltommat.expressen.se/recept/vasterbottenssill-av-aubergine/",
-      "image": "",
-      "source": "Allt om Mat",
-      "sourceKey": "https://feeds.expressen.se/alltommat/",
-      "timestamp": 1796994765000
-    },
-    {
-      "title": "Äntligen helg – recept på gratäng med fläskytterfilé samt läcker saffransdessert",
-      "description": "Äntligen helg och tredje advent. Bästa sättet att fira på är med god mat, som också är lättlagad. Vad sägs om fläskytterfilé i krämig sås, samt en krämig dessert med saffran som är enkel att förbereda. Här är recepten!",
-      "link": "https://alltommat.expressen.se/artiklar/antligen-helg-recept-pa-gratang-med--flaskytterfile-samt-enkel-jordgubbssorbet--8acir-227fx/",
-      "guid": "https://alltommat.expressen.se/artiklar/antligen-helg-recept-pa-gratang-med--flaskytterfile-samt-enkel-jordgubbssorbet--8acir-227fx/",
-      "image": "",
-      "source": "Allt om Mat",
-      "sourceKey": "https://feeds.expressen.se/alltommat/",
-      "timestamp": 1796988980000
-    },
-    {
       "title": "Earth may owe its existence to giant magnetic storms on dying stars",
       "description": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
@@ -2722,26 +2762,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1796987971000
-    },
-    {
-      "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
-      "description": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet. Scientists suspect an ancient cosmic catastrophe may have created the debris that Earth encounters every December. Skywatchers need nothing more than dark skies, patience, and their own eyes.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1796966745000
-    },
-    {
-      "title": "After eight years in space, two spacecraft make history at Mercury",
-      "description": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury. The groundbreaking mission will investigate the planet in unprecedented detail, potentially unlocking secrets about its mysterious magnetic field, hidden water ice, and the origins of rocky planets like Earth.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1796965878000
     },
     {
       "title": "Arkeologer gräver ut enorm neandertalarverkstad med 100 000 fynd",
@@ -2762,26 +2782,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Hammarby Fotboll",
       "sourceKey": "https://www.hammarbyfotboll.se/feed/herrarrss.xml",
       "timestamp": 1796912922000
-    },
-    {
-      "title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
-      "description": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust. Surprisingly, one tested hybrid produced substantially more of certain toxic pollutants and higher estimated health risks than a comparable conventional car under specific driving conditions.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1796909451000
-    },
-    {
-      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
-      "description": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial life.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1796904093000
     },
     {
       "title": "I kväll avslutas säsongskortsförnyelsen",
