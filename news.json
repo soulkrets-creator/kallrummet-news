@@ -1,8 +1,78 @@
 {
-  "updatedAt": "2026-12-16T23:37:53.838Z",
+  "updatedAt": "2026-12-17T03:50:48.106Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Arbetet med träläktaren i Vasa blir dyrare än planerat",
+      "description": "Mot slutet av februari, då ska träläktaren i Sandviken vara förstärkt. Men det behövs mera pengar.",
+      "link": "https://yle.fi/a/7-10110505?origin=rss",
+      "guid": "https://yle.fi/a/7-10110505",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797479211000
+    },
+    {
+      "title": "Skogen fälldes innan biologen hann dit – nu ska tomter säljas vid konstgjorda sjöar",
+      "description": "Området i Raseborg marknadsförs som naturnära och ska rymma omkring 35 tomter. Lagen tillåter att skogen fälls i förväg, men två regelverk krockar.",
+      "link": "https://yle.fi/a/7-10110123?origin=rss",
+      "guid": "https://yle.fi/a/7-10110123",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797478975000
+    },
+    {
+      "title": "Aktias bostadsfond har för stora skulder, nu gäller det för banken att betala tillbaka sina lån",
+      "description": "Specialplaceringsfonden Aktia Bostäder+ når kritisk gräns för skuldsättning. Fonden ska amortera sina lån, eftersom ingen snabb vändning till det bättre är i sikte.",
+      "link": "https://yle.fi/a/7-10110487?origin=rss",
+      "guid": "https://yle.fi/a/7-10110487",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797478470000
+    },
+    {
+      "title": "Trump slumrade under hela mötet – raseriet mot medierna",
+      "description": "Donald Trump hade svårt att hålla ögonen öppna vid upprepade tillfällen under G20-mötet. Men få medier rapporterade om det. ”Ni döljer relevant information från det amerikanska folket”, skriver demokraten Ted Lieu på X.",
+      "link": "https://www.expressen.se/nyheter/varlden/trump-slumrade-under-hela-motet-raseriet-mot-medierna/",
+      "guid": "https://www.expressen.se/nyheter/varlden/trump-slumrade-under-hela-motet-raseriet-mot-medierna/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797474767000
+    },
+    {
+      "title": "Ska du ge bort gården? Att vänta till efter nyår kan löna sig",
+      "description": "Ska barnen ta över familjens gård? Då kan det löna sig att vänta till efter årsskiftet. Nya siffror från SCB visar att lantbruksfastigheternas taxeringsvärden har stigit rejält – något som kan spara tiotusentals kronor vid ett generationsskifte. Sveriges lantbruksfastigheter har ökat rejält i taxeringsvärde under året. Det handlar om en ökning på närmare 111 miljarder […]",
+      "link": "https://www.dagensps.se/privatekonomi/ska-du-ge-bort-garden-att-vanta-till-efter-nyar-kan-lona-sig/",
+      "guid": "https://www.dagensps.se/?p=1703339",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/5bvpwokdvpffk8bscdwy1-xdvx7of9ypsvca4mhc.jpeg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797470747000
+    },
+    {
+      "title": "Hyr du i andra hand via ett bolag? Du kan förlora både bostaden och pengarna",
+      "description": "Du har skrivit på ett hyreskontrakt, betalat depositionen och skött dina hyresbetalningar. Ändå kan du plötsligt stå utan både bostad och pengar. Tolv hyresgäster på Östermalm i Stockholm riskerar nu att kastas ut – ett fall som visar hur stora riskerna kan vara med att hyra i andra hand via ett bolag. Att få tag […]",
+      "link": "https://www.dagensps.se/privatekonomi/hyr-du-i-andra-hand-via-ett-bolag-du-kan-forlora-bade-bostaden-och-pengarna/",
+      "guid": "https://www.dagensps.se/?p=1703335",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/sdl1o-kchtzc2m-nh.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797467807000
+    },
+    {
+      "title": "Klockan tickar för Trump om Epstein: ”Han är schackmatt”",
+      "description": "Klockan tickar för Donald Trump. Om han inte lägger sitt veto blir den nya Epstein-lagen verklighet under torsdagen. ”Trump är schackmatt”, skriver republikanen Thomas Massie på X .",
+      "link": "https://www.expressen.se/nyheter/varlden/klockan-tickar-for-trump-om-epstein-han-ar-schackmatt/",
+      "guid": "https://www.expressen.se/nyheter/varlden/klockan-tickar-for-trump-om-epstein-han-ar-schackmatt/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797467114000
+    },
     {
       "title": "EQT öppnar dörren till AI-miljarderna – men pengarna kan bli inlåsta",
       "description": "Drömmer du om att investera i nästa svenska AI-succé innan bolaget når börsen? Nu öppnar riskkapitaljätten EQT dörren för förmögna privatpersoner att investera i några av Europas hetaste techbolag. Men det finns ett par hakar. Vill du investera i AI-bolag innan de når börsen? Nu är det möjligt. Riskkapitaljätten EQT lanserar en ny fond, SEF […]",
@@ -114,6 +184,16 @@
       "timestamp": 1797454800000
     },
     {
+      "title": "Demens: Vanligt sömnmönster kan öka din risk markant, visar ny studie",
+      "description": "Forskare har studerat 4 000 personers sömn och kommit fram till att ett visst beteende kan vara kopplat till demens. Som tur är ger studien även tips om vilka små vanor du kan ändra för att minska risken att utveckla demens.",
+      "link": "https://illvet.se/halsa/demens-vanligt-somnmonster-kan-oka-din-risk-markant-visar-ny-studie",
+      "guid": "https://illvet.se/halsa/demens-vanligt-somnmonster-kan-oka-din-risk-markant-visar-ny-studie",
+      "image": "",
+      "source": "Illustrerad Vetenskap",
+      "sourceKey": "https://illvet.se/feed/rss",
+      "timestamp": 1797453055000
+    },
+    {
       "title": "Bilderna avslöjar: Putin rustar upp – nära Natos gräns",
       "description": "Ryssland rustar upp längs Natos nordöstra flank. Nya satellitbilder visar hur militära anläggningar byggs ut i snabb takt. – Det som är anmärkningsvärt är byggandets hastighet och omfattning, säger bildanalytikern William Goodhind.",
       "link": "https://www.expressen.se/nyheter/varlden/bilderna-avslojar-putin-rustar-upp-nara-natos-grans/",
@@ -182,6 +262,16 @@
       "source": "Uncrate",
       "sourceKey": "https://feeds.feedburner.com/uncrate",
       "timestamp": 1797449556000
+    },
+    {
+      "title": "Han har studerat 170 000 vattenborrningar runtom i världen – nu vet han hur vi kan rädda dricksvattnet",
+      "description": "Scott Jasechko, professor i hydrolog, tröttnade på att bara fokusera på problemen med grundvattnet. Nu har han tagit reda på hur vi kan fylla på de torrlagda grundvattenmagasinen igen.",
+      "link": "https://illvet.se/klimat/han-har-studerat-170-000-vattenborrningar-runtom-i-varlden-nu-vet-han-hur-vi-kan-radda-dricksvattnet",
+      "guid": "https://illvet.se/klimat/han-har-studerat-170-000-vattenborrningar-runtom-i-varlden-nu-vet-han-hur-vi-kan-radda-dricksvattnet",
+      "image": "",
+      "source": "Illustrerad Vetenskap",
+      "sourceKey": "https://illvet.se/feed/rss",
+      "timestamp": 1797449405000
     },
     {
       "title": "Mercedes har satt rekord med CLE 646 Spezialanfertigung",
@@ -674,16 +764,6 @@
       "timestamp": 1797435583000
     },
     {
-      "title": "Fyndet: Nvidiachip för miljarder",
-      "description": "Hittades efter biljakt i USA",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=89b9b935-1179-4562-a548-e03ddf968a2b",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=89b9b935-1179-4562-a548-e03ddf968a2b",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797435491000
-    },
-    {
       "title": "Hugos skräckfynd i Max-hamburgaren",
       "description": "Hugo hade nästan ätit upp sin hamburgare från Max när det plötsligt knastrade till i munnen. – Det hade kunnat gå riktigt illa om jag svalt den, säger han om fyndet i Friscoburgaren.",
       "link": "https://www.expressen.se/nyheter/sverige/hugos-skrackfynd-i-max-hamburgaren/",
@@ -854,16 +934,6 @@
       "timestamp": 1797433157000
     },
     {
-      "title": "Bohlin om elpriserna: Existentiellt hot",
-      "description": "Elpriserna skenar i södra Sverige. Energiminister Carl-Oskar Bohlin beskriver situationen som ett existentiellt hot. – Priset på gas definierar om människor har råd att köpa julklappar eller inte, så kan vi inte ha det, säger han.",
-      "link": "https://www.expressen.se/nyheter/politik/bohlin-om-elpriserna-existentiellt-hot/",
-      "guid": "https://www.expressen.se/nyheter/politik/bohlin-om-elpriserna-existentiellt-hot/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797432752000
-    },
-    {
       "title": "Misstänkt mordbrännare hällde t-röd i sängar",
       "description": "Mannen som räddades från en brinnande lägenhet i Gustavsberg i höstas ska själv ha hällt brandfarlig vätska i sängarna och tänt på. Nu åtalas han för grov mordbrand.",
       "link": "https://www.mitti.se/stockholm/varmdo/misstankt-mordbrannare-hallde-t-rod-i-sangar/",
@@ -934,26 +1004,6 @@
       "timestamp": 1797430140000
     },
     {
-      "title": "VR: Därför är dataförbindelserna sämre mellan Tammerfors och Seinäjoki",
-      "description": "Det finns fortfarande utmaningar med tågens telefon- och dataförbindelser. VR tror att laserade fönster ska förbättra läget.",
-      "link": "https://yle.fi/a/7-10110601?origin=rss",
-      "guid": "https://yle.fi/a/7-10110601",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797430137000
-    },
-    {
-      "title": "Förr fick polisens vapen inte synas – nu bär poliserna skyddsväst, säger pensionsklara Risto Lammi",
-      "description": "Lammi har bland annat arbetat på fältet i Helsingfors och som polischef i Sydvästra Finlands polisinrättning under sin över 40 år långa karriär.",
-      "link": "https://yle.fi/a/7-10110616?origin=rss",
-      "guid": "https://yle.fi/a/7-10110616",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797430133000
-    },
-    {
       "title": "Därför blev ID. Polo grannarnas favoritbil",
       "description": "Volkswagens nya eldrivna småbil har fått ett rejält genomslag bland nordiska motorjournalister. ID. Polo har nu utsetts till Årets bil i både Finland och Danmark. Men i Norge och Sverige är det andra modeller som får uppmärksamheten. Volkswagen ID. Polo har haft en stark start. Redan i oktober rapporterade Dagens PS om 30 000 förbeställningar […]",
       "link": "https://www.dagensps.se/motor/darfor-blev-id-polo-grannarnas-favoritbil/",
@@ -994,16 +1044,6 @@
       "timestamp": 1797429600000
     },
     {
-      "title": "Rekordvite för Ilija Batljans PPI – betalar 15 miljoner i straff",
-      "description": "Fastighetsbolaget PPI får betala 15 miljoner kronor i vite, det största som Spotlights disciplinnämnd har dömt ut. Bolaget tog inte hänsyn till sitt eget aktieköp när budet på Preservium sattes, och missade samma aktier en gång till när felet skulle rättas. Den 2 juni köpte PPI, där Ilija Batljan är investeringschef, 198 918 aktier i […]",
-      "link": "https://www.dagensps.se/foretag/rekordvite-for-ilija-batljans-ppi-betalar-15-miljoner-i-straff/",
-      "guid": "https://www.dagensps.se/?p=1703261",
-      "image": "https://images.dagensps.se/app/uploads/2023/05/ilja11.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797429532000
-    },
-    {
       "title": "Hunden Francis behövde ny Nöff-Nöff – gjorde succé på nätet",
       "description": "Älskade gosedjuret Nöff-Nöff hade sett bättre dagar, så Therese Drevesjö efterlyste en ny gris åt sin hund Francis. Det gick grymt bra.",
       "link": "https://www.mitti.se/stockholm/sundbyberg/hunden-francis-behovde-ny-noff-noff-gjorde-succe-pa-natet/",
@@ -1022,26 +1062,6 @@
       "source": "Allt om Mat",
       "sourceKey": "https://feeds.expressen.se/alltommat/",
       "timestamp": 1797429198000
-    },
-    {
-      "title": "När Lovables personal säljer aktier – mer än hälften kan gå i skatt",
-      "description": "AI-bolaget Lovable har låtit både nuvarande och tidigare anställda sälja aktier, till ett pris som motsvarar en värdering på drygt 140 miljarder kronor. Men skatten kan ta mer än hälften av varje miljon i vinst. Det är första gången Lovable öppnar för en sådan affär. Köparna är befintliga investerare som ville öka sina andelar, skriver […]",
-      "link": "https://www.dagensps.se/foretag/nar-lovables-personal-saljer-aktier-mer-an-halften-kan-ga-i-skatt/",
-      "guid": "https://www.dagensps.se/?p=1703259",
-      "image": "https://images.dagensps.se/app/uploads/2025/06/sdlPQ87j3CyxhQ-nh.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797428796000
-    },
-    {
-      "title": "Nyheter från Bollförbundet: Peter Lundberg tar över U21-landslaget, Marko Saloranta fortsätter med damlandslaget",
-      "description": "Det blir Peter Lundberg som tar över U21-landslaget efter Mika Lehkosuo. Lundberg har de senaste åren coachat U19-landslaget och tar nu ett naturligt steg uppåt.",
-      "link": "https://yle.fi/a/7-10110622?origin=rss",
-      "guid": "https://yle.fi/a/7-10110622",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797428780000
     },
     {
       "title": "Patentritningar på nya BMW M3 med bensinmotor läcker ut",
@@ -2024,16 +2044,6 @@
       "timestamp": 1797280257000
     },
     {
-      "title": "Han har byggt robotar i 20 år: Här är de arbeten som först hotas av maskinerna",
-      "description": "Robotar kan nu både röra sig som människor och lära sig av sina misstag. Och därför kommer de, enligt robotingenjören Oskar Palinko, snart att ta över framför allt två typer av arbete.",
-      "link": "https://illvet.se/teknik/han-har-byggt-robotar-i-20-ar-har-ar-de-arbeten-som-forst-hotas-av-maskinerna",
-      "guid": "https://illvet.se/teknik/han-har-byggt-robotar-i-20-ar-har-ar-de-arbeten-som-forst-hotas-av-maskinerna",
-      "image": "",
-      "source": "Illustrerad Vetenskap",
-      "sourceKey": "https://illvet.se/feed/rss",
-      "timestamp": 1797276628000
-    },
-    {
       "title": "Ett avskuret öra och 500 kilo ost stod inte på önskelistan: Här är 10 av historiens värsta gåvor",
       "description": "Ofta säger man att det är tanken som räknas. Men genom världshistorien har allt från kallblodiga mordförsök och spionage till ekonomisk ruin – skänkts som gåvor helt utan varningsmärkning.",
       "link": "https://varldenshistoria.se/kultur/ett-avskuret-ora-och-500-kilo-ost-stod-inte-pa-onskelistan-har-ar-10-av-historiens-varsta-gavor/",
@@ -2052,16 +2062,6 @@
       "source": "Världens Historia",
       "sourceKey": "https://varldenshistoria.se/feed/rss",
       "timestamp": 1797271200000
-    },
-    {
-      "title": "Botemedlet mot vinterdepression kan finnas i Grönland – nu påbörjar forskare ett speciellt projekt",
-      "description": "En speciell växt kan lindra symtom på depression och trötthet. Växten växer vilt på Grönland – vilket forskare nu vill använda så att så många som möjligt kan bli hjälpta av den.",
-      "link": "https://illvet.se/halsa/botemedlet-mot-vinterdepression-kan-finnas-i-gronland-nu-paborjar-forskare-ett-speciellt-projekt",
-      "guid": "https://illvet.se/halsa/botemedlet-mot-vinterdepression-kan-finnas-i-gronland-nu-paborjar-forskare-ett-speciellt-projekt",
-      "image": "",
-      "source": "Illustrerad Vetenskap",
-      "sourceKey": "https://illvet.se/feed/rss",
-      "timestamp": 1797260408000
     },
     {
       "title": "Vart tog Kinas saknade årtusenden vägen? 3 000 år är ”borta” – en ny studie kanske har svaret på varför",
