@@ -1,8 +1,128 @@
 {
-  "updatedAt": "2026-12-17T23:59:35.413Z",
+  "updatedAt": "2026-12-18T04:18:10.310Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Brandkårsvägen i Kullo står utan underhåll – ingen har ansvar",
+      "description": "Allmän väg upphör, vägen underhålls inte och trafik tillåts bara till fastigheterna. Nya vägmärken förbryllar bybor och förare.",
+      "link": "https://yle.fi/a/7-10110679?origin=rss",
+      "guid": "https://yle.fi/a/7-10110679",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797567014000
+    },
+    {
+      "title": "Ryska propagandan mot Finland blivit hårdare men vårt land är ”mindre viktigt för Moskva än vi tror”",
+      "description": "Nato, historia och gamla sovjetiska knep. Rysslandsexpert synar propagandans ingredienser och förklarar varför nervositeten i Moskva ökar.",
+      "link": "https://yle.fi/a/7-10110606?origin=rss",
+      "guid": "https://yle.fi/a/7-10110606",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797566653000
+    },
+    {
+      "title": "7 sätt att hitta affärsnytta i AI-projekt",
+      "description": "Cheferna vill ha mer av AI än bara kortvariga produktivitetsvinster. Enligt Harvard Business Review fokuserar de som får ut mest av AI på att uppnå saker som de inte kunde göra tidigare, snarare än att bara räkna antalet sparade timmar. I stället för att bara ge personalen mer tid att småprata vid kaffemaskinen förvandlar de bästa AI-projekten utforskningar till värdefulla produktionstjänster. Från att effektivisera beslutsprocesser till att omvandla små framgångar till nya intäktskällor – här är sju exempel på hur it-ledare använder AI för att spara och tjäna pengar. 1. Börja i slutet och arbeta baklänges Även om AI kan hjälpa till att automatisera uppgifter och öka produktiviteten, säger Conor Riordan, ordförande för SAP User Group i Storbritannien och Irland samt senior digital ledare inom läkemedelsbranschen, att den största möjligheten ligger i att förbättra beslutsprocesserna. – Vi har alla våra logistik- och kundserviceprocesser, och en av de största utmaningarna vi står inför i dag är hur man analyserar all den datan, fastställer servicekostnaden och får insikter i distributionskanalerna, säger han om sitt arbete inom globala leveranskedjor där han övervakar distributionsnätverk. Framgångsrika digitala ledare hanterar dessa dilemman genom att fokusera på resultaträkningen. Målet bör vara att använda AI och de insikter den ger för att leverera mätbart värde, och Riordan säger att nyckeln är att börja i slutet och arbeta baklänges. Tänk på det problem du behöver lösa, hitta data som styrker ditt användningsfall och implementera modeller för att generera insikter. – Om jag kunde sänka mina transportkostnader med 5 procent skulle det vara tio gånger mer värdefullt än att automatisera en enskild transaktion, säger han. – De stora möjligheterna ligger i att lösa stora affärsfrågor. Det handlar om att ta itu med de utmaningar vi inte kan hantera i dag, snarare än att säga att jag ska automatisera en transaktion. 2. Mät resultat och indikatorer Läkemedelsföretaget Novo Nordisk har nästan 8 000 agenter i produktion, inklusive de som är inriktade på forskning och utveckling. Loïc Giraud, företagets chef för data och AI-grundläggande verksamhet, säger att värdeskapandet från en agentbaserad utrullning innefattar tre nyckelfaser. Först ska man ge användarna handlingsutrymme och låta dem utforska AI-verktygen. I detta skede bör man begränsa kontrollerna så mycket som möjligt för att uppmuntra utforskandet. När intresset väl har väckts når man den andra fasen, där man måste gå från införande till värderealisering. Här bör ledningen införa kontroller, skyddsåtgärder och ett ramverk för önskade resultat. – Oavsett om det handlar om individuell produktivitet eller besparingar i heltidsekvivalenter som realiseras eller återinvesteras, måste man ha detta ramverk och ta fram sina scenarier, säger han. – Bara i år har vi sparat mer än 750 heltidsmotsvarigheter som vi kunde mäta med hjälp av agenter, och vi har ett mål på över 2 000 nästa år. Som ett sista steg föreslår Giraud att man fokuserar på tokenomics, det vill säga att mäta hur AI-tokens förbrukas för att skapa värde. Med AI-ramverken på plats har hans team centraliserat tokenförbrukningen för att optimera användningen. De utbildar också användarna i hur man använder rätt tjänster. – Vi har insett att många användare vill använda den senaste modellen, och ibland är det inte nödvändigt, säger han. – Nu tittar vi närmare på hur vi kan balansera frontier- och open-weight-modellerna så att vi kan uppnå en bättre balans utifrån de uppgifter som ska utföras. 3. Undvik ”big bang”-satsningar Rani Johnson, cio på techjätten Workday, säger att digitala ledare har en historik att dra nytta av för att hålla tokenförbrukningen under kontroll. Precis som i tidigare it-projekt måste användningen av agentiska resurser spåras och följas upp. – De flesta av oss drog några av dessa lärdomar under molntiden när våra företag började mäta förbrukningen, säger hon. – En sak vi gör är att kontinuerligt övervaka och ta fram månadsrapporter, där vi hänför – inte fördelar – kostnaderna till våra affärsavdelningar och projekt. Johnson säger att gränserna är tydliga i det avseendet att utgifterna inte får överstiga avkastningen på investeringen. Workday undviker också så kallade ”big bang”-satsningar på agenter, där AI-tjänster skyndas ut i produktion utan tillräcklig omsorg och uppmärksamhet. Istället genomför organisationen stegvisa experiment, och hon nämner ett exempel på en agent som CX-teamet satte in för att hjälpa supportpersonalen att besvara tekniska frågor. – Vi lät den gå från en produkt till nästa allteftersom vi såg dess värde, säger hon. – Vi genomförde ingen big-bang-lansering eftersom vi behövde säkerställa att den stegvis ökade i värde. När vi sedan såg att den fungerade sa vi att den här agenten är så bra att vi kan presentera den för kunderna. Hennes team finjusterade agenten för att säkerställa värde i alla användningsfall. – De flesta av våra experiment går inte vidare om de inte är framgångsrika, så vi ser en bra avkastning på investeringen, och det är så vi hanterar utgifterna, säger hon. – Vi tittar på de totala utgifterna, inte bara på tokens, utan inkluderar även driftskostnaderna. 4. Säg nej till otydliga användningsfall Oavsett om det handlar om att ta sig in på outnyttjade marknader, öka intäkterna eller sänka kostnaderna, säger Stuart Beadle, it-chef hos fraktspecialisten Pitney Bowes, att vinsterna med att implementera AI måste vara tillräckligt tydliga för att motivera kostnaden. Tyvärr är det inte alltid fallet. Beadle säger att medarbetare ofta ber om att få använda AI-verktyg som Claude eller Copilot för att skapa något som kanske bara är en enkel automatisering eller rapport. Digitala ledare måste sätta stopp för detta och se till att AI-verktyg, som kan förbruka tokens i stor utsträckning, inte införs bara för sakens skull. På Pitney Bowes arbetar Beadle med att förfina ett användningsfall för en skräddarsydd agent för kundbehållning, med hjälp av SAP Joule och några av teknikplattformens andra inbyggda AI-funktioner. Denna agent kommer att sammanföra datakällor för att hjälpa säljpersonalen att fatta välgrundade beslut om kundbehållning. En andra fas skulle kunna vara mer proaktiv och förutsäga potentiella problem med kundbehållningen. – Vi använder AI för att stoppa intäktsminskningar eller till och med öka intäkterna, snarare än att bara göra någons arbete lite mer effektivt, säger han. – Man kan få igång sådana här saker ganska snabbt, och sedan tar vi fart och ser vad mer som är meningsfullt. 5. Bevisa fördelarna Hezha Guimond, chef för HR-teknik och integration på Anew Health, ville hjälpa sitt företag att snabbare hitta och säkra de bästa talangerna. Det tog för lång tid för vårdorganisationen att tillsätta lediga tjänster, och HR-personalen var upptagen med administrativa uppgifter. – Antalet intervjuer låg inte på den nivå som krävdes, säger hon. – Vi tittade på tiden det tog att tillsätta tjänster och personalomsättningen, och insåg att våra rekryterare ägnade för mycket tid åt att ringa fram och tillbaka med kandidater, vilket tog tid från arbetet med att hitta högkvalificerad personal. Guimond utvärderade Workdays agentbaserade teknik och ansåg att deras AI-tjänster kunde vara till hjälp. Hon lade fram ett användningsfall för styrelsen, fick ledningens stöd och införde agenterna i två etapper i juli 2025 och maj 2026. En rekryteringsagent analyserar kandidaternas CV:n mot kraven för tjänsten. Mänskliga rekryterare gallrar sedan bland dessa kandidater och vidarebefordrar de starkaste till en kandidatupplevelseagent, som automatiskt kontaktar kandidaterna via sms och e-post så att rekryterarna slipper lägga tid på att boka intervjuer. – Vi går igenom processen mycket snabbare, säger hon. I dag fyller organisationen, som anställer 100 personer per månad, 90 procent av sina lediga tjänster på mindre än 30 dagar, vilket ger personalen mer tid att bygga relationer med sökande. – Vi har kunnat anställa fler kvalificerade kandidater snabbare med hjälp av våra agenter. 6. Ge personalen kraftfulla verktyg Francois-Xavier Pierrel, Group Chief Data Officer på den franska tv-kanalen TF1, säger att den affärsmässiga utmaningen för hans företag var tydlig. – Vi befinner oss på en marknad där annonsintäkterna går till Youtube, Google och Meta, och om vi inte förser våra säljteam med mer kapacitet, verktyg och realtidsfunktioner kommer vi att bli utplånade, säger han. Lösningen kom i form av agentbaserad AI. Pierrels team har lanserat en agent som hjälper säljarna att hitta insikter som driver affärer. Agenten utvecklades under en hackathon, vilket var ett radikalt tillvägagångssätt för en traditionell tv-kanal. Ett tvärfunktionellt team arbetade tillsammans med konsulter från dataspecialisten Snowflake under nio dagar i augusti 2025 för att utveckla en agent baserad på deras AI-tjänst Cowork. Pierrel säger att denna agent hämtade data från 40 rapporteringsdimensioner och genererade insikter som en datavetare med tio års erfarenhet normalt sett skulle ha tagit fram. Sedan lanseringen sommaren 2025 har datateamet fortsatt att finslipa agenten utifrån verksamhetens behov, bland annat genom att koppla den till Teams. – Säljarna matar in ID-numret för sin kampanj, och då kommer alla dimensioner in, säger han. – De kan diskutera mätvärdena med agenterna, men de kan också fråga vad de ska göra härnäst för att förbättra klickfrekvensen, visningsfrekvensen eller annat. Nästa version kommer att innehålla en optimerad medieplan. Vi kommer att bli mer förutsägande, mer vägledande och verkligen hjälpa teamen att sälja. 7. Ta världen i din hand Gill Haus, cio på Chase, konsumentbankdelen av JPMorgan Chase & Co, säger att it- och affärspersonal endast kommer att kunna omvandla AI-utforskningar till värdefulla tjänster om de har nära kontakt med tekniken och fokuserar på kunden. – Man måste veta hur tekniken fungerar för att kunna använda den, säger han. – Om du inte gör det, hur ska du då kunna förbättra saker och ting? Och du måste vara helt fokuserad på kunden. Om du inte löser deras problem – oavsett om det gäller en intern eller extern kund – kommer resultatet inte att bli bra varken för företaget eller för dig själv. Haus säger att mänskliga egenskaper kommer att lysa igenom i den agentbaserade eran. Digitala ledare som söker värdeskapande användningsfall måste utbilda sina kollegor inom affärsområdena om ny teknik, uppmuntra dem att utforska och hjälpa dem att lösa de affärsutmaningar de identifierar. Passionerade människor skapar en smittsam energi. – Jag tror att det är nyckeln till framgång, eftersom framtiden kommer att präglas av agentik, kvantteknik och något annat därefter, säger han. – Men det mänskliga elementet är den pusselbit som, om du verkligen satsar på det, gör att världen ligger för dina fötter.",
+      "link": "https://computersweden.se/article/4262359/7-satt-att-omvandla-ai-utforskningar-till-vardefulla-tjanster.html",
+      "guid": "https://computersweden.se/article/4262359/7-satt-att-omvandla-ai-utforskningar-till-vardefulla-tjanster.html",
+      "image": "https://computersweden.se/wp-content/uploads/2026/12/4262359-0-11256300-1797566454-AI-exploration-shutterstock_4267245183.jpg?quality=50&#038;strip=all",
+      "source": "Computer Sweden",
+      "sourceKey": "https://computersweden.se/feed/",
+      "timestamp": 1797566455000
+    },
+    {
+      "title": "Louis Herrey om mormonkyrkan: ”Ett sjukhus för syndare”",
+      "description": "De gyllene skorna finns numera utställda på Scenkonstmuseet i Stockholm. Louis Herrey, 60, har inte längre fokus på artisteriet. Hans hjärta brinner för att hjälpa andra att komma nära Gud. Som mormonernas skolchef ansvarar han för undervisningen av kyrkans ungdomar och unga vuxna.",
+      "link": "https://www.expressen.se/nyheter/sverige/louis-herrey-om-mormonkyrkan-ett-sjukhus-for-syndare/",
+      "guid": "https://www.expressen.se/nyheter/sverige/louis-herrey-om-mormonkyrkan-ett-sjukhus-for-syndare/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797566400000
+    },
+    {
+      "title": "Det tog honom 54 år att skriva sin doktorsavhandling: Nu avslöjar 76-åringens livsverk hemligheten bakom den grekiska stormakten",
+      "description": "En karriär inom den brittiska centrala förvaltningen och FN satte en historikers doktorandprojekt på paus. Men under covidpandemin återupptog han arbetet med sitt livsverk, som ger nya insikter om en av antikens stormakter.",
+      "link": "https://varldenshistoria.se/vetenskap/det-tog-honom-54-ar-att-skriva-sin-doktorsavhandling-nu-avslojar-76-aringens-livsverk-hemligheten-bakom-den-grekiska-stormakten/",
+      "guid": "1b840f9f-4d49-4be0-b105-c6e385094d74",
+      "image": "https://static.bonniernews.se/ba/3b6dd810-de19-432f-b41f-8e2843a582e2.jpeg?width=600",
+      "source": "Världens Historia",
+      "sourceKey": "https://varldenshistoria.se/feed/rss",
+      "timestamp": 1797566400000
+    },
+    {
+      "title": "Lantbrukets klimatutsläpp i Ingå ökar – orsaken är flera kor",
+      "description": "Jordbrukets utsläpp i Ingå har ökat med elva procent sedan 2007. En närmare granskning visar att uppgången inte beror på växtodlingen, utan på att antalet nötkreatur har ökat.",
+      "link": "https://yle.fi/a/7-10109868?origin=rss",
+      "guid": "https://yle.fi/a/7-10109868",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797566027000
+    },
+    {
+      "title": "Skyddsräcken saknades och ingen tog helhetsansvar för säkerheten då arbetare i Vasa föll från tak",
+      "description": "Två inspektionsrapporter pekar ut brister hos både byggherren ABB och huvudentreprenören. Ingendera vill kommentera i det här skedet.",
+      "link": "https://yle.fi/a/7-10110676?origin=rss",
+      "guid": "https://yle.fi/a/7-10110676",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797566007000
+    },
+    {
+      "title": "Arbiskurser har svårt att locka män och unga – men skillnaderna i Svenskfinland är stora",
+      "description": "Vem går på arbiskurser och vad satsar medborgarinstituten på? Män och unga söker sig mer sällan till kurserna, visar vår analys.",
+      "link": "https://yle.fi/a/7-10110342?origin=rss",
+      "guid": "https://yle.fi/a/7-10110342",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797564807000
+    },
+    {
+      "title": "Natalie Harps desperata försök för Trumps veto",
+      "description": "Trumpextremisten Natalie Harp ryckte ut till undsättning efter presidentens veto. Innan omröstningen skickade hon sms till republikanska ledamöter. Det hjälpte inte.",
+      "link": "https://www.expressen.se/nyheter/varlden/natalie-harps-desperata-forsok-for-trumps-veto/",
+      "guid": "https://www.expressen.se/nyheter/varlden/natalie-harps-desperata-forsok-for-trumps-veto/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797564039000
+    },
+    {
+      "title": "Howard Lutnick skyller på alla andra – hånas av alla",
+      "description": "Skandalen i Nvidia är allas fel utom hans eget – och Trumps. Så kan handelsministern Howard Lutnicks svar i kongressförhöret sammanfattas. – Så, det du säger är att Biden åt upp din läxa? hånade den republikanska senatorn John Kennedy.",
+      "link": "https://www.expressen.se/nyheter/varlden/howard-lutnick-skyller-pa-alla-andra-hanas-av-alla/",
+      "guid": "https://www.expressen.se/nyheter/varlden/howard-lutnick-skyller-pa-alla-andra-hanas-av-alla/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797559408000
+    },
+    {
+      "title": "Spanien vägrar ta emot sin nya ubåt – kan kosta 11 miljarder",
+      "description": "Spaniens nya ubåt skulle ha levererats i december. I sista stund ställdes dock ceremonin in. Nu riskerar en miljardnota att hamna hos landets nästa regering. Efterfrågan på moderna ubåtar ökar i takt med att Europa rustar upp. Det har inte minst svenska Saab märkt av. I somras rodde försvarsjätten hem en ubåtsorder från Polen värd […]",
+      "link": "https://www.dagensps.se/varlden/spanien-vagrar-ta-emot-sin-nya-ubat-kan-kosta-11-miljarder/",
+      "guid": "https://www.dagensps.se/?p=1703735",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/lbz8-oqjjdds90xiqztrfk0uiek5jt1szvpyp1sb.jpeg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797556231000
+    },
+    {
+      "title": "Tre miljarder människor har inte råd att äta hälsosamt – svenskar äter fortsatt fel",
+      "description": "Vi blir allt fetare och våra ohälsosamma kostvanor leder till miljontals dödsfall världen över. Hela tre miljarder människor har inte råd att äta hälsosamt – och även i Sverige är våra matvanor ett stort folkhälsoproblem. Många vill äta hälsosamt men har inte råd, helt enkelt. Det kostar mer att köpa nyttig mat med mycket frukt, […]",
+      "link": "https://www.dagensps.se/halsa/tre-miljarder-manniskor-har-inte-rad-att-ata-halsosamt-svenskar-ater-fortsatt-fel/",
+      "guid": "https://www.dagensps.se/?p=1703731",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/4xb61hrashgcu44ptzo411cmmfyyvfpbrpptqx6g.jpeg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797553753000
+    },
     {
       "title": "Billigare flygbiljetter – nya flygplansvingar ska kapa bränslekostnaderna med 30 procent",
       "description": "Billigare flygbiljetter och mindre utsläpp. Det kan bli resultatet av samarbetet mellan Nasa och Boeing – som ska ta fram flygplansvingar som kan minska bränsleförbrukningen med upp till 30 procent. Kriget i Mellanöstern har lett till höga bränslekostnader och därmed högre biljettpriser för resenärerna. 2027 väntas bli ett ännu tuffare år för flygbranschen, där många […]",
@@ -102,6 +222,16 @@
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
       "timestamp": 1797544601000
+    },
+    {
+      "title": "Uncrate Quick Ship Gifts",
+      "description": "",
+      "link": "https://uncrate.com/uncrate-quick-ship-gifts/",
+      "guid": "https://uncrate.com/uncrate-quick-ship-gifts/",
+      "image": "https://uncrate.com/assets_c/2025/12/9-11-black-3-thumb-960xauto-187552.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1797544134000
     },
     {
       "title": "Garb: Dancing Bear",
@@ -564,16 +694,6 @@
       "timestamp": 1797522566000
     },
     {
-      "title": "Stockholms företagsökning större än sju län tillsammans",
-      "description": "Stockholms län har 116 179 fler företag än vid millennieskiftet, visar statistik som Spiris har sammanställt. Det är fler än vad som finns i de sju län som har minst företag. Antalet företag i Stockholms län ökade med 116 179 mellan januari år 2000 och november 2026, visar Bolagsverkets statistik som Visma Spiris redovisar i […]",
-      "link": "https://www.dagensps.se/foretag/stockholms-foretagsokning-storre-an-sju-lan-tillsammans/",
-      "guid": "https://www.dagensps.se/?p=1703613",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/dagens-ps-27.png",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797522481000
-    },
-    {
       "title": "De första räddningspersonerna som studerat på svenska i Helsingfors fick sin examen",
       "description": "Den första gruppen räddningspersoner som studerat på svenska i Helsingfors blev på torsdagen utexaminerade vid Helsingfors Räddningsskola.",
       "link": "https://yle.fi/a/7-10110709?origin=rss",
@@ -632,16 +752,6 @@
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1797521400000
-    },
-    {
-      "title": "Kom till Sverige som flykting – nu värderas hans bolag till biljoner",
-      "description": "Han kom till Sverige från Iran som femåring och växte upp i Bagarmossen. Nu leder Ali Ghodsi ett av världens hetaste AI-bolag. Ali Ghodsi är medgrundare och vd för amerikanska Databricks. Bolaget har på kort tid blivit en av de stora vinnarna i AI-boomen och lockar nu kapital från några av världens tyngsta investerare. I […]",
-      "link": "https://www.dagensps.se/bors-finans/kom-till-sverige-som-flykting-nu-varderas-hans-bolag-till-biljoner/",
-      "guid": "https://www.dagensps.se/?p=1703606",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/ali-ghodsi-databricks-flykting-sverige.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797521066000
     },
     {
       "title": "Här spelas derbyt mellan Karlbergs BK och AIK",
@@ -734,16 +844,6 @@
       "timestamp": 1797519600000
     },
     {
-      "title": "Uncrate Quick Ship Gifts",
-      "description": "",
-      "link": "https://uncrate.com/uncrate-quick-ship-gifts/",
-      "guid": "https://uncrate.com/uncrate-quick-ship-gifts/",
-      "image": "https://uncrate.com/assets_c/2025/12/9-11-black-3-thumb-960xauto-187552.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1797518934000
-    },
-    {
       "title": "Botox kan lindra bruxism, men gör dig inte frisk från spända käkmuskler och tandgnissel",
       "description": "Bruxism, alltså spända käkar och att gnissla med tänderna utan att vara medveten om det, är en besvärlig åkomma som kan behandlas på olika sätt.",
       "link": "https://yle.fi/a/7-10110623?origin=rss",
@@ -772,16 +872,6 @@
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1797518400000
-    },
-    {
-      "title": "Polisen grep man misstänkt för försök till grovt rån i Vasa",
-      "description": "Polisen i Vasa fick under torsdagseftermiddagen rycka ut på uppdrag till Gerby, där en man uppträdde hotfullt.",
-      "link": "https://yle.fi/a/7-10110712?origin=rss",
-      "guid": "https://yle.fi/a/7-10110712",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797518207000
     },
     {
       "title": "Microsoft varnar för pågående attacker mot Windows-servrar",
@@ -964,26 +1054,6 @@
       "timestamp": 1797515273000
     },
     {
-      "title": "Skyddspolisen om ryska försöken att kapa snabbmeddelandekonton: ”Signals tekniska säkerhet har inte knäckts”",
-      "description": "Hotet riktade sig särskilt mot Signalkonton som används av anställda inom Finlands utrikes- och säkerhetspolitik.",
-      "link": "https://yle.fi/a/7-10110693?origin=rss",
-      "guid": "https://yle.fi/a/7-10110693",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797515248000
-    },
-    {
-      "title": "Venezuelas expresident Maduro kräver immunitet men USA vill åtala honom",
-      "description": "President Maduro och hans hustru förnekar brott gällande narkotikahandel och tortyr.",
-      "link": "https://yle.fi/a/7-10110681?origin=rss",
-      "guid": "https://yle.fi/a/7-10110681",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797514983000
-    },
-    {
       "title": "Regeringens beslut: Elstödet betalas under vårvintern",
       "description": "Höstens stigande elpriserna har slagit hårt mot både företag och privatpersoner. Nu har regeringen fattat beslut: Det nya elstödet ska betalas ut under vårvintern.",
       "link": "https://www.expressen.se/nyheter/politik/regeringens-beslut-elstodet-betalas-under-varvintern/",
@@ -1014,16 +1084,6 @@
       "timestamp": 1797514200000
     },
     {
-      "title": "Burnham: Storbritannien ska avskaffa överhuset House of Lords",
-      "description": "Det 700 år gamla överhuset ska enligt premiärminister Andy Burnham ersättas av en folkvald senat.",
-      "link": "https://yle.fi/a/7-10110688?origin=rss",
-      "guid": "https://yle.fi/a/7-10110688",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797513962000
-    },
-    {
       "title": "Ökänt fartyg ska bli lyxkryssare för världens rikaste",
       "description": "Från Ålandsfärja till lyxjakt. Skandalomsusade M/S Birger Jarl ska renoveras och åter få Stockholm som hemmahamn. – Kundgruppen vi riktar in oss på är de rikaste i världen, säger Rikard E. Högberg, presskontakt åt den förmögna österrikiska köparen.",
       "link": "https://www.mitti.se/stockholm/sodermalm/okant-fartyg-ska-bli-lyxkryssare-for-varldens-rikaste/",
@@ -1032,16 +1092,6 @@
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797513793000
-    },
-    {
-      "title": "ECB höjde styrräntan – det här betyder det för finländarna, enligt chefsekonom",
-      "description": "ECB höjer styrräntan till 2,75 procent. Aktas chefsekonom Lasse Corin säger att höjningen var väntad och kan bli ECB:s sista.",
-      "link": "https://yle.fi/a/7-10110662?origin=rss",
-      "guid": "https://yle.fi/a/7-10110662",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797513672000
     },
     {
       "title": "Stockholms fjärrvärmekunder har rättigheter – men ingen makt",
@@ -1072,16 +1122,6 @@
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797512849000
-    },
-    {
-      "title": "Beslutet – då kommer elstöd",
-      "description": "Regeringens beslut",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=1500bd76-ad92-4e3f-af49-0eec9dc700a9",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=1500bd76-ad92-4e3f-af49-0eec9dc700a9",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797512830000
     },
     {
       "title": "Par blev bundna och rånade i villa – allvarligt skadade",
@@ -1124,16 +1164,6 @@
       "timestamp": 1797512290000
     },
     {
-      "title": "Därför petade S Peter Hultqvist",
-      "description": "Socialdemokraterna har en ny linje mot SD. Vart är partiet på väg? Och vad innebär petningen av Peter Hultqvist? Lyssna på ”Politikrummet”.",
-      "link": "https://www.expressen.se/podcast/politikrummet-1/darfor-petade-s-peter-hultqvist/",
-      "guid": "https://www.expressen.se/podcast/politikrummet-1/darfor-petade-s-peter-hultqvist/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797512011000
-    },
-    {
       "title": "Your pet may not be the stress reliever you think it is",
       "description": "Cats and dogs appear to offer similar emotional benefits, but scientists have uncovered a surprising difference in how interactions with them may affect stressed owners. The findings challenge the popular belief that pets improve emotional well-being by relieving stress.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
@@ -1162,16 +1192,6 @@
       "source": "Uncrate",
       "sourceKey": "https://feeds.feedburner.com/uncrate",
       "timestamp": 1797510539000
-    },
-    {
-      "title": "Vill avskaffa House of Lords",
-      "description": "Andy Burnhams förslag",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=f484c02d-be3a-4b91-86e1-bb43ec3700e8",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=f484c02d-be3a-4b91-86e1-bb43ec3700e8",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797510460000
     },
     {
       "title": "EU ger TikTok böter på 21 miljarder kronor",
@@ -2174,16 +2194,6 @@
       "timestamp": 1797336060000
     },
     {
-      "title": "Nu kan Claude skapa widgetar till mobilen",
-      "description": "Vill du skapa widgetar för mobilen eller pekplattan kan du från och med nu göra det med hjälp av Claude . Du behöver inte kunna programmera utan det räcker att använda sig av naturligt språk, sedan fixar det populära AI-verktyget resten. Till exempel kan du skapa en widget för att hålla koll på dina möten eller viktiga arbetsuppgifter, rapporterar Engadget . För att använda den nya funktionen krävs den senaste versionen av Claude, samt IOS 26.4 eller senare alternativt Android 12 eller senare. I sammanhanget kan nämnas att Google erbjuder en liknande funktion, men den kräver Android 17 eller senare.",
-      "link": "https://computersweden.se/article/4260914/nu-kan-claude-skapa-widgetar-till-mobilen.html",
-      "guid": "https://computersweden.se/article/4260914/nu-kan-claude-skapa-widgetar-till-mobilen.html",
-      "image": "https://computersweden.se/wp-content/uploads/2026/06/4188916-0-30606800-1782304322-claude-tag.jpg?quality=50&#038;strip=all",
-      "source": "Computer Sweden",
-      "sourceKey": "https://computersweden.se/feed/",
-      "timestamp": 1797336006000
-    },
-    {
       "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
       "description": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama. Captured in just 10 hours, the image offers an extraordinary window into the birth of stars and planetary systems.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
@@ -2762,16 +2772,6 @@
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1796987971000
-    },
-    {
-      "title": "Arkeologer gräver ut enorm neandertalarverkstad med 100 000 fynd",
-      "description": "Franska arkeologer har hittat nästan 100 000 bearbetade flintstenar på en sluttning. Det är framför allt dateringen av fynden som gör platsen unik i Europa.",
-      "link": "https://varldenshistoria.se/kultur/arkeologi/arkeologer-graver-ut-enorm-neandertalarverkstad-med-100-000-fynd/",
-      "guid": "6ea4f529-c9e2-4cae-b8e3-09b74a925753",
-      "image": "https://static.bonniernews.se/ba/b795c379-9f6c-4414-a724-0ab6d0e87fb3.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1796961600000
     },
     {
       "title": "Säsongskortsförnyelsen avslutad – rekordmånga förnyade till 2027",
