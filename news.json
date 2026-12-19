@@ -1,27 +1,147 @@
 {
-  "updatedAt": "2026-12-18T21:24:52.498Z",
+  "updatedAt": "2026-12-19T03:00:01.666Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
     {
+      "title": "AI-forskaren slår larm: Risk för ett Tjernobyl",
+      "description": "En ledande AI-forskare säger upp sig från Google. I stället slår han larm om vart branschen är på väg. – De borde oroa sig för att orsaka en AI-variant av Tjernobyl, säger han.",
+      "link": "https://www.expressen.se/nyheter/varlden/ai-forskaren-slar-larm-risk-for-ett-tjernobyl/",
+      "guid": "https://www.expressen.se/nyheter/varlden/ai-forskaren-slar-larm-risk-for-ett-tjernobyl/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797647207000
+    },
+    {
+      "title": "Donald Trump hotar att dra tillbaka trupper från Sydkorea",
+      "description": "Donald Trump hotar med att dra tillbaka de amerikanska trupperna från Sydkorea. Inför den sydkoreanska presidenten Lee Jae-Myung klagade han på att USA inte får ”betalt”. – Det är otur för dem att jag har så bra relation med Kim Jong-Un, säger han.",
+      "link": "https://www.expressen.se/nyheter/varlden/donald-trump-hotar-att-dra-tillbaka-trupper-fran-sydkorea/",
+      "guid": "https://www.expressen.se/nyheter/varlden/donald-trump-hotar-att-dra-tillbaka-trupper-fran-sydkorea/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797640190000
+    },
+    {
+      "title": "Trump planerar möte med Kim Jong-Un",
+      "description": "”Bra relation”",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=71f5e857-8d65-499e-900a-0b55054c9b67",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=71f5e857-8d65-499e-900a-0b55054c9b67",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797636206000
+    },
+    {
+      "title": "Helikopter över Göteborg – söker efter misstänkta",
+      "description": "Två personer jagas av helikopter",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=03a5bf35-5a13-435e-9317-664e764bf634",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=03a5bf35-5a13-435e-9317-664e764bf634",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797634867000
+    },
+    {
+      "title": "2017 Dodge Viper ACR VoooDoo II Edition Sports Car",
+      "description": "",
+      "link": "https://uncrate.com/2017-dodge-viper-acr-vooodoo-ii-edition-sports-car/",
+      "guid": "https://uncrate.com/2017-dodge-viper-acr-vooodoo-ii-edition-sports-car/",
+      "image": "https://uncrate.com/assets_c/2026/12/2017-dodge-viper-acr-voodoo-ii-edition-sports-car-5-thumb-960xauto-194738.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1797634800000
+    },
+    {
       "title": "Attackerar Putins olja",
-      "description": "Ukrainas nya drönaranfall",
+      "description": "Uppgifter: Ny ukrainsk attack",
       "link": "https://www.expressen.se/tv/nyheter/varlden/ukrainsk-attack-mot-ryska-oljan",
       "guid": "https://www.expressen.se/tv/nyheter/varlden/ukrainsk-attack-mot-ryska-oljan",
       "image": "",
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797628157000
+      "timestamp": 1797632012000
     },
     {
-      "title": "Mangione kan få livstid – offrets änka bröt ihop",
-      "description": "Domen mot Luigi Mangione dröjer efter det uppmärksammade mordet på United Healthcares vd Brian Thompson. Förhandlingarna i den federala domstolen i New York pågår fortfarande efter att ha blivit försenad.",
+      "title": "Känns ljusslingan lite naken och trist kan du dekorera den med kottar, kryddor och torkad frukt",
+      "description": "Naturmaterial på en sträng ger mysbelysningen höga poäng.",
+      "link": "https://yle.fi/a/7-10110638?origin=rss",
+      "guid": "https://yle.fi/a/7-10110638",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797631274000
+    },
+    {
+      "title": "Everyday Carry: Electric Blue",
+      "description": "",
+      "link": "https://uncrate.com/everyday-carry-electric-blue/",
+      "guid": "https://uncrate.com/everyday-carry-electric-blue/",
+      "image": "https://uncrate.com/assets_c/2026/12/EDC-electric-blue-darkened-thumb-960xauto-194742.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1797631200000
+    },
+    {
+      "title": "Uncrate Quick Ship Gifts",
+      "description": "",
+      "link": "https://uncrate.com/uncrate-quick-ship-gifts/",
+      "guid": "https://uncrate.com/uncrate-quick-ship-gifts/",
+      "image": "https://uncrate.com/assets_c/2025/12/9-11-black-3-thumb-960xauto-187552.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1797630534000
+    },
+    {
+      "title": "Putins drag: Rekryterar från Sydostasien – lovar falska jobb",
+      "description": "Rysslands armé lider stora förluster. Nu vänder sig Moskva i allt högre grad till Sydostasien för att fylla leden. Med löften om välbetalda jobb luras män in i Putins krig, rapporterar Reuters .",
+      "link": "https://www.expressen.se/nyheter/varlden/putins-drag-rekryterar-fran-sydostasien-lovar-falska-jobb/",
+      "guid": "https://www.expressen.se/nyheter/varlden/putins-drag-rekryterar-fran-sydostasien-lovar-falska-jobb/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797630042000
+    },
+    {
+      "title": "Luigi Mangione får över 35 års fängelse för mordet på försäkringsbolags-vd",
+      "description": "Han sköt ihjäl ledaren för ett stort hälsobolag för två år sedan. På fredagen fick han sitt straff i en domstol i New York.",
+      "link": "https://yle.fi/a/7-10110798?origin=rss",
+      "guid": "https://yle.fi/a/7-10110798",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797629803000
+    },
+    {
+      "title": "Mangione får 35 års fängelse – offrets änka bröt ihop",
+      "description": "Luigi Mangione slipper livstids fängelse efter det uppmärksammade mordet på United Healthcares vd Brian Thompson, rapporterar CNN . 28-åringen döms i stället till omkring 35 år i fängelse.",
       "link": "https://www.expressen.se/nyheter/varlden/mangione-kan-fa-livstid-offrets-anka-brot-ihop/",
       "guid": "https://www.expressen.se/nyheter/varlden/mangione-kan-fa-livstid-offrets-anka-brot-ihop/",
       "image": "",
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797627859000
+      "timestamp": 1797629390000
+    },
+    {
+      "title": "Holden Puffy Slides",
+      "description": "",
+      "link": "https://uncrate.com/holden-puffy-slides/",
+      "guid": "https://uncrate.com/holden-puffy-slides/",
+      "image": "https://uncrate.com/assets_c/2026/12/holden-puffy-slide-black-darkened-thumb-960xauto-194734.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1797627600000
+    },
+    {
+      "title": "Supreme x Dyson V12 Detect Vacuum",
+      "description": "",
+      "link": "https://uncrate.com/supreme-x-dyson-v12-detect-vacuum/",
+      "guid": "https://uncrate.com/supreme-x-dyson-v12-detect-vacuum/",
+      "image": "https://uncrate.com/assets_c/2026/12/supreme-x-dyson-v12-detect-vacuum-1-darkened-thumb-960xauto-194736.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1797626700000
     },
     {
       "title": "AG1 Pro",
@@ -195,7 +315,7 @@
     },
     {
       "title": "Tåg krockat med träd – fast i flera timmar",
-      "description": "En olycka har inträffat mellan Hälleforsnäs och Eskilstuna och Trafikverket har stoppat trafiken på sträckan. Tåget ska ha krockat med ett träd och passagerarna evakueras nu.",
+      "description": "En olycka har inträffat mellan Hälleforsnäs och Eskilstuna och Trafikverket har stoppat trafiken på sträckan. Tåget ska ha krockat med ett träd och passagerarna evakuerades under fredagskvällen.",
       "link": "https://www.expressen.se/nyheter/sverige/tag-krockat-med-trad-fast-i-flera-timmar/",
       "guid": "https://www.expressen.se/nyheter/sverige/tag-krockat-med-trad-fast-i-flera-timmar/",
       "image": "",
@@ -444,16 +564,6 @@
       "timestamp": 1797609600000
     },
     {
-      "title": "Maharishi x Timex Air GMT Watch",
-      "description": "",
-      "link": "https://uncrate.com/maharishi-x-timex-air-gmt-watch/",
-      "guid": "https://uncrate.com/maharishi-x-timex-air-gmt-watch/",
-      "image": "https://uncrate.com/assets_c/2026/12/maharishi-x-timex-air-gmt-watch-4-thumb-960xauto-194716.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1797609600000
-    },
-    {
       "title": "Vårdtagare omkom vid brand – boendet skärper rutiner",
       "description": "En rullstolsburen person på Brommagårdens vård- och omsorgsboende omkom i somras vid en brand. Brommagården har nu skärpt sina rutiner.",
       "link": "https://www.mitti.se/stockholm/bromma/vardtagare-omkom-vid-brand-boendet-skarper-rutiner/",
@@ -514,16 +624,6 @@
       "timestamp": 1797608582000
     },
     {
-      "title": "Tyska parlamentet vill utreda förbud mot AFD",
-      "description": "Tyskland ska utreda drastiska draget",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=26193dd3-0290-4bcf-944d-ba591d6838b2",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=26193dd3-0290-4bcf-944d-ba591d6838b2",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797607953000
-    },
-    {
       "title": "Så lång tid tar det att spara till en kontantinsats på Ekerö",
       "description": "År 2015 räckte det med tre års sparande för att kunna köpa en bostad i Ekerö kommun. Nu har den tiden nästan tredubblats.",
       "link": "https://www.mitti.se/stockholm/malaroarna-ekero/sa-lang-tid-tar-det-att-spara-till-en-kontaktinsats-pa-ekero/",
@@ -544,26 +644,6 @@
       "timestamp": 1797607800000
     },
     {
-      "title": "Drottning Silvia lämnar sin post – prinsessan tar över",
-      "description": "Drottning Silvia lämnar över stafettpinnen. Prinsessan Madeleine tar över stiftelsen Childhood nästa år. – Prinsessan blir Childhoods främsta företrädare, säger presschef Charles Mingo Bennström.",
-      "link": "https://www.expressen.se/nyheter/kungligt/drottning-silvia-lamnar-sin-post-prinsessan-tar-over/",
-      "guid": "https://www.expressen.se/nyheter/kungligt/drottning-silvia-lamnar-sin-post-prinsessan-tar-over/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797607744000
-    },
-    {
-      "title": "Hon ersätter Ådahl",
-      "description": "Tar över i finansutskottet",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=e362d2b2-702d-435d-be40-2be3b490d19f",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e362d2b2-702d-435d-be40-2be3b490d19f",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797607653000
-    },
-    {
       "title": "Stinkande paket orsakade utryckning",
       "description": "Räddningstjänst och polis larmades till ett postombud i Vasastan på fredagseftermiddagen efter larm om ett misstänkt pulverpaket som stank.",
       "link": "https://www.mitti.se/stockholm/vasastan-norrmalm/stinkande-paket-orsakade-utryckning/",
@@ -582,16 +662,6 @@
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1797607200000
-    },
-    {
-      "title": "Tonårsflicka häktas efter skjutning i Gävle",
-      "description": "Misstänkt för medhjälp till mordförsök",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=173c288a-e40e-4103-a770-a742775bd0e5",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=173c288a-e40e-4103-a770-a742775bd0e5",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797607138000
     },
     {
       "title": "Nvidia är veckans vinnare – börsvärdet rusade 2 850 miljarder",
@@ -644,16 +714,6 @@
       "timestamp": 1797606339000
     },
     {
-      "title": "Rånare i Tyresö kan ha förväxlat sin måltavla",
-      "description": "Rånarna band paret och utsatte dem för livshotande stickvåld under natten – för att tvinga till sig kryptovaluta. För några veckor sedan sågs två mystiska män röra sig utanför villan, enligt ett Facebookinlägg. Men mycket tyder på att de maskerade gärningsmännen hade valt fel måltavla och de lämnade villan tomhänta, enligt Expressens uppgifter.",
-      "link": "https://www.expressen.se/nyheter/sverige/ranare-kan-ha-forvaxlat-sin-maltavla/",
-      "guid": "https://www.expressen.se/nyheter/sverige/ranare-kan-ha-forvaxlat-sin-maltavla/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797606255000
-    },
-    {
       "title": "Scout Motors ska bygga ny eldriven Audi",
       "description": "För den amerikanska marknaden Nu meddelar Scout Motors att man kommer att bygga en helt ny eldriven Audi-modell för den amerikanska marknaden. Detta kommer att ske i fabriken i South Carolina där man planerar att utöka till en kostnad av 800 miljoner dollar. Målet är att dra igång produktionen någon gång under nästa år. Vad den nya modellen kommer att heta är fortfarande oklart men räkna med att det blir en SUV i den större klassen, och den ska inte vara rädd för lite hårdare tag bland stockar och stenar. Man lovar att det inte bara handlar om en Scout Traveler med Audi-emblem i nosen, utan att den ska kännas som en Audi rakt igenom. Läs vidare och kommentera: https://feber.se/bil/scout-motors-ska-bygga-ny-eldriven-audi/500973/ Läs mer om Scout Motors , Audi , elbil , SUV , South Carolina",
       "link": "https://feber.se/bil/scout-motors-ska-bygga-ny-eldriven-audi/500973/?utm_source=rss&utm_medium=feed",
@@ -661,16 +721,6 @@
       "image": "",
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797606000000
-    },
-    {
-      "title": "RC Tankcam Educational Stem Kit",
-      "description": "",
-      "link": "https://uncrate.com/rc-tankcam-educational-stem-kit/",
-      "guid": "https://uncrate.com/rc-tankcam-educational-stem-kit/",
-      "image": "https://uncrate.com/assets_c/2025/09/rc-tankcam-kit-21-darkened-thumb-960xauto-185765.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
       "timestamp": 1797606000000
     },
     {
@@ -1022,16 +1072,6 @@
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1797597000000
-    },
-    {
-      "title": "RENPHO MorphoScan Nova Smart Scale",
-      "description": "",
-      "link": "https://uncrate.com/renpho-morphoscan-nova-smart-scale/",
-      "guid": "https://uncrate.com/renpho-morphoscan-nova-smart-scale/",
-      "image": "https://uncrate.com/assets_c/2026/11/renpho-scale-2-darkened-thumb-960xauto-194213.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1797596992000
     },
     {
       "title": "Polisens register över eftersöksjägare kan ha läckt",
@@ -1444,16 +1484,6 @@
       "timestamp": 1797586200000
     },
     {
-      "title": "Ukraina angrep Kertjbron igen",
-      "description": "På fredagskvällen rapporterades att bland annat Krimhalvön drabbats av strömavbrott. Det är oklart om ukrainska angrepp ligger bakom avbrottet.",
-      "link": "https://yle.fi/a/7-10110736?origin=rss",
-      "guid": "https://yle.fi/a/7-10110736",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797586053000
-    },
-    {
       "title": "Förvirringen om Yasins spelning på Strawberry: Inget bokat",
       "description": "”Yasin till Strawberry arena” – så lyder texten på rapparens Instagramkonto. Men enligt TT finns ingen spelning bokad.",
       "link": "https://www.mitti.se/stockholm/solna/forvirringen-om-yasins-spelning-pa-strawberry-inget-bokat/",
@@ -1462,16 +1492,6 @@
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797585730000
-    },
-    {
-      "title": "Hämndspiraler ökar bland barn under 15 år – polisen är oroad",
-      "description": "Polisen i Helsingfors utreder flera fall där barn och unga utsätter varandra för gruppvåld.",
-      "link": "https://yle.fi/a/7-10110733?origin=rss",
-      "guid": "https://yle.fi/a/7-10110733",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797585246000
     },
     {
       "title": "Här är julens alla tester – från skinka till chokladask",
@@ -1652,26 +1672,6 @@
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797554496000
-    },
-    {
-      "title": "Micro Microverdi Modular Electric SUV",
-      "description": "",
-      "link": "https://uncrate.com/micro-microverdi-modular-electric-suv/",
-      "guid": "https://uncrate.com/micro-microverdi-modular-electric-suv/",
-      "image": "https://uncrate.com/assets_c/2026/12/micro-microverdi-modular-suv-5-thumb-960xauto-194710.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1797548400000
-    },
-    {
-      "title": "Craighill Chroma Scissors",
-      "description": "",
-      "link": "https://uncrate.com/craighill-chroma-scissors/",
-      "guid": "https://uncrate.com/craighill-chroma-scissors/",
-      "image": "https://uncrate.com/assets_c/2026/12/chroma-scissors-3-darkened-thumb-960xauto-194708.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1797544800000
     },
     {
       "title": "Rekordhöga bostadspriser i Nacka",
