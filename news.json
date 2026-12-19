@@ -1,8 +1,148 @@
 {
-  "updatedAt": "2026-12-19T18:57:37.833Z",
+  "updatedAt": "2026-12-19T23:38:12.356Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Förre ministern avgår efter romansanklagelser med studenter",
+      "description": "Chris Smith, kansler vid University of Cambridge, lämnar sin post tillfälligt efter anklagelser om sexuellt olämpligt beteende mot studenter. Han tillbakavisar anklagelserna – och riktar hård kritik mot universitetsledningen, rapporterar The Guardian .",
+      "link": "https://www.expressen.se/nyheter/varlden/forre-ministern-avgar-efter-romansanklagelser-med-studenter/",
+      "guid": "https://www.expressen.se/nyheter/varlden/forre-ministern-avgar-efter-romansanklagelser-med-studenter/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797722388000
+    },
+    {
+      "title": "Ikoniska skylten säljs",
+      "description": "Hänger över Slussen i Stockholm",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=67ed1954-eca9-452d-96cc-11c13aee092f",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=67ed1954-eca9-452d-96cc-11c13aee092f",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797720000000
+    },
+    {
+      "title": "Stora demonstrationer i Israel – Netanyahu uppmanar till kamp",
+      "description": "Tusentals regeringskritiska demonstranter har intagit Tel Avivs gator. De anklagar den nya regeringen för att vara en ”terrorregering”. – Fortsätt kämpa, säger Benjamin Netanyahu till demonstranterna.",
+      "link": "https://www.expressen.se/nyheter/varlden/stora-demonstrationer-i-israel-netanyahu-uppmanar-till-kamp/",
+      "guid": "https://www.expressen.se/nyheter/varlden/stora-demonstrationer-i-israel-netanyahu-uppmanar-till-kamp/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797719763000
+    },
+    {
+      "title": "Blanda ditt eget julte med kryddor, torkad frukt och helt vanligt svart te",
+      "description": "En vanlig söndag smakar toppen, då hela julen finns i koppen.",
+      "link": "https://yle.fi/a/7-10110761?origin=rss",
+      "guid": "https://yle.fi/a/7-10110761",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797717674000
+    },
+    {
+      "title": "Våldsamma demonstrationer när valförloraren Netanyahu manade sina anhängare ut på gatorna",
+      "description": "Benjamin Netanyahu blev Israels mest långvariga premiärminister innan han förlorade valet i höstas. Nu manar han sina anhängare att protestera.",
+      "link": "https://yle.fi/a/7-10110812?origin=rss",
+      "guid": "https://yle.fi/a/7-10110812",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797715571000
+    },
+    {
+      "title": "Melania Trumps rasande motangrepp",
+      "description": "Kongressledamoten Thomas Massie tror att Donald Trump försöker stoppa Epstein-lagen för Melanias skull. Nu går hon till rasande motangrepp mot Massie. ”Lär dig tala sanning”, skriver hon på X .",
+      "link": "https://www.expressen.se/nyheter/varlden/melania-trumps-rasande-motangrepp/",
+      "guid": "https://www.expressen.se/nyheter/varlden/melania-trumps-rasande-motangrepp/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797715201000
+    },
+    {
+      "title": "Kaos i Israel",
+      "description": "Netanyahu uppmanar till kamp",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=fab41c1c-95f1-4c51-a03e-dfd2e8c3923e",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=fab41c1c-95f1-4c51-a03e-dfd2e8c3923e",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797714640000
+    },
+    {
+      "title": "Kuba svarar på USA:s hot",
+      "description": "Kuba svarar på USA:s hot",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=671d2f7e-b826-4bab-8520-1e7d4a952d09",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=671d2f7e-b826-4bab-8520-1e7d4a952d09",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797713101000
+    },
+    {
+      "title": "Här är en femte (!) gymkedja på ingång – ett stenkast från de andra",
+      "description": "Du kanske trodde att träningsutbudet i Vällingby centrum var fyllt? Dags att tänka om – nu öppnar en femte gymkedja. De olika fastighetsägarna är inte oroliga för överetablering - men har heller ingen dialog med varandra.",
+      "link": "https://www.mitti.se/stockholm/vasterort/har-ar-en-femte-gymkedja-pa-ingang-ett-stenkast-fran-de-andra/",
+      "guid": "a25bf862-1bca-40f5-910a-e942e13db556",
+      "image": "https://static.bonniernews.se/ba/f95dde9f-8e14-43a7-98f1-05484fad2595.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797712638000
+    },
+    {
+      "title": "En dog i bilolycka i Seinäjoki",
+      "description": "",
+      "link": "https://yle.fi/a/7-10110817?origin=rss",
+      "guid": "https://yle.fi/a/7-10110817",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797711926000
+    },
+    {
+      "title": "Lärare avstängd efter Dumpenchatt – sexfantiserade om barn",
+      "description": "I en chatt med sajten Dumpen fantiserade läraren om att ha sex med barn. Nu har läraren stängts av i 30 dagar. – Vi har valt att agera väldigt snabbt, säger Stefan Einarsson, gymnasiechef i Uddevalla kommun.",
+      "link": "https://www.expressen.se/nyheter/sverige/larare-avstangd-efter-dumpenchatt-sexfantiserade-om-barn-/",
+      "guid": "https://www.expressen.se/nyheter/sverige/larare-avstangd-efter-dumpenchatt-sexfantiserade-om-barn-/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797710837000
+    },
+    {
+      "title": "Kraftig brand i flerfamiljshus",
+      "description": "Två förda till sjukhus",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=ad60f312-4ccc-4ebb-a115-77a394dcfd86",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=ad60f312-4ccc-4ebb-a115-77a394dcfd86",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797710719000
+    },
+    {
+      "title": "Väktare dog i arbetet, polisen ber om tips om rån",
+      "description": "Polisen bekräftar för Iltalehti att en väktare som följde efter en misstänkt snattare har dött.",
+      "link": "https://yle.fi/a/7-10110816?origin=rss",
+      "guid": "https://yle.fi/a/7-10110816",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797710354000
+    },
+    {
+      "title": "Hade 793 kilo koppar i bilen",
+      "description": "Stoppades av tullen",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=a138144c-965b-4127-9254-4cc7b031b41b",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=a138144c-965b-4127-9254-4cc7b031b41b",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797709987000
+    },
     {
       "title": "Dubbla badhuslarm – spya och bajs i vattnet",
       "description": "Spya och bajs har ställt till problem på två badhus under lördagen. Nu ska bassängerna ”chockkloreras”. – Det tar död på det värsta, säger en badhuschef till Ystads Allehanda.",
@@ -11,7 +151,47 @@
       "image": "",
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797706047000
+      "timestamp": 1797709970000
+    },
+    {
+      "title": "Hypnotiserades Hitler till att ta makten i Tyskland? Den galna myten som vägrar att dö",
+      "description": "I den nya säsongen av tv-serien ”Babylon Berlin” ska polisen utreda en rad mord kopplade till ett sjukhus, där Hitler enligt uppgift 1918 blev hypnotiserad till att ta makten. Och seriens handling är långt ifrån ren fantasi.",
+      "link": "https://varldenshistoria.se/krig/andra-varldskriget/nazism/hypnotiserades-hitler-till-att-ta-makten-i-tyskland-den-galna-myten-som-vagrar-att-do/",
+      "guid": "c2f47016-70e6-4e05-a0be-b1418a0aedb1",
+      "image": "https://static.bonniernews.se/ba/73e8b4d4-7adc-4ac3-9646-e491e2ef6578.jpeg?width=600",
+      "source": "Världens Historia",
+      "sourceKey": "https://varldenshistoria.se/feed/rss",
+      "timestamp": 1797708600000
+    },
+    {
+      "title": "NYT: USA misstänker ryska spioner för explosionen i Serbien",
+      "description": "Åtminstone 16 människor miste livet och över 1 700 skadades i explosionerna på sprängämnesfabriken förra veckan.",
+      "link": "https://yle.fi/a/7-10110813?origin=rss",
+      "guid": "https://yle.fi/a/7-10110813",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797708026000
+    },
+    {
+      "title": "Handbollsdamerna fick sina motståndare i första kvalfasen: ”Vårt tydliga mål är att vinna gruppen”",
+      "description": "I vår går Finlands damlandslag i handboll in i EM-kvalets första fas. Det sker i form av en kvalturnering som troligtvis spelas i Estland.",
+      "link": "https://yle.fi/a/7-10110815?origin=rss",
+      "guid": "https://yle.fi/a/7-10110815",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797707566000
+    },
+    {
+      "title": "Allt fler Nackabor blir 100 år",
+      "description": "16 nya 100-åringar under 2026",
+      "link": "https://www.mitti.se/stockholm/nacka/allt-fler-nackabor-blir-100-ar/",
+      "guid": "b342246d-d671-4f43-b856-eb609bb77fb3",
+      "image": "https://static.bonniernews.se/ba/806e6775-22d8-456c-b46d-1d4e42632eb1.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797706875000
     },
     {
       "title": "Näringslivsprofil testamenterar allt till kvinnor",
@@ -41,7 +221,7 @@
       "image": "",
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797704922000
+      "timestamp": 1797704921000
     },
     {
       "title": "Märklig målvaktsepisod i Sports förlust – Härkönen dök inte upp till sista perioden, Ortio släppte in enda skottet han fick mot sig",
@@ -75,7 +255,7 @@
     },
     {
       "title": "Amerikansk underrättelsetjänst pekar ut Ryssland bakom attack i Serbien",
-      "description": "USA:s underrättelsetjänst pekar nu ut Ryssland för explosionerna i Serbien, enligt källor till New York Times .",
+      "description": "USA:s underrättelsetjänst pekar nu ut Ryssland för explosionerna i Serbien, enligt källor till New York Times . Varken Ryssland, USA eller Serbien har kommenterat uppgifterna.",
       "link": "https://www.expressen.se/nyheter/varlden/amerikansk-underrattelsetjanst-pekar-ut-ryssland-bakom-attack-i-serbien/",
       "guid": "https://www.expressen.se/nyheter/varlden/amerikansk-underrattelsetjanst-pekar-ut-ryssland-bakom-attack-i-serbien/",
       "image": "",
@@ -494,16 +674,6 @@
       "timestamp": 1797678000000
     },
     {
-      "title": "Butiksrekord",
-      "description": "61 miljoner kronor – på en dag",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=b2c96256-e1d0-48d1-9a4d-ef98a613f07f",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b2c96256-e1d0-48d1-9a4d-ef98a613f07f",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797677964000
-    },
-    {
       "title": "”Borde ha varnat 84-årig kund”: Nordea förlorar i HD",
       "description": "Nordea förlorar ett mål i Högsta domstolen. HD slår fast att banken borde ha varnat en 84-årig kund i ett miljonbedrägeri. Ärendet handlar om en man, då 84 år gammal, som förde över 2,2 miljoner norska kronor till bedragare. Nordeas systemslog larm vid den första överföringen, men banken lät ändå transaktionen gå igenom utan att […]",
       "link": "https://www.dagensps.se/privatekonomi/borde-ha-varnat-84-arig-kund-nordea-forlorar-i-hd/",
@@ -512,26 +682,6 @@
       "source": "Dagens PS",
       "sourceKey": "https://www.dagensps.se/feed",
       "timestamp": 1797677409000
-    },
-    {
-      "title": "Tågolycka",
-      "description": "Tågtrafiken står still",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=4a8e41bd-55d7-4d28-9d42-72637afaa290",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=4a8e41bd-55d7-4d28-9d42-72637afaa290",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797675380000
-    },
-    {
-      "title": "Här dyker älg upp – mitt i direktsändning",
-      "description": "Överrumplas i Alaska – reporterns reaktion",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/har-dyker-algen-upp--mitt-i-direktsandning-",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/har-dyker-algen-upp--mitt-i-direktsandning-",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797675378000
     },
     {
       "title": "Slopulism och hackpocalypse – orden som spås ta över",
@@ -594,36 +744,6 @@
       "timestamp": 1797674160000
     },
     {
-      "title": "Uppdaterar halkvarning",
-      "description": "SMHI: ”Kör försiktigt”",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=905b7924-9121-484b-8956-e4293689177d",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=905b7924-9121-484b-8956-e4293689177d",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797673703000
-    },
-    {
-      "title": "Investeringen som kapar elkostnaden med 20 000 kronor",
-      "description": "Bergvärme är en dyr investering men kapar elkostnaden med omkring 20 000 kronor per år jämfört med direktverkande el. Den gör åtgärden till den mest effektiva för att minska elkostnaden för en villa som är 150 kvadratmeter eller större. – Och det kommer med stor sannolikhet att göra huset mer attraktivt, säger Anders Stenkrona, privatekonom hos Nordea.",
-      "link": "https://www.expressen.se/nyheter/sverige/investeringen-som-kapar-elkostnaden-med-20-000-kronor/",
-      "guid": "https://www.expressen.se/nyheter/sverige/investeringen-som-kapar-elkostnaden-med-20-000-kronor/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797672542000
-    },
-    {
-      "title": "Kebabrulle för 269 kronor i Malmö – om priset hade följt elprisutvecklingen",
-      "description": "269 kronor för en kebabrulle – så mycket skulle den kosta i Malmö om kebabpriset följde elpriset. Restaurangägaren Rashid Ahmad har redan behövt höja priset på menyn efter en chockerande hög elräkning i november. – Jag har inte de marginalerna, säger Rashid Ahmad i Vislanda.",
-      "link": "https://www.expressen.se/nyheter/sverige/kebabrulle-for-269-kronor-i-malmo-om-priset-hade-foljt-elprisutvecklingen/",
-      "guid": "https://www.expressen.se/nyheter/sverige/kebabrulle-for-269-kronor-i-malmo-om-priset-hade-foljt-elprisutvecklingen/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797672450000
-    },
-    {
       "title": "Danmark lär av Ukraina: Drönare i stället för stridsvagnar",
       "description": "Medan Sverige fortsätter satsa traditionellt väljer Danmark nu bort fler stridsvagnar för att i stället satsa mer på drönare. Det danska försvaret frångår sin ursprungliga plan att skaffa fler stridsvagnar, främst med bakgrund i nya erfarenheter från Ukraina och landets metoder att försvara sig mot Ryssland. Danmark kommer framöver att prioritera fler drönare och system […]",
       "link": "https://www.dagensps.se/varlden/danmark-lar-av-ukraina-dronare-i-stallet-for-stridsvagnar/",
@@ -664,16 +784,6 @@
       "timestamp": 1797671040000
     },
     {
-      "title": "Flera medborgarinitiativ begravs i utskotten: ”Problematiskt när politikerna ignorerar medborgarna”",
-      "description": "Bara åtta medborgarinitiativ har godkänts. ”Politikerna måste våga ta debatten”, säger forskaren Henrik Serup Christensen.",
-      "link": "https://yle.fi/a/7-10110524?origin=rss",
-      "guid": "https://yle.fi/a/7-10110524",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797670830000
-    },
-    {
       "title": "Miljontals lider av psoriasis – nu har forskare gjort en häpnadsväckande upptäckt om sjukdomen, som kan få stor betydelse för patienter",
       "description": "Eksemsjukdomar som psoriasis tenderar att återkomma på samma områden om och om igen, till stor frustration för de drabbade. Nu har forskare kommit underfund med varför – och tror att upptäckten kan leda till nya, effektivare behandlingar.",
       "link": "https://illvet.se/halsa/miljontals-lider-av-psoriasis-nu-har-forskare-gjort-en-hapnadsvackande-upptackt-om-sjukdomen-som-kan-fa-stor-betydelse-for-patienter",
@@ -692,26 +802,6 @@
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1797670800000
-    },
-    {
-      "title": "Polisen utreder misstänkt miljöbrott i Korsholm – viktiga träd för flygekorren förstördes på datacenterområde",
-      "description": "Enligt Tillstånds- och tillsynsverket kapades färdvägen till ett område där flygekorren fortplantar sig. Polisen har inlett en förundersökning i ärendet.",
-      "link": "https://yle.fi/a/7-10110720?origin=rss",
-      "guid": "https://yle.fi/a/7-10110720",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797670670000
-    },
-    {
-      "title": "Kristersson: C kommer ”utan tvekan” förhandla med SD",
-      "description": "Den långa valhösten slutade med att C klev in i en borgerlig regering. Nu får partiet vara redo att samarbeta med SD, enligt Kristersson. – Självklart. Utan tvekan, säger han till Aftonbladet.",
-      "link": "https://www.expressen.se/nyheter/politik/kristersson-c-kommer-utan-tvekan-forhandla-med-sd/",
-      "guid": "https://www.expressen.se/nyheter/politik/kristersson-c-kommer-utan-tvekan-forhandla-med-sd/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797669976000
     },
     {
       "title": "Hjärnan bakom miljonbedrägerier: Svensk greps i Spanien",
@@ -734,16 +824,6 @@
       "timestamp": 1797668160000
     },
     {
-      "title": "Ett par riktigt bra långkalsonger och lediga dagar önskar Axel Åhman till jul",
-      "description": "På Strömsö samlas gäster till bastu och samtal kring småbarnsjul, saknad och hopp i orostider. Axel Åhman, Erja Ekholm och Antti Kuronen är tre av gästerna.",
-      "link": "https://yle.fi/a/7-10110271?origin=rss",
-      "guid": "https://yle.fi/a/7-10110271",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797667214000
-    },
-    {
       "title": "Nevera - bilen som gjorde allt möjligt",
       "description": "Det har hänt mycket i Mates liv senaste åren Vad som började som en idé i ett litet garage har i dag vuxit till något betydligt större. Mate Rimacs resa är verkligen inspirerande och han känns verkligen som rätt man på rätt plats - en riktig biltok som brinner för det han gör och som inte är på det där fyrkantiga och tråkiga sättet. Den egna eldrivna superbilen Nevera må inte ha blivit någon säljsuccé, men det var den som gjorde allt det som Rimac är i dag möjligt. I det här klippet blickar Mate tillbaka på resan hittills. Bland de inlänkade artiklarna nedan hittar ni bland annat Mates elkonverterade BMW E30 som vi skrev om för 16 år sedan. Läs vidare och kommentera: https://feber.se/bil/nevera---bilen-som-gjorde-allt-mojligt/501004/ Läs mer om Rimac Nevera , Mate Rimac , superbil , elbil , start , början , historia , Nevera",
       "link": "https://feber.se/bil/nevera---bilen-som-gjorde-allt-mojligt/501004/?utm_source=rss&utm_medium=feed",
@@ -764,46 +844,6 @@
       "timestamp": 1797667200000
     },
     {
-      "title": "Mäktiga C-familjen drev på högergir: ”Konspirationsteorin”",
-      "description": "Den inflytelserika C-familjen Källström skämtar om att de tillhör ”von Papen-Centern”. Som opinionsbildare drev de på för den högergir som de tror att Elisabeth Thand Ringqvist var ute efter hela tiden. – Jag tror att konspirationsteorin är sann, säger ledarskribenten Karin Källström till DN .",
-      "link": "https://www.expressen.se/nyheter/sverige/maktiga-c-familjen--drev-pa-hogergir--konspirationsteorin/",
-      "guid": "https://www.expressen.se/nyheter/sverige/maktiga-c-familjen--drev-pa-hogergir--konspirationsteorin/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797666742000
-    },
-    {
-      "title": "Åklagaren före intrånget: Risk för brott mot Busch",
-      "description": "En okänd man trängde sig in i utrikesminister Ebba Buschs hem i början av december. Nu kan Expressen avslöja att det då, sedan flera månader, var känt för polisen att hon riskerade utsättas för brott av en annan man: en tvångsvårdad barnläkare med en historia av förföljelser och sexuella ofredanden som fått kontaktförbud mot KD-ledaren. Trots det ska Säkerhetspolisens livvakter ha lämnat henne ensam med sina barn.",
-      "link": "https://www.expressen.se/nyheter/aklagaren-fore-intranget-risk-for-brott-mot-busch/",
-      "guid": "https://www.expressen.se/nyheter/aklagaren-fore-intranget-risk-for-brott-mot-busch/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797664406000
-    },
-    {
-      "title": "Sebastian Ahos läckra mål fick Colorados målvakt att bli irriterad: ”Jäkla surt, vet varför den går in”",
-      "description": "Carolina vann prestigemötet med Colorado i Denver och Sebastian Aho var helt avgörande. Ett vackert mål och en avgörande tekningsseger bäddade för vinsten.",
-      "link": "https://yle.fi/a/7-10110800?origin=rss",
-      "guid": "https://yle.fi/a/7-10110800",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797664119000
-    },
-    {
-      "title": "Nya regler för alkoholgåvor från utlandsresan: En vinflaska är skattefri, två beskattas",
-      "description": "Alkohol som du köper i ett annat EU-land för att ge bort kan nu bli dyrare och krångligare att ta hem. Men Sverigebåtarnas taxfreeinköp berörs inte.",
-      "link": "https://yle.fi/a/7-10110704?origin=rss",
-      "guid": "https://yle.fi/a/7-10110704",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797663850000
-    },
-    {
       "title": "Julgransfeber – snö och jättetomte ramar in rusningen",
       "description": "Juletid - då letar många efter den perfekta granen. I år är rödgranarna särskilt fina. I alla fall om man får tro en av granförsäljarna Mitt i har talat med.",
       "link": "https://www.mitti.se/stockholm/osteraker/julgransfeber-sno-och-jattetomte-ramar-in-rusningen/",
@@ -812,16 +852,6 @@
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797663660000
-    },
-    {
-      "title": "Dyrt på Tomasmarknaden trots att potatisen för 20 euro verkar vara en myt",
-      "description": "Tomasmarknaden pågår för 33:e gången på Senatstorget i centrala Helsingfors. Priserna kan upplevas höga, men många kunder är ändå nöjda.",
-      "link": "https://yle.fi/a/7-10110690?origin=rss",
-      "guid": "https://yle.fi/a/7-10110690",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797663618000
     },
     {
       "title": "Spela Call of Duty: Modern Warfare 4",
@@ -1642,26 +1672,6 @@
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797590859000
-    },
-    {
-      "title": "Oliver sitter i rullstol – här får han äntligen springa",
-      "description": "Idrott är för alla – den filosofin har Norrbacka HIF, Sveriges äldsta parasportförening som nu har fyllt 70. Mitt i hängde med på ett flåsigt pass i Solnahallen – där glädjen kommer av bara farten.",
-      "link": "https://www.mitti.se/stockholm/solna/oliver-sitter-i-rullstol-har-far-han-antligen-springa/",
-      "guid": "8dc6f04f-d872-4049-9f9d-e726fe62a39f",
-      "image": "https://static.bonniernews.se/ba/458c275e-30b0-4ad6-a2dc-2d8b25f6aeee.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797590184000
-    },
-    {
-      "title": "Patti Smith inviger kulturscenen i Hjorthagen",
-      "description": "Rocklegenden Patti Smith utökar till fyra kvällar när den nya kulturscenen i Hjorthagen invigs nästa år.",
-      "link": "https://www.mitti.se/stockholm/ostermalm/patti-smith-inviger-kulturscenen-i-hjorthagen/",
-      "guid": "4d4234e6-4bcf-4033-ba87-acd2ffbe0305",
-      "image": "https://static.bonniernews.se/ba/34273f60-efc4-4d19-9aa8-478cd7ceb13b.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797589744000
     },
     {
       "title": "Svårare att få passande jobb med examen inom it och data",
@@ -2712,16 +2722,6 @@
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797123340000
-    },
-    {
-      "title": "”Dela en hundvalp och odla en fågel i hästgödsel”: 10 galna huskurer från 1500-talets bästsäljare",
-      "description": "År 1579 samlade den engelske författaren Thomas Lupton århundraden av folktro och gamla läkarråd i uppslagsverket ”A Thousand Notable Things”. Boken blev en enorm succé – trots att många av råden idag skulle leda den som följde dem direkt i fängelse.",
-      "link": "https://varldenshistoria.se/kultur/dela-en-hundvalp-och-odla-en-fagel-i-hastgodsel-10-galna-huskurer-fran-1500-talets-bastsaljare/",
-      "guid": "95f88901-5adc-4af0-a16e-83e10363b443",
-      "image": "https://static.bonniernews.se/ba/ee6c5e80-3c0e-45d1-97f6-f95006b0b7b7.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1797103800000
     },
     {
       "title": "Kålrotsgratäng med panko- och parmesantäcke",
