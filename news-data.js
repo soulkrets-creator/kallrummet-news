@@ -1,8 +1,308 @@
 window.KALLRUMMET_NEWS_CACHE = {
-  "updatedAt": "2026-12-20T14:57:00.411Z",
+  "updatedAt": "2026-12-20T18:58:58.152Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Blixtbyggde nya fartgupp på Gamla Skurubron",
+      "description": "Efter fortkörningar har nya farthinder byggts på Gamla Skurubron. Nu uppmanar Trafikverket alla att följa hastighetsgränsen.",
+      "link": "https://www.mitti.se/stockholm/nacka/blixtbyggde-nya-fartgupp-pa-gamla-skurubron/",
+      "guid": "527a8024-1c96-482a-89de-6cbdea25fbdf",
+      "image": "https://static.bonniernews.se/ba/828dd613-2c52-4d25-85c6-0b6afabf2c85.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797792949000
+    },
+    {
+      "title": "Gasa på, dra i bromsen eller spåra ut – vi presenterar teorier kring AI-hotet",
+      "description": "Det talas mycket om hotet från AI. Vi listade några varningar och teorier om hur framtiden kan se ut.",
+      "link": "https://yle.fi/a/7-10110809?origin=rss",
+      "guid": "https://yle.fi/a/7-10110809",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797792314000
+    },
+    {
+      "title": "Expressens adventschatt",
+      "description": "Har du under året gjort något som inte var så snällt? Kanske du gjort sönder saker, sagt något dumt eller skällt. Är du rädd att tomten inte kommer ge dig en klapp? Lösningen finns i Expressens app.",
+      "link": "https://www.expressen.se/nyheter/sverige/expressens-adventschatt/",
+      "guid": "https://www.expressen.se/nyheter/sverige/expressens-adventschatt/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797792220000
+    },
+    {
+      "title": "Dataläcka hos Ikea",
+      "description": "Kunder i Sverige drabbade",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=0d395ef4-23a3-4361-a03d-2e1d4ee856e8",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=0d395ef4-23a3-4361-a03d-2e1d4ee856e8",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797791804000
+    },
+    {
+      "title": "Jätteprotest till stöd för Hizbollah i Libanon",
+      "description": "Omkring 200 000 anhängare till den Iranstödda shiamilisen Hizbollah protesterade på söndagen i Beirut mot regeringens krav på att avväpna organisationen.",
+      "link": "https://yle.fi/a/7-10110837?origin=rss",
+      "guid": "https://yle.fi/a/7-10110837",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797791642000
+    },
+    {
+      "title": "Så här regnigt blir det fram till jul",
+      "description": "Milt väder utlovas under början av veckan. Måndagen kan bli regnig eller snöig.",
+      "link": "https://yle.fi/a/7-10110838?origin=rss",
+      "guid": "https://yle.fi/a/7-10110838",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797791300000
+    },
+    {
+      "title": "Alla nobbar Zelenskyj – tom stol i Washington",
+      "description": "Den ukrainska ambassadörsrollen i USA har varit ledig i ett halvår. Och ingen vill ha den. Alla Zelenskyjs kandidater har tackat nej, enligt uppgifter till FT .",
+      "link": "https://www.expressen.se/nyheter/varlden/alla-nobbar-zelenskyj-tom-stol-i-washington/",
+      "guid": "https://www.expressen.se/nyheter/varlden/alla-nobbar-zelenskyj-tom-stol-i-washington/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797790770000
+    },
+    {
+      "title": "Freja, 22, drabbad av POTS: ”Väntar på ett mirakel”",
+      "description": "När hjärtat började rusa trodde Freja Stenberg att det var stress. Sen blev symtomen fler – och värre. Det visade sig att 22-åringen drabbats av en ovanlig diagnos.",
+      "link": "https://www.expressen.se/nyheter/sverige/freja-22-drabbad-av-pots-vantar-pa-ett-mirakel/",
+      "guid": "https://www.expressen.se/nyheter/sverige/freja-22-drabbad-av-pots-vantar-pa-ett-mirakel/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797790272000
+    },
+    {
+      "title": "Eduard Hallberg flyttas upp på pallen i efterhand – fransk konkurrent gav upp sin andraplats",
+      "description": "Antoine Azzolin avstod frivilligt från sin andraplats i Val d'Isère efter att ha passerat en port på fel sida.",
+      "link": "https://yle.fi/a/7-10110839?origin=rss",
+      "guid": "https://yle.fi/a/7-10110839",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797790190000
+    },
+    {
+      "title": "Elnätsavgifter kan sänkas",
+      "description": "Kanske runt 2085 någon gång Myndigheter tycker att det börjar bli dags att begränsa elnätsbolagens vinster. Därför vill de införa strängare regler för hur mycket elnätsbolagen får dra, så det inte blir så tokiga elräkningar med jämna mellanrum. Dock ska man nog inte hålla andan, då Sveriges Radio rapporterar att det i värsta fall kan dröja till år 2085 innan de nya reglerna får full effekt. Anledningen till det är att elnätsmarknaden fungerar som ett monopol där kunderna inte kan välja leverantör. Både Konkurrensverket och Energimarknadsinspektionen (Ei) anser att dagens system tillåter elnätsbolagen att ta ut för stora vinster genom höga intäktstak. Men då tidsplanen främst påverkas av hur snabbt bolagen gör investeringar i nya nät lär det dröja ett tag innan det kan bli verklighet. Energimarknadsinspektionen hoppas att effekterna ska märkas tidigare än så, men säger också att man som kund inte bör räkna med några kraftiga sänkningar av elnätsavgifterna på kort sikt. Du kan alltså lugnt fortsätta att betala elnätsräkningen ett tag till. Läs vidare och kommentera: https://feber.se/samhalle/elnatsavgifter-kan-sankas/501032/ Läs mer om Konkurrensverket , Energimarknadsinspektionen , elnät , elnätsavgift , elnätsbolag",
+      "link": "https://feber.se/samhalle/elnatsavgifter-kan-sankas/501032/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/samhalle/elnatsavgifter-kan-sankas/501032/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797789600000
+    },
+    {
+      "title": "Politiker ”mejlbombas” om elskatten",
+      "description": "Han säger att hans mejl ”i princip kraschat” i och med kampanjen. En kampanj mot de höga elavgifterna har spridits i sociala medier och lett till att politiker i olika utskott fått ta emot mängder av mejl. Man blir fullständigt nedbombad, säger riksdagsledamoten Isak From (S), som sitter i näringsutskottet, till Aftonbladet. Han säger att […]",
+      "link": "https://www.dagensps.se/privatekonomi/politiker-mejlbombas-om-elskatten/",
+      "guid": "https://www.dagensps.se/?p=1704316",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/en-natkampanj-for-att-sanka-elskatten-ha.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797788138000
+    },
+    {
+      "title": "Kanel, socker och smör är passé: Nu vill kunder ha julgröt med lyxkänsla",
+      "description": "Julgröten har fått en ny, mer dekorerad skepnad. Vi frågade företagare och kunder varför den lyxigare julgröten lockar.",
+      "link": "https://yle.fi/a/7-10110230?origin=rss",
+      "guid": "https://yle.fi/a/7-10110230",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797787814000
+    },
+    {
+      "title": "Vägen herrelös i 45 år – miljonsmäll för villaägare och kommun",
+      "description": "Snöröjningen uteblev och garage byggdes över avloppsledningen när Kommendörsvägen var herrelös i 45 år. Nu tvingas ett tiotal villaägare och kommunen betala omkring 4 miljoner när tomter grävs upp och en ny avloppsledning dras.",
+      "link": "https://www.mitti.se/stockholm/nacka/vagen-herrelos-i-45-ar-miljonsmall-for-villaagare-och-kommun/",
+      "guid": "b2766328-a731-4836-8152-a8421d6fa27c",
+      "image": "https://static.bonniernews.se/ba/98f1068f-5b81-450a-9cf0-eda3f65b246a.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797787200000
+    },
+    {
+      "title": "Dags för ny uppskjutning av Starship",
+      "description": "SpaceX jätteraket lyfter mot rymden ikväll Ovan syns en bild på hur det såg ut när SpaceX transporterade den övre delen av Starship till uppskjutningsrampen på sin rymdbas Starsbase inför kvällens 16:e testflygning av jättefarkosten. Kvällens Starship-flygning påminner om den senaste flygningen då SpaceX planerade att fånga upp både startraketen Super Heavy och huvudfarkosten Ship med hjälp av robotarmar på SpaceX rymdbas Starbase i Texas. Senast det begav sig bommade SpaceX att fånga upp Super Heavy, något man siktar på att göra bättre den här gången. Uppskjutningsfönstret för Starship öppnar klockan 22:00 ikväll. Ni kan följa uppskjutningen live från SpaceX hemsida eller X-konto. Det går även att följa via flera kanaler på YouTube, bland annat svenska SpaceflightSweden, vars stream hittas inbäddad nedan. Landningen av Starships huvudfarkost är planerad att ske cirka 22 timmar efter uppskjutningen. Även den sänds via SpaceX hemsida och X-konto samt YouTube via privata streamers. Ni hittar SpaceflightSweden sändning nedan. Läs vidare och kommentera: https://feber.se/vetenskap/dags-for-ny-uppskjutning-av-starship/501026/ Läs mer om SpaceX , Starship , Super Heavy , Starbase , raket",
+      "link": "https://feber.se/vetenskap/dags-for-ny-uppskjutning-av-starship/501026/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/vetenskap/dags-for-ny-uppskjutning-av-starship/501026/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797786000000
+    },
+    {
+      "title": "Ny finländsk hockeyliga på gång – sex klubbar söker samarbete med NHL",
+      "description": "HIFK och Jokerit är med bland de sex klubbar som vill lämna FM-ligan. Den nya serien ska starta hösten 2027.",
+      "link": "https://yle.fi/a/7-10110836?origin=rss",
+      "guid": "https://yle.fi/a/7-10110836",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797785986000
+    },
+    {
+      "title": "Lastbil i brand på E4",
+      "description": "Stopp på E4",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=2565e9ae-fc7d-4b72-85ab-cc78ae09b84e",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=2565e9ae-fc7d-4b72-85ab-cc78ae09b84e",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797783980000
+    },
+    {
+      "title": "Apotek larmar: Covidtesterna är slut",
+      "description": "”Var inte beredda”",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=a1509410-b07b-4923-8811-d18328d7d57f",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=a1509410-b07b-4923-8811-d18328d7d57f",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797783718000
+    },
+    {
+      "title": "Läkaren som kallades in för att rädda Olivia Oras: ”Jag sa att patienten måste flyttas härifrån”",
+      "description": "Anestesiologen Eero Näveri säger att han är en av flera misstänkta i fallet med Olivia Oras död. Han förnekar att han har gjort sig skyldig till brott.",
+      "link": "https://yle.fi/a/7-10110741?origin=rss",
+      "guid": "https://yle.fi/a/7-10110741",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797783035000
+    },
+    {
+      "title": "Officersfamiljernas dolda liv: ”Vi skaffade kodord”",
+      "description": "Ett enda ord i ett vanligt sms räcker. Då vet Matilda Kullengren att maken, specialistofficer i Försvarsmakten, inte är tillgänglig – och att hon får ta barnen och vardagen tills att han är tillbaka. – Vi skaffade kodord så att jag skulle förstå att han inte går att nå.",
+      "link": "https://www.expressen.se/nyheter/sverige/officersfamiljernas-dolda-liv-vi-skaffade-kodord/",
+      "guid": "https://www.expressen.se/nyheter/sverige/officersfamiljernas-dolda-liv-vi-skaffade-kodord/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797782679000
+    },
+    {
+      "title": "SaiPa för tungt för Jokerit",
+      "description": "Gästerna förlängde sin segersvit och gick förbi JYP i tabellen.",
+      "link": "https://yle.fi/a/7-10110835?origin=rss",
+      "guid": "https://yle.fi/a/7-10110835",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797782667000
+    },
+    {
+      "title": "Så mycket el drar ditt PlayStation 5",
+      "description": "Knappast boven bakom elräkningen Sedan Grand Theft Auto VI släpptes har man säkert haft igång sin PlayStation 5 lite mer än vanligt. Folket från Engadget har räknat på vad det faktiskt kostar att köra konsolen, och det visar sig att det inte handlar om några större summor. Räkneexemplet bygger på Sonys egen siffra på ungefär 217 watt när du spelar. Om vi översätter det till svenska förhållanden och räknar med ett totalt elpris på omkring 2 kronor per kWh (inklusive skatt, moms och nätavgift) går det åt runt 0,65 kWh om du spelar tre timmar om dagen. Det blir ungefär 1,30 kronor om dagen, knappt 40 kronor i månaden och runt 475 kronor på ett år. Viloläget gör inte heller någon större skillnad, inte ens med alla standby-funktioner påslagna. Under dygnets övriga 21 timmar handlar det om runt 6 kronor i månaden. Elpriset varierar som bekant kraftigt beroende på vilket elområde du bor i och vilket avtal du har, men även med högre priser blir skillnaden liten. Jämför man det med vad en värmepump eller ett elelement drar kan man ju fortsätta spela med gott samvete. Läs vidare och kommentera: https://feber.se/spel/sa-mycket-el-drar-ditt-playstation-5/501034/ Läs mer om PlayStation 5 , Grand Theft Auto VI , spelkonsol , elförbrukning , elpris , elräkning",
+      "link": "https://feber.se/spel/sa-mycket-el-drar-ditt-playstation-5/501034/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/spel/sa-mycket-el-drar-ditt-playstation-5/501034/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797782400000
+    },
+    {
+      "title": "20-åring blottade sig för kollegor – åtalas",
+      "description": "En man i 20-årsåldern har åtalats misstänkt för att systematiskt ha utsatt sju kvinnliga kollegor för sexuella ofredanden på en större arbetsplats i Järfälla.",
+      "link": "https://www.mitti.se/stockholm/jarfalla/20-aring-blottade-sig-for-kollegor-atalas/",
+      "guid": "994d486d-0b06-43e5-a99b-7d13cbd19889",
+      "image": "https://static.bonniernews.se/ba/394c76a5-2087-48d6-9316-48ade2755abf.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797782400000
+    },
+    {
+      "title": "Därför blir virkeshögar liggande i Vaxholm",
+      "description": "Oklart när skogsarbeten kan återupptas i Vaxholm.",
+      "link": "https://www.mitti.se/stockholm/vaxholm/darfor-blir-virkeshogar-liggande-i-vaxholm/",
+      "guid": "6908811f-69a3-40a9-8bfe-d3d610397456",
+      "image": "https://static.bonniernews.se/ba/0e16246f-2133-4e9e-b751-4811ae64a295.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797782160000
+    },
+    {
+      "title": "Dadgostar i jultal: Vi krävde respekt av C",
+      "description": "Vänsterledaren Nooshi Dadgostar ger en känga till Centerpartiet i sitt jultal. Hon upprepar också att partiet vill se ”Sverigepriser” på el och låta staten ta kontroll över elnäten.",
+      "link": "https://www.expressen.se/nyheter/politik/dadgostar-i-jultal-vi-kravde-respekt-av-c/",
+      "guid": "https://www.expressen.se/nyheter/politik/dadgostar-i-jultal-vi-kravde-respekt-av-c/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797781245000
+    },
+    {
+      "title": "Farlig signal från Moskva: Putinregimen vill resa statyn över sovjetiska polisstatens fader igen",
+      "description": "Ryssland vill hedra hemliga polisens grundare genom att ställa tillbaka hans staty i Moskva. Utvecklingen avslöjar säkerhetsapparatens allt större inflytande i landet.",
+      "link": "https://yle.fi/a/7-10110830?origin=rss",
+      "guid": "https://yle.fi/a/7-10110830",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797781038000
+    },
+    {
+      "title": "Satt fängslad i 15 år – nu benådas Christoffer, 45",
+      "description": "Christoffer Ekelund dömdes till 28 års fängelse i Kambodja. Men veckan före jul fick familjen beskedet: Han benådas av regeringen. – Eufori. Stark eufori, säger hans mamma Ingela Ekelund.",
+      "link": "https://www.expressen.se/nyheter/sverige/satt-fangslad-i-15-ar-nu-benadas-christoffer-45/",
+      "guid": "https://www.expressen.se/nyheter/sverige/satt-fangslad-i-15-ar-nu-benadas-christoffer-45/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797779717000
+    },
+    {
+      "title": "George Lucas blir actionfigur",
+      "description": "Dags att komplettera din Star Wars-samling Hasbro har visat upp en ny actionfigur som avbildar Star Wars skapare George Lucas, något som kanske kan vara intressant för dem som vill utöka sin Star Wars-samling. Hasbros nya George Lucas-figur kommer att släppas i två olika versioner, varav en bara kommer att säljas på Star Wars Celebration i Los Angeles 1-4 april nästa år där man kommer att uppmärksamma Star Wars 50-årsjubileum. Till den modellen, se bildspel nedan, medföljer både filmkamera, regissörsstol och en förpackning som ser ut som Star Wars originalmanuskript. Högst upp i artikeln syns den modell som kommer att säljas i butik, som inte har alla de tillbehör som jubileumsmodellen har. Det finns inga uppgifter om vad någon av modellerna kommer att kosta när de blir tillgängliga i april nästa år. Läs vidare och kommentera: https://feber.se/film/george-lucas-blir-actionfigur/501030/ Läs mer om Hasbro , George Lucas , actionfigur , Star Wars Celebration , leksak",
+      "link": "https://feber.se/film/george-lucas-blir-actionfigur/501030/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/film/george-lucas-blir-actionfigur/501030/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1797778800000
+    },
+    {
+      "title": "Ett stycke våldsam historia låg gömt under golvet i tusentals år: Kan ändra vår förståelse av dåtidens människor",
+      "description": "En grupp arkeologer har undersökt kvarlevorna av nästan 200 människor från järnåldern och gjort en häpnadsväckande upptäckt om hur döda människor hanterades. Särskilt en av berättelserna väcker uppmärksamhet.",
+      "link": "https://varldenshistoria.se/kultur/arkeologi/ett-stycke-valdsam-historia-lag-gomt-under-golvet-i-tusentals-ar-kan-andra-var-forstaelse-av-datidens-manniskor/",
+      "guid": "4497c7eb-7294-4c8c-9339-330c64b6f55b",
+      "image": "https://static.bonniernews.se/ba/658de6cc-e4b5-4633-8675-9b8467883c4d.jpeg?width=600",
+      "source": "Världens Historia",
+      "sourceKey": "https://varldenshistoria.se/feed/rss",
+      "timestamp": 1797778800000
+    },
+    {
+      "title": "Revbensspjäll till jul – recept och tips",
+      "description": "Kryddigt goda och saftiga revbensspjäll är ett välkommet inslag på julbordet. Vi har samlat några riktigt bra recept och tipsar om knepen som gör dem ännu godare.",
+      "link": "https://alltommat.expressen.se/artiklar/revbensspjall-till-jul-recept-och-tips-/",
+      "guid": "https://alltommat.expressen.se/artiklar/revbensspjall-till-jul-recept-och-tips-/",
+      "image": "",
+      "source": "Allt om Mat",
+      "sourceKey": "https://feeds.expressen.se/alltommat/",
+      "timestamp": 1797778800000
+    },
+    {
+      "title": "Kan en muslim städa en svensk kyrka: Avgörs i januari",
+      "description": "Frågan kan synas udda och borde vara det. Likväl ska det nu avgöras om man kan städa en svensk kyrka om man är muslim. Det är en muslimsk kvinna som gjort en anmälan till Diskrimineringsombudsmannen, DO. Kvinnan gör det sedan en församling i norra Skåne krävt medlemskap i Svenska kyrkan för ett jobb som lokalvårdare […]",
+      "link": "https://www.dagensps.se/privatekonomi/kan-en-muslim-stada-en-svensk-kyrka-avgors-i-januari/",
+      "guid": "https://www.dagensps.se/?p=1704298",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/sdlls4e7jxqp8u-nh-300x300.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797778646000
+    },
     {
       "title": "Allt fler bilar lappas – här är den vanligaste synden",
       "description": "De senaste två åren har antalet utfärdade p-böter ökat i Sollentuna kommun. Och den trenden tycks hålla i sig även i år.",
@@ -75,7 +375,7 @@ window.KALLRUMMET_NEWS_CACHE = {
     },
     {
       "title": "Xbox gör Halo-film och Warcraft-serie",
-      "description": "Transmedia på riktigt nu då? Xbox och Skydance har nu inofficiellt bekräftat att de samarbetar på att filmatisera två av Microsofts största varumärken. Det handlar om en Halo-långfilm och en Warcraft-serie. Halo-filmen ska göras i samarbete med Halo-skaparna själva, men några mer konkreta detaljer än så finns inte för tillfället. Warcraft-serien ska dock göras av Kilter Films, vilket är teamet bakom succéserien Fallout, med Jonathan Nolan och Lisa Joy som exekutiva producenter. När den här serien är tänkt att ha premiär är dock högst oklart i skrivande stund. Läs vidare och kommentera: https://feber.se/film/xbox-gor-halo-film-och-warcraft-serie/501028/ Läs mer om Xbox , Halo , Warcraft , Skydance , Fallout , Kilter Films",
+      "description": "Transmedia på riktigt nu då? Xbox och Skydance har nu inofficiellt bekräftat att de samarbetar på att filmatisera två av Microsofts största varumärken. Det handlar om en Halo-långfilm och en Warcraft-serie. Halo-filmen ska göras i samarbete med nuvarande Halo-skaparna (Halo Studios) själva, men några mer konkreta detaljer än så finns inte för tillfället. Warcraft-serien ska dock göras av Kilter Films, vilket är teamet bakom succéserien Fallout, med Jonathan Nolan och Lisa Joy som exekutiva producenter. När den här serien är tänkt att ha premiär är dock högst oklart i skrivande stund. Läs vidare och kommentera: https://feber.se/film/xbox-gor-halo-film-och-warcraft-serie/501028/ Läs mer om Xbox , Halo , Warcraft , Skydance , Fallout , Kilter Films",
       "link": "https://feber.se/film/xbox-gor-halo-film-och-warcraft-serie/501028/?utm_source=rss&utm_medium=feed",
       "guid": "https://feber.se/film/xbox-gor-halo-film-och-warcraft-serie/501028/?utm_source=rss&utm_medium=feed",
       "image": "",
@@ -224,6 +524,16 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797768148000
     },
     {
+      "title": "Förbluffade forskare: Ett av världens märkligaste djur har haft en stor hemlighet",
+      "description": "Kalråttan är ett egendomligt djur med superkrafter som har fascinerat forskare genom åren. Nu kan den lägga ännu en ovanlig förmåga till sin repertoar.",
+      "link": "https://illvet.se/naturen/forbluffade-forskare-ett-av-varldens-markligaste-djur-har-haft-en-stor-hemlighet",
+      "guid": "https://illvet.se/naturen/forbluffade-forskare-ett-av-varldens-markligaste-djur-har-haft-en-stor-hemlighet",
+      "image": "",
+      "source": "Illustrerad Vetenskap",
+      "sourceKey": "https://illvet.se/feed/rss",
+      "timestamp": 1797768022000
+    },
+    {
       "title": "Konsumentverket ska börja granska casinoinfluencers",
       "description": "Efter SVT:s avslöjande om låtsaspengar Efter SVT:s granskning av YouTube-kanalen Casinodaddy under hösten inleder nu både Konsumentverket och Spelinspektionen en bredare tillsyn mot branschen. SVT:s dokumentär avslöjade bland annat att svenska Casinodaddy, en av Europas största aktörer inom casinostreaming, misstänktes använda fejkade pengar i sina sändningar. Enligt källor med insyn framställs stora vinster som äkta, trots att de i själva verket spelas med låtsasinsatser. Att se stora vinster i sociala medier lockar folk att prova sin egen lycka, vilket många casinon gärna erbjuder. Influencers granskas 2027 Konsumentverket kommer under våren 2027 att genomföra en bred tillsyn av spelreklam i sociala medier. Myndigheten ska särskilt titta på så kallad influencer marketing och kontrollera att reglerna om måttfullhet samt åldersgränser efterlevs. Konsumentverket klargör att marknadsföring inte får vara vilseledande samt att vinster och insättningar inte får framställas som äkta om de inte är det. Fram tills Konsumentverket gjort sin bedömning vill myndigheten inte säga om fejkade vinster i casinoreklam är olagliga. Men när vinster och insättningar framställs som äkta utan att vara det kan det däremot handla om vilseledande marknadsföring. Något som bryter mot marknadsföringslagen och kan leda till vite eller förbud. Två myndigheter – och ett glapp Det finns dock en potentiell hake med allt detta, eftersom Konsumentverket bara ingriper när reklamen gäller lagliga casinon med licens. De fall med illegala casinon hamnar hos Spelinspektionen, och Spelinspektionen bryr sig inte om huruvida reklamen är vilseledande, bara om den riktar sig till svenskar. Då räknas den som olovligt främjande av spel, som kan ge upp till två års fängelse. Riktar sig reklamen inte till Sverige gör ingen av myndigheterna något, även om den innehåller falska påståenden. Läs vidare och kommentera: https://feber.se/samhalle/konsumentverket-ska-borja-granska-casinoinfluencers/501031/ Läs mer om Konsumentverket , Casinodaddy , Spelinspektionen , influencer marketing , spelreklam , casinostreaming",
       "link": "https://feber.se/samhalle/konsumentverket-ska-borja-granska-casinoinfluencers/501031/?utm_source=rss&utm_medium=feed",
@@ -272,16 +582,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797766800000
-    },
-    {
-      "title": "Nytt anfall – flyger rakt mot Putins bro",
-      "description": "Trafiken stoppad • ”Över 200 drönare och robotar”",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/nya-attacker-mot-krimbron-i-natt",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/nya-attacker-mot-krimbron-i-natt",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797765262000
     },
     {
       "title": "JD Vance buades ut av unga anhängare på konservativ konferens i Arizona: ”Stoppa Irankriget!”",
@@ -444,16 +744,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797759304000
     },
     {
-      "title": "Insiderhärvan på Ica – från Maxi-butik till rum med medfånge",
-      "description": "Han var delägare i en Ica Maxi-butik och hade förtroendeuppdrag i branschen. Nu delar han rum med minst en medfånge på en öppen anstalt. Fyra andra handlare som dömdes i insiderhärvan slipper, de avtjänar straffet hemma. Frukosten serveras klockan sju på den egna avdelningen. Sedan följer sysselsättning fram till halv fem. Det handlar om städ, […]",
-      "link": "https://www.dagensps.se/foretag/insiderharvan-pa-ica-fran-maxi-butik-till-rum-med-medfange/",
-      "guid": "https://www.dagensps.se/?p=1704235",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/johan-nilsson-tt-300x300.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797759080000
-    },
-    {
       "title": "100-åriga dammen ska bli vacker igen – men liten rackare ställer till det",
       "description": "Råsundaborna blev lovade att den gamla Näckrosdammen skulle återfå sin forna glans – men den ser fortfarande ut som ett träsk. En orsak till det är en känslig liten rackare.",
       "link": "https://www.mitti.se/stockholm/solna/100-ariga-dammen-ska-bli-vacker-igen-men-liten-rackare-staller-till-det/",
@@ -462,26 +752,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797758700000
-    },
-    {
-      "title": "Levi’s låter dig byta färg på fliken – men stämmer kopiorna",
-      "description": "I 90 år har den lilla tygfliken på bakfickan varit Levi’s mest bevakade detalj. Nu får kunderna själva välja färg på den. Konkurrenterna får det däremot inte. Sedan 1936 har den suttit på samma ställe: En vikt tygflik i sömmen på jeansens högra bakficka, med ordet Levi’s i vitt. Nu går den att byta. Att […]",
-      "link": "https://www.dagensps.se/weekend/levis-later-dig-byta-farg-pa-fliken-men-stammer-kopiorna/",
-      "guid": "https://www.dagensps.se/?p=1704065",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/red-tag-levis-foto-unsplash.png",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797758640000
-    },
-    {
-      "title": "Strömmer laddar om – frisk aptit på nästa skit",
-      "description": "Snabbare fängelseutbyggnad, bättre polisarbete för att stoppa mäns våld mot kvinnor och fler uppklarade brott. Det är några av Gunnar Strömmers besked om vägen framåt när vi sätter oss ned för hans första längre intervju efter valet. Han har också tankar om lagändringar efter Rönningemordet, Säpos brister i ministerskyddet och den fortsatta jakten på gängledare utomlands.",
-      "link": "https://www.expressen.se/nyheter/sverige/strommer-laddar-om-frisk-aptit-pa-nasta-skit/",
-      "guid": "https://www.expressen.se/nyheter/sverige/strommer-laddar-om-frisk-aptit-pa-nasta-skit/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797757522000
     },
     {
       "title": "Maija Vastamäki hemundervisar efter att döttrarnas byskola stängdes: ”Mina vänner förstår inte hur jag orkar”",
@@ -524,26 +794,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797757200000
     },
     {
-      "title": "Rasar i opinionen",
-      "description": "Förtroendet rasar",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=49bbfd5f-45d2-4d8e-9a27-12b4ffb6a842",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=49bbfd5f-45d2-4d8e-9a27-12b4ffb6a842",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797756640000
-    },
-    {
-      "title": "Fem gripna",
-      "description": "Polisen: Uppförde sig udda",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=3c671b96-5dbf-49b4-9d67-1b66d3ead78c",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3c671b96-5dbf-49b4-9d67-1b66d3ead78c",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797756515000
-    },
-    {
       "title": "En person gripen för våldsbrott i Åbo",
       "description": "Våldsbrottet ägde rum i en privatbostad klockan två på natten mellan lördag och söndag.",
       "link": "https://yle.fi/a/7-10110824?origin=rss",
@@ -552,36 +802,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1797756464000
-    },
-    {
-      "title": "Fem myter om transpersoner – och hur transkvinnan Vega Adsten punkterar dem",
-      "description": "När Vega Adsten sökte vård antog personalen att hon som transkvinna drogs till män. Det är en av många fördomar som hon stött på och som hon nu kommenterar.",
-      "link": "https://yle.fi/a/7-10108682?origin=rss",
-      "guid": "https://yle.fi/a/7-10108682",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797756174000
-    },
-    {
-      "title": "GTA 6 förbjuds",
-      "description": "Landet säger nej",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=4ec7b367-fae9-4b42-b285-82223c9f9923",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=4ec7b367-fae9-4b42-b285-82223c9f9923",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797755698000
-    },
-    {
-      "title": "Polisen: Sjukdomsfall orsakade väktares död i Tammerfors",
-      "description": "En väktare som följde efter en misstänkt snattare dog i Tammerfors på fredagen.",
-      "link": "https://yle.fi/a/7-10110823?origin=rss",
-      "guid": "https://yle.fi/a/7-10110823",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797755458000
     },
     {
       "title": "Udda huset står fortfarande osålt",
@@ -594,16 +814,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797755100000
     },
     {
-      "title": "IL: Stanley Cup-mästaren Antti Niemi har dött",
-      "description": "Den tidigare ishockeymålvakten Antti Niemi har dött, skriver Iltalehti. Han spelade i NHL i över tio år och blev Stanley Cup-mästare 2010.",
-      "link": "https://yle.fi/a/7-10110821?origin=rss",
-      "guid": "https://yle.fi/a/7-10110821",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797754423000
-    },
-    {
       "title": "Forskare har utvecklat ätbara batterinudlar",
       "description": "En nudel om dagen håller implantatet igång Några nudelälskande forskare vid Fudanuniversitetet i Shanghai har tagit fram ett batteri som du sväljer som en spagetti. Batteriet kallas B-noodle och tanken är att denna tunna nudel ska ta sig ner till en apparat som sitter i matsmältningskanalen. Där kopplar den in sig med hjälp av en liten magnet och driver apparaten i ungefär ett dygn. Sedan bryts nudeln ned och lämnar kroppen den naturliga vägen, det vill säga man bajsar ut den. Den 1 mm tjocka nudeln är gjord av zink och guld. En bit på 5 cm räcker i 24 timmar, och kroppens egna matsmältningsvätskor fungerar som elektrolyt. Anledningen till att man tagit fram detta batteri är att batteriet i dag står för upp till 90 procent av ett implantats volym. Att sätta in ett implantat kräver ett större snitt, och när batteriet tar slut måste det oftast bytas ut med ett nytt snitt. Eftersom matstrupen ligger bara cirka tre millimeter från hjärtat vill man se om man kan svälja batterier i stället för att operera in dem hela tiden. Via matstrupen ska det även gå att nå andra organ som kan kräva diverse implantat. I försök på råttor, möss och grisar räckte en nudel om dagen för att driva apparater som behandlade sura uppstötningar, trög magsäck och inflammatorisk tarmsjukdom. Med samma metod gick det också att styra hjärtrytmen inifrån matstrupen. Mössen fick en nudel om dagen i 30 dagar. Några försök på människor har dock inte genomförts ännu, så det dröjer nog ett tag innan man håller sin pacemaker igång med en kopp nudlar. Läs vidare och kommentera: https://feber.se/vetenskap/forskare-har-utvecklat-atbara-batterinudlar/501016/ Läs mer om B-noodle , Fudanuniversitetet , ätbart batteri , implantat , forskning",
       "link": "https://feber.se/vetenskap/forskare-har-utvecklat-atbara-batterinudlar/501016/?utm_source=rss&utm_medium=feed",
@@ -612,76 +822,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1797753600000
-    },
-    {
-      "title": "Tälten i lågor – många döda i Israels attacker",
-      "description": "Slår till mot Gaza från luften",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/flera-doda-i-israeliska-attacker-mot-gaza-under-helgen",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/flera-doda-i-israeliska-attacker-mot-gaza-under-helgen",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797752718000
-    },
-    {
-      "title": "Stora störningar i pendeltågstrafiken",
-      "description": "Kraftiga förseningar i trafiken",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=44066af8-3c5d-46c6-9637-395fbb4acf1a",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=44066af8-3c5d-46c6-9637-395fbb4acf1a",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797751815000
-    },
-    {
-      "title": "Här är Europas överlägset hetaste målskytt: Raphinha kan slå Messis målrekord",
-      "description": "Barcelona stormar mot titeln och målrekordet i La Liga. Skyttekungen Raphinha utmanar Lionel Messi om att bli alla tiders målskytt i Spanien under en säsong.",
-      "link": "https://yle.fi/a/7-10110820?origin=rss",
-      "guid": "https://yle.fi/a/7-10110820",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797751641000
-    },
-    {
-      "title": "Finns det ett skyddsrum i ditt husbolag? Det här behöver du veta",
-      "description": "Husbolag ansvarar själva för sina skyddsrum och ska se till att de boende vet hur man använder dem.",
-      "link": "https://yle.fi/a/7-10110336?origin=rss",
-      "guid": "https://yle.fi/a/7-10110336",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797750267000
-    },
-    {
-      "title": "Bjällerklang och tomtekläder – arbiskurser intresserar i Österbotten",
-      "description": "Österbottningar är flitiga deltagare på medborgarinstitutens kurser. Mycket flitigare än resten av Svenskfinland, visar statistiken för fjolåret.",
-      "link": "https://yle.fi/a/7-10110621?origin=rss",
-      "guid": "https://yle.fi/a/7-10110621",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797750263000
-    },
-    {
-      "title": "Här hittar du alla rim från Rimstugan 2026!",
-      "description": "Kike Bertell, Andrea Wiklund, Jenny Sylvin och Martin Persson rimmade i Yle Vega för att skapa poesi till lyssnarnas julklappar. Här är resultatet.",
-      "link": "https://yle.fi/a/7-10110783?origin=rss",
-      "guid": "https://yle.fi/a/7-10110783",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797750090000
-    },
-    {
-      "title": "Protokollchefen Mika Akkanen: ”Vi fick hjälp under kriget och nu ska vi hjälpa andra”",
-      "description": "Mika Akkanen utlyser julfreden i Finland och brinner för internationellt arbete.",
-      "link": "https://yle.fi/a/7-10110794?origin=rss",
-      "guid": "https://yle.fi/a/7-10110794",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797750014000
     },
     {
       "title": "Hemsökta VHS-band får egen skräckfilm",
@@ -702,36 +842,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797749700000
-    },
-    {
-      "title": "Allt fler finländare köper sin julgran i stället för att själva hugga den",
-      "description": "Det är bråda tider för julgransförsäljarna. Färre finländare hugger sin gran själva och trenden går mot att ta in granen redan i början av december.",
-      "link": "https://yle.fi/a/7-10110450?origin=rss",
-      "guid": "https://yle.fi/a/7-10110450",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797748214000
-    },
-    {
-      "title": "Vägrar ge sig – vill ha miljoner från Lokets arv",
-      "description": "Den 61-årige mannen började jakten på Leif ”Loket” Olssons miljoner redan innan den folkkäre programledarens död. Och han vägrar ge upp hoppet – trots att gåvobrev och låneavtal som han hänvisat till dömts ut som förfalskningar. Nu har 61-åringen lämnat in en ny stämningsansökan, rapporterar SVT .",
-      "link": "https://www.expressen.se/nyheter/sverige/vagrar-ge-sig-vill-ha-miljoner-fran-lokets-arv/",
-      "guid": "https://www.expressen.se/nyheter/sverige/vagrar-ge-sig-vill-ha-miljoner-fran-lokets-arv/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797748148000
-    },
-    {
-      "title": "Kunder rasar mot nya elavgifter: ”Folkstorm”",
-      "description": "Vid årsskiftet pausar Dala energi sin effektavgift – och höjer elnätsavgifterna kraftigt. Förändringen har fått kunderna att rasa. – Vi pratar inte om annat. Det är en folkstorm, säger Ulla Gudmundson, 77. Nu har Energimarknadsinspektionen inlett en granskning.",
-      "link": "https://www.expressen.se/nyheter/sverige/kunder-rasar-mot-nya-elavgifter-folkstorm/",
-      "guid": "https://www.expressen.se/nyheter/sverige/kunder-rasar-mot-nya-elavgifter-folkstorm/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797747950000
     },
     {
       "title": "Så slipper du svinn från julbordet – tre tips från stjärnkocken",
@@ -1354,26 +1464,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797618600000
     },
     {
-      "title": "Alla är välkomna till slottet på julafton",
-      "description": "Den 24 december ordnas En jul för alla på Edsbergs slott, för alla som vill ha sällskap på julafton.",
-      "link": "https://www.mitti.se/stockholm/sollentuna/alla-ar-valkomna-till-slottet-pa-julafton/",
-      "guid": "f1be81c0-242a-4491-9fb0-6317b09b712b",
-      "image": "https://static.bonniernews.se/ba/451527e2-577e-4576-9644-6b3aa63a5814.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797617012000
-    },
-    {
-      "title": "Nu börjar Lynk & Cos skamlösa Range Rover-kopia säljas",
-      "description": "Laddhybrid med 993 hästar som kommer 43 mil på el Som ni redan vet så älskar kineserna att kopiera. De senaste åren har biltillverkarna skickat ut några egna skapelser men man ser ofta starka influenser från andra populära märken. Nu börjar Lynk & Co att sälja sin senaste modell 900L och här skäms man verkligen inte över att man har kopierat Range Rover rakt av. Prislappen ligger dock på hälften. Inte bara en kopia av britterna Utseendemässigt kan man ju garva åt hur lik den här är en Range Rover men här finns faktiskt något som britten inte har - en skärm mellan strålkastarna som kan visa upp olika sorters mönster. Det visste man ju inte att man saknade, eller? Designen på fälgarna är faktiskt inte heller Range Rover, det får man ändå ge Lynk & Co. Här har man istället snott designen från Maybach. Kreativt! Jättebatteri som laddar snabbt 900L blir tillverkarens flaggskepp och under skalet hittar vi en laddhybriddrivlina. Bilen baseras på SPA Evo-plattformen och framtill hittar vi en turbomatad bensinfyra på 2,0 liter som är kopplad till två elmotorer som får sin kraft från ett batteripack på 55 kWh. På bara el ska man enligt CLTC-cykeln komma 32 mil och den sammanlagda effekten anges till 993 hästar och 1098 newtonmeter i vrid. Det gör att man klarar 0-100 km/h på bara 4,5 sekunder. Om man tycker att denna version kommer för kort på el finns det även en version med batteri på 70 kWh som istället tar sig 43 mil och har en kombinerad räckvidd på 150 mil. Bilen har 900-voltsteknik och ska kunna ladda från 20-80 procent på runt nio minuter. Gott om plats Det finns plats för upp till sju personer på tre rader i den 5,28 meter långa bilen. På bredden mäter den 1,99 och på höjden 1,81. Hjulbasen är hela 3,17 meter. De som sitter på andra raden kan rotera sina stolar 180 grader om de vill. På tekniksidan hittar vi en skärm på 30 tum för infotainmentsystemet och en smal rackare ovanför ratten. Head-up-displayen sägs vara på 95 tum. Sen finns det trådlös mobilladdning, 25 högtalare, ett kylskåp som rymmer nio liter, massagestolar och en skärm på 30 tum som fälls ner från taket för att nämna några saker. Modellen började att säljas i Kina den här veckan och där kostar den från 289.900 yuan vilket direkt översatt i svenska pengar är 457.000 kronor. Läs vidare och kommentera: https://feber.se/bil/nu-borjar-lynk--cos-skamlosa-range-rover-kopia-saljas/500994/ Läs mer om Lynk & Co 900L , laddhybrid , Range Rover , elbil , kopia , Kina , 900L",
-      "link": "https://feber.se/bil/nu-borjar-lynk--cos-skamlosa-range-rover-kopia-saljas/500994/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/bil/nu-borjar-lynk--cos-skamlosa-range-rover-kopia-saljas/500994/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797616800000
-    },
-    {
       "title": "AIS Watch Cleaning ChronoPen",
       "description": "",
       "link": "https://uncrate.com/ais-watch-cleaning-chronopen/",
@@ -1404,16 +1494,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797615010000
     },
     {
-      "title": "Pixel 11a råkar läcka ut",
-      "description": "Bild från australisk butik avslöjar specifikationerna Googles kommande mellanklassmobil Pixel 11a har läckt i omgångar sedan i somras, men nu ser det ut som att en elektronikbutik i Australien råkat tjuvstarta med själva säljpitchen. En Reddit-användare har delat en bild på en demoskärm hos kedjan JB Hi-Fi där Pixel 11a plötsligt dök upp i något sorts jämförelseverktyg. På skärmen syns en grön Pixel 11a med samma ovala kameramodul som föregångaren Pixel 10a i färgerna grön, rosa, ljus gråblå och svart. På insidan listas Googles Tensor G6-chip och 8 GB RAM, vilket enligt butiksmaterialet ska ge 60 procent snabbare prestanda än föregångaren (som fick nöja sig med samma Tensor G4-chip som Pixel 9a). I övrigt utlovas en 6,3-tums Actua-skärm med upp till 3300 nits ljusstyrka, autofokus på selfiekameran samt en batteritid på över 36 timmar med snabbladdning. Enligt tidigare rykten väntas lanseringen ske i mars 2027. Läs vidare och kommentera: https://feber.se/mobil/pixel-11a-rakar-lacka-ut/500997/ Läs mer om Pixel 11a , Tensor G6 , mobiltelefon , Pixel 10a , JB Hi-Fi",
-      "link": "https://feber.se/mobil/pixel-11a-rakar-lacka-ut/500997/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/mobil/pixel-11a-rakar-lacka-ut/500997/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797615000000
-    },
-    {
       "title": "Saint Laurent x Polaroid SX-70 Instant Camera",
       "description": "",
       "link": "https://uncrate.com/saint-laurent-x-polaroid-sx-70-instant-camera/",
@@ -1434,16 +1514,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797613440000
     },
     {
-      "title": "Danska leksakskedjan BR gör comeback i Sverige",
-      "description": "Det er dejligt! Åtta år efter konkursen återvänder nu den danska leksaksjätten BR till den svenska marknaden. Planen är att öppna upp till 40 butiker under de kommande åren och den första butiken ska stå klar lagom till julhandeln 2027. BR försvann från Sverige i december 2018 när den dåvarande ägaren Top-toy gick i konkurs, vilket ledde till att samtliga BR- och Toys 'R Us-butiker stängdes här. Leksaksbutiker är ju ofta skoj att gå runt i, så att det kommer fler sådana är väl dejligt. Läs vidare och kommentera: https://feber.se/samhalle/danska-leksakskedjan-br-gor-comeback-i-sverige/500995/ Läs mer om BR , Top-toy , leksak , leksaksbutik , Toys 'R Us , konkurs , Danmark",
-      "link": "https://feber.se/samhalle/danska-leksakskedjan-br-gor-comeback-i-sverige/500995/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/samhalle/danska-leksakskedjan-br-gor-comeback-i-sverige/500995/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797613200000
-    },
-    {
       "title": "Riley Dual Watch Travel Case",
       "description": "",
       "link": "https://uncrate.com/riley-dual-watch-travel-case/",
@@ -1462,16 +1532,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797611866000
-    },
-    {
-      "title": "Gamla ID-modeller får batteriförvärmning inför snabbladdning",
-      "description": "Genom mjukvaruuppdatering Mjukvaruuppdateringen ID. Software 3.9.1 ska göra det möjligt för Volkswagen ID.-modeller från 2021 till 2023 att kunna förvärma högvoltsbatteriet inför snabbladdning. Det kan i sin tur kan ge högre laddeffekt och kortare laddningstid vilket säkert är välkommet. Batteriförvärmningen aktiveras manuellt via bilens laddningsmeny. Fler uppdateringar Samtidigt förbättras batteriets temperaturreglering. Efter snabbladdning anpassar systemet automatiskt högvoltsbatteriets temperatur efter hur bilen körs och kyler därefter batteriet effektivare. Det ger effektivare energianvändning, kan ge längre räckvidd och är snällare mot batteriet i längden. AC-laddningen ska även ha blivit stabilare, eftersom systemet automatiskt stabiliserar laddeffekten och motverkar oväntade effektfall. Batteriet övervakas också automatiskt för att upptäcka eventuell förhöjd självurladdning. Om det skulle inträffa får man en varning och rekommenderas då att låta Volkswagen kontrollera batteriets hälsa. Den nya OTA-uppdateringen kommer att rullas ut automagiskt till alla som redan har version 3.7 eller senare. Har du en äldre version än så måste du åka till en Volkswagen-återförsäljare och uppdatera. De som berörs av detta kommer att kontaktas med information om hur de ska göra. Läs vidare och kommentera: https://feber.se/bil/gamla-id-modeller-far-batteriforvarmning-infor-snabbladdning/501001/ Läs mer om elbil , batteri , snabbladdning , Volkswagen ID , Volkswagen ID.3 , mjukvaruuppdatering",
-      "link": "https://feber.se/bil/gamla-id-modeller-far-batteriforvarmning-infor-snabbladdning/501001/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/bil/gamla-id-modeller-far-batteriforvarmning-infor-snabbladdning/501001/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797611400000
     },
     {
       "title": "Vårdtagare omkom vid brand – boendet skärper rutiner",
@@ -1504,16 +1564,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797609162000
     },
     {
-      "title": "Fullmatad hockeykväll – se fredagens matcher här",
-      "description": "På fredagskvällen är det hockeyfest på Mitt i med sex livesända matcher i Hockeyettan. Du som är +Allt-kund kan se ditt lokala lag direkt hemma i soffan.",
-      "link": "https://www.mitti.se/sport/fullmatad-hockeykvall-se-fredagens-matcher-har/",
-      "guid": "0f1736dd-1748-4168-a3aa-59675f3a63a7",
-      "image": "https://static.bonniernews.se/ba/8edd071e-7f04-4b99-b6f4-fe2286924604.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797609074000
-    },
-    {
       "title": "Så lång tid tar det att spara till en kontantinsats på Ekerö",
       "description": "År 2015 räckte det med tre års sparande för att kunna köpa en bostad i Ekerö kommun. Nu har den tiden nästan tredubblats.",
       "link": "https://www.mitti.se/stockholm/malaroarna-ekero/sa-lang-tid-tar-det-att-spara-till-en-kontaktinsats-pa-ekero/",
@@ -1522,26 +1572,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797607862000
-    },
-    {
-      "title": "Stinkande paket orsakade utryckning",
-      "description": "Räddningstjänst och polis larmades till ett postombud i Vasastan på fredagseftermiddagen efter larm om ett misstänkt pulverpaket som stank.",
-      "link": "https://www.mitti.se/stockholm/vasastan-norrmalm/stinkande-paket-orsakade-utryckning/",
-      "guid": "6e386575-e1da-46fa-8d06-ce1011b0e3e1",
-      "image": "",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797607473000
-    },
-    {
-      "title": "Åklagaren vill se skärpt straff för dömd politiker",
-      "description": "Tidigare KD-politikern Erik Kainulainen dömdes i november i tingsrätten för ringa misshandel. Åklagaren har överklagat domen.",
-      "link": "https://www.mitti.se/stockholm/tyreso/aklagaren-vill-se-skarpt-straff-for-domd-politiker/",
-      "guid": "dfd8cb56-2e4b-4c11-bbef-a210d4f8cf7f",
-      "image": "https://static.bonniernews.se/ba/b6dcecf6-d0dd-4096-9099-07a96d2516b3.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797606339000
     },
     {
       "title": "Forskare utsatte hundar och katter för exakt samma utmaning – efter bara en minut var en avgörande skillnad uppenbar",
@@ -1562,26 +1592,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Illustrerad Vetenskap",
       "sourceKey": "https://illvet.se/feed/rss",
       "timestamp": 1797604416000
-    },
-    {
-      "title": "Hund bet barn – nu döms ägaren",
-      "description": "När flickan ville klappa hunden bet den henne i ansiktet. Nu döms ägaren till skadestånd och böter.",
-      "link": "https://www.mitti.se/stockholm/vallentuna/hund-bet-barn-nu-doms-agaren/",
-      "guid": "615119e9-7da4-4b22-b1a3-f4788be2ff7e",
-      "image": "https://static.bonniernews.se/ba/4f55e340-e3a7-48be-9e18-7d9a0cfba003.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797603126000
-    },
-    {
-      "title": "Så prioriteras snöröjning i vinter",
-      "description": "Den första snön har redan smält. Men vintern kan vara lång och för kommande snöperioder har Lidingö stad en klar plan.",
-      "link": "https://www.mitti.se/stockholm/lidingo/sa-prioriteras-snorojning-i-vinter/",
-      "guid": "4e825797-f6a7-4c34-ad7d-73e1fbec2e3d",
-      "image": "https://static.bonniernews.se/ba/dac0f2e1-8b1a-4e08-b3ac-ff7c069b8f2d.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797602843000
     },
     {
       "title": "Astronomer fick en ovanlig signal från en närbelägen plats; tre dagar senare var den borta – har kanske gjort ett uppseendeväckande fynd",
@@ -1782,16 +1792,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Allt om Mat",
       "sourceKey": "https://feeds.expressen.se/alltommat/",
       "timestamp": 1797573600000
-    },
-    {
-      "title": "Ett 66 miljoner år gammalt fynd föll ner i forskarens hand – nu har han upptäckt något som ingen tidigare har sett",
-      "description": "”Det var som om en elektrisk stöt gick genom min kropp. Det var perfekt”, säger paleontologen Jeffrey Wilson Mantilla.",
-      "link": "https://illvet.se/naturen/ett-66-miljoner-ar-gammalt-fynd-foll-ner-i-forskarens-hand-nu-har-han-upptackt-nagot-som-ingen-tidigare-har-sett",
-      "guid": "https://illvet.se/naturen/ett-66-miljoner-ar-gammalt-fynd-foll-ner-i-forskarens-hand-nu-har-han-upptackt-nagot-som-ingen-tidigare-har-sett",
-      "image": "",
-      "source": "Illustrerad Vetenskap",
-      "sourceKey": "https://illvet.se/feed/rss",
-      "timestamp": 1797570031000
     },
     {
       "title": "A few days of high-fat eating could fuel inflammation for weeks",
@@ -2644,16 +2644,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797210502000
     },
     {
-      "title": "Så räknade våra förfäder: Se listan och lär dig räkna som en indoeuropé från forntiden",
-      "description": "De tidiga indoeuropéerna levde för flera tusen år sedan och spred sig över stora delar av Eurasien, där deras språk utvecklades till latin, grekiska, germanska och sanskrit – men de tog också siffrorna med sig.",
-      "link": "https://varldenshistoria.se/vetenskap/sa-raknade-vara-forfader-se-listan-och-lar-dig-rakna-som-en-indoeurope-fran-forntiden/",
-      "guid": "3227d570-ddef-40dc-8cb8-ce361be53573",
-      "image": "https://static.bonniernews.se/ba/6990b530-8196-4955-ae58-66e4e1c09bb8.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1797174000000
-    },
-    {
       "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
       "description": "Weight-loss drugs such as Wegovy and Mounjaro may have an overlooked downside, with some users unknowingly consuming extremely low levels of calories and essential nutrients. A small study highlights potentially serious gaps in nutritional monitoring and dietary guidance that could compromise patients’ long-term health.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
@@ -2692,16 +2682,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797164920000
-    },
-    {
-      "title": "Halländsk långkål – recept",
-      "description": "En klassiker på julbordet. Krämig, lätt söt och med fin sälta från skinkspadet. Långkål är kanske inte den som skriker högst på buffén, men den är ofta den som försvinner först. Passar perfekt till julskinkan .",
-      "link": "https://alltommat.expressen.se/recept/hallandsk-langkal-recept/",
-      "guid": "https://alltommat.expressen.se/recept/hallandsk-langkal-recept/",
-      "image": "",
-      "source": "Allt om Mat",
-      "sourceKey": "https://feeds.expressen.se/alltommat/",
-      "timestamp": 1797154755000
     },
     {
       "title": "Creatine may help build muscle and strength even without exercise",
