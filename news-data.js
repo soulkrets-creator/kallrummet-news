@@ -1,5 +1,5 @@
 window.KALLRUMMET_NEWS_CACHE = {
-  "updatedAt": "2026-12-19T23:38:12.356Z",
+  "updatedAt": "2026-12-20T02:45:48.750Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
@@ -94,6 +94,16 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797712638000
     },
     {
+      "title": "Förtida död: Ett litet kroppsligt tecken kan förvarna om en allvarlig hälsorisk, visar ny studie",
+      "description": "Vissa kroppsliga förändringar kan vara förknippade med ökad risk för förtida död, visar en ny studie. Forskarna bakom pekar ut tecknen du bör hålla koll på.",
+      "link": "https://illvet.se/halsa/en-sarskild-sak-med-din-kropp-kan-visa-om-du-loper-forhojd-risk-for-fortida-dod-de-har-varningstecknen-bor-du-kanna-till",
+      "guid": "https://illvet.se/halsa/en-sarskild-sak-med-din-kropp-kan-visa-om-du-loper-forhojd-risk-for-fortida-dod-de-har-varningstecknen-bor-du-kanna-till",
+      "image": "",
+      "source": "Illustrerad Vetenskap",
+      "sourceKey": "https://illvet.se/feed/rss",
+      "timestamp": 1797712245000
+    },
+    {
       "title": "En dog i bilolycka i Seinäjoki",
       "description": "",
       "link": "https://yle.fi/a/7-10110817?origin=rss",
@@ -152,6 +162,16 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
       "timestamp": 1797709970000
+    },
+    {
+      "title": "Han fick Parkinsons sjukdom i unga år – nu kan hans son avslöja hemligheten bakom sjukdomen och hjälpa miljontals andra att slippa drabbas",
+      "description": "John Andrejack och hans son har båda sin egen diagnos. Nu har en omfattande studie visat att de båda diagnoserna är förvånansvärt nära sammanlänkade.",
+      "link": "https://illvet.se/halsa/han-fick-parkinsons-sjukdom-i-unga-ar-nu-kan-hans-son-avsloja-hemligheten-bakom-sjukdomen-och-hjalpa-miljontals-andra-att-slippa-drabbas",
+      "guid": "https://illvet.se/halsa/han-fick-parkinsons-sjukdom-i-unga-ar-nu-kan-hans-son-avsloja-hemligheten-bakom-sjukdomen-och-hjalpa-miljontals-andra-att-slippa-drabbas",
+      "image": "",
+      "source": "Illustrerad Vetenskap",
+      "sourceKey": "https://illvet.se/feed/rss",
+      "timestamp": 1797708605000
     },
     {
       "title": "Hypnotiserades Hitler till att ta makten i Tyskland? Den galna myten som vägrar att dö",
@@ -1914,16 +1934,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797509725000
     },
     {
-      "title": "Forskare kan ha tagit fel årtionden: Ny upptäckt avslöjar berömd dinosauries sanna jag",
-      "description": "Du känner säkert till filmversionen av den berömda förhistoriska varelsen, men nu visar det sig att forskare kan ha missförstått något helt grundläggande om arten.",
-      "link": "https://illvet.se/naturen/forskare-kan-ha-tagit-fel-artionden-ny-upptackt-avslojar-beromd-dinosauries-sanna-jag",
-      "guid": "https://illvet.se/naturen/forskare-kan-ha-tagit-fel-artionden-ny-upptackt-avslojar-beromd-dinosauries-sanna-jag",
-      "image": "",
-      "source": "Illustrerad Vetenskap",
-      "sourceKey": "https://illvet.se/feed/rss",
-      "timestamp": 1797508815000
-    },
-    {
       "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
       "description": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
@@ -1982,16 +1992,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Världens Historia",
       "sourceKey": "https://varldenshistoria.se/feed/rss",
       "timestamp": 1797505200000
-    },
-    {
-      "title": "Slickar din hund dig i ansiktet? Detta är vad den försöker berätta",
-      "description": "Många tror att det bara är en blöt kärleksförklaring, men hunden kan också försöka förklara något mycket allvarligare.",
-      "link": "https://illvet.se/djur/slickar-din-hund-dig-i-ansiktet-detta-ar-vad-den-forsoker-beratta",
-      "guid": "https://illvet.se/djur/slickar-din-hund-dig-i-ansiktet-detta-ar-vad-den-forsoker-beratta",
-      "image": "",
-      "source": "Illustrerad Vetenskap",
-      "sourceKey": "https://illvet.se/feed/rss",
-      "timestamp": 1797498025000
     },
     {
       "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
