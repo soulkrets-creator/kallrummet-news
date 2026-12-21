@@ -1,8 +1,158 @@
 window.KALLRUMMET_NEWS_CACHE = {
-  "updatedAt": "2026-12-20T18:58:58.152Z",
+  "updatedAt": "2026-12-21T00:01:00.415Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "AI-expertens fem nya råd – så kan du bli bättre på jobbet",
+      "description": "Allt fler av oss använder AI i vårt dagliga liv. Men hur ska vi egentligen använda tekniken för att dra nytta av den fullt ut? Här kommer några viktiga expertråd. Vi följer givetvis AI-utvecklingen som går snabbare än någon hade kunnat förutse, och 2027 lär bli ett år då AI drar iväg ytterligare. Redan nästa […]",
+      "link": "https://www.dagensps.se/teknik/ai-expertens-fem-nya-rad-sa-kan-du-bli-battre-pa-jobbet/",
+      "guid": "https://www.dagensps.se/?p=1704339",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/kopia-5-300x300.png",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797810295000
+    },
+    {
+      "title": "Skjutning i Upplands-Bro",
+      "description": "Söker gärningsman",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=be36e981-86f1-436e-b181-042c98ac35b2",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=be36e981-86f1-436e-b181-042c98ac35b2",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797807894000
+    },
+    {
+      "title": "Så mycket kostar en gängkriminell – du är med och betalar",
+      "description": "Gängkriminaliteten i Sverige har ett högt pris – och notan blir allt dyrare. En enda gängkriminell beräknas kosta samhället omkring 30 miljoner kronor. Samtidigt ökar statens utgifter för kriminalvården med miljardbelopp, men det finns ett sätt att stoppa utvecklingen. Den organiserade brottsligheten kostar det svenska samhället enorma summor varje år. Det handlar inte minst om […]",
+      "link": "https://www.dagensps.se/privatekonomi/sa-mycket-kostar-en-gangkriminell-du-ar-med-och-betalar/",
+      "guid": "https://www.dagensps.se/?p=1704336",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/pexels-photo-10475157.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797807740000
+    },
+    {
+      "title": "Kristersson: S och SD kommer hitta varandra",
+      "description": "”De kommer hitta varandra”",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=92913017-efc4-48c1-a99a-53e70542da78",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=92913017-efc4-48c1-a99a-53e70542da78",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797806745000
+    },
+    {
+      "title": "Gängkriminell bröt mot vistelseförbud utomhus",
+      "description": "En man i västerort som kopplats till ett kriminellt nätverk fick vistelseförbud i vissa områden utomhus för att inte kunna påverka unga personer. Det struntade han i – nu döms han till fängelse.",
+      "link": "https://www.mitti.se/stockholm/vasterort/gangkriminell-brot-mot-vistelseforbud-utomhus/",
+      "guid": "d73a02c6-a54e-4771-9a5f-5b6208c36819",
+      "image": "https://static.bonniernews.se/ba/7ac4ee3c-eb52-48cc-8e38-c02432894755.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1797806636000
+    },
+    {
+      "title": "Här läcker industrins pengar ut – staten satsar en miljard",
+      "description": "Svenska industribolag går miste om stora summor pengar när energi försvinner genom bland annat oisolerade rör och ventiler. Nu satsar staten en miljard för att täppa igen hålen och hjälpa företagen att sänka sina energikostnader. Elen är en het fråga i Sverige. Vi har redan berättat om hur Svenska kraftnät bromsar anslutningen av nya datacenter […]",
+      "link": "https://www.dagensps.se/bors-finans/har-lacker-industrins-pengar-ut-staten-satsar-en-miljard/",
+      "guid": "https://www.dagensps.se/?p=1704333",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/pexels-photo-33813584.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797804965000
+    },
+    {
+      "title": "Är julstjärnan försvunnen? Gör en stjärna av papper med gnistrande socker",
+      "description": "Vår stjärna fattas – hur skall det gå? Vi gör en egen med socker på!",
+      "link": "https://yle.fi/a/7-10110774?origin=rss",
+      "guid": "https://yle.fi/a/7-10110774",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797804074000
+    },
+    {
+      "title": "Explosion i Norrtälje – barn allvarligt skadat",
+      "description": "En person i yngre tonåren har skadats allvarligt efter en explosion på Väddö i Norrtälje. Enligt polisen har personen hanterat pyroteknik. – Den här personen har fått skador på olika delar av kroppen, säger Mats Eriksson, polisens presstalesperson.",
+      "link": "https://www.expressen.se/nyheter/sverige/explosion-i-norrtalje-barn-allvarligt-skadat/",
+      "guid": "https://www.expressen.se/nyheter/sverige/explosion-i-norrtalje-barn-allvarligt-skadat/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797803933000
+    },
+    {
+      "title": "TPS, HIFK och Kiekko-Espoo säkra på att nya ligan startar redan nästa höst: ”Vi ser inget som hindrar det”",
+      "description": "Ägarna till TPS, HIFK och Kiekko-Espoo förklarar varför de vill bygga om toppen av finländsk ishockey.",
+      "link": "https://yle.fi/a/7-10110841?origin=rss",
+      "guid": "https://yle.fi/a/7-10110841",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797802496000
+    },
+    {
+      "title": "Putins ”stolthet och glädje” under attack – igen",
+      "description": "Över 200 drönare och robotar avfyrades mot Kertjbron under söndagen, enligt ryska uppgifter. Nu har även tågtrafiken stoppats. – Den enda plats där Kertjbron verkligen hör hemma är på Svarta havets botten, säger Ukrainas försvarsminister Jevhenij Chmara till Reuters.",
+      "link": "https://www.expressen.se/nyheter/varlden/putins-stolthet-och-gladje-under-attack-igen/",
+      "guid": "https://www.expressen.se/nyheter/varlden/putins-stolthet-och-gladje-under-attack-igen/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797798397000
+    },
+    {
+      "title": "Bråk bakom Stockholm Pride – har gått till domstol",
+      "description": "Det stormar kring Stockholm Pride. Föreningen har hamnat i bråk med två tidigare styrelseledamöter om varumärket Rainbow hall of fame. Nu har tvisten gått till domstol. ”Ledsamt, onödigt och tråkigt” , enligt den före detta ledamoten Vera-Linn Lanängen.",
+      "link": "https://www.expressen.se/nyheter/sverige/brak-bakom-stockholm-pride-har-gatt-till-domstol/",
+      "guid": "https://www.expressen.se/nyheter/sverige/brak-bakom-stockholm-pride-har-gatt-till-domstol/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797797580000
+    },
+    {
+      "title": "Elnätsavgiften kan sänkas – först år 2085",
+      "description": "Elnätsbolagens höga vinster kan leva kvar i nästan 60 år till. Det varnar Konkurrensverket för efter en ny granskning av Energimarknadsinspektionens regler. Svenska hushåll som väntar på lägre elnätsavgifter har ingen snabb lättnad i sikte. Från 2028 vill Energimarknadsinspektionen (Ei) införa en ny metod för elnätsbolagens intäktsramar, där avgifterna i högre grad baseras på vad […]",
+      "link": "https://www.dagensps.se/teknik/elnatsavgiften-kan-sankas-forst-ar-2085/",
+      "guid": "https://www.dagensps.se/?p=1704329",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/fredrik-sandberg-tt-och-henrik-montgomer.png",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797796796000
+    },
+    {
+      "title": "BankID-utmanaren får 60 miljoner av Försvarsmakten",
+      "description": "Freja eID rundar statliga Teracom och tecknar direktavtal med Försvarsmakten värt upp till 60 miljoner. Samtidigt bryts BankID:s dominans. Det tog bara sex veckor. Sen var upplägget med statliga Teracom skrotat. Enligt ett pressmeddelande från Freja eID (18 december 2026) ersätts det uppdaterade ramavtalet från den 4 november nu med ett direktavtal mellan bolaget och […]",
+      "link": "https://www.dagensps.se/teknik/bankid-utmanaren-far-60-miljoner-av-forsvarsmakten/",
+      "guid": "https://www.dagensps.se/?p=1704322",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/jonas-ekstromertt-och-freja-id.png",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797796759000
+    },
+    {
+      "title": "Ny studie: Singellivet kan vara lyckligare än parlivet",
+      "description": "Singlar behöver inte oroa sig – det kan gå lika bra utan en partner. En ny studie visar att ett mediokert förhållande kan vara sämre för välmåendet än att leva ensam.",
+      "link": "https://www.expressen.se/nyheter/varlden/ny-studie-singellivet-kan-vara-lyckligare-an-parlivet/",
+      "guid": "https://www.expressen.se/nyheter/varlden/ny-studie-singellivet-kan-vara-lyckligare-an-parlivet/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797796545000
+    },
+    {
+      "title": "Ishockeyligans ordförande besviken på utbrytarklubbarna: ”Den respekten varade alltså så här länge”",
+      "description": "Flera klubbar som lämnats utanför den nya serien säger att de inte hade någon aning om planerna.",
+      "link": "https://yle.fi/a/7-10110840?origin=rss",
+      "guid": "https://yle.fi/a/7-10110840",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797796532000
+    },
     {
       "title": "Blixtbyggde nya fartgupp på Gamla Skurubron",
       "description": "Efter fortkörningar har nya farthinder byggts på Gamla Skurubron. Nu uppmanar Trafikverket alla att följa hastighetsgränsen.",
@@ -14,7 +164,7 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797792949000
     },
     {
-      "title": "Gasa på, dra i bromsen eller spåra ut – vi presenterar teorier kring AI-hotet",
+      "title": "Hotbilderna kring AI blir allt fler – här är de senaste teorierna",
       "description": "Det talas mycket om hotet från AI. Vi listade några varningar och teorier om hur framtiden kan se ut.",
       "link": "https://yle.fi/a/7-10110809?origin=rss",
       "guid": "https://yle.fi/a/7-10110809",
@@ -135,7 +285,7 @@ window.KALLRUMMET_NEWS_CACHE = {
     },
     {
       "title": "Dags för ny uppskjutning av Starship",
-      "description": "SpaceX jätteraket lyfter mot rymden ikväll Ovan syns en bild på hur det såg ut när SpaceX transporterade den övre delen av Starship till uppskjutningsrampen på sin rymdbas Starsbase inför kvällens 16:e testflygning av jättefarkosten. Kvällens Starship-flygning påminner om den senaste flygningen då SpaceX planerade att fånga upp både startraketen Super Heavy och huvudfarkosten Ship med hjälp av robotarmar på SpaceX rymdbas Starbase i Texas. Senast det begav sig bommade SpaceX att fånga upp Super Heavy, något man siktar på att göra bättre den här gången. Uppskjutningsfönstret för Starship öppnar klockan 22:00 ikväll. Ni kan följa uppskjutningen live från SpaceX hemsida eller X-konto. Det går även att följa via flera kanaler på YouTube, bland annat svenska SpaceflightSweden, vars stream hittas inbäddad nedan. Landningen av Starships huvudfarkost är planerad att ske cirka 22 timmar efter uppskjutningen. Även den sänds via SpaceX hemsida och X-konto samt YouTube via privata streamers. Ni hittar SpaceflightSweden sändning nedan. Läs vidare och kommentera: https://feber.se/vetenskap/dags-for-ny-uppskjutning-av-starship/501026/ Läs mer om SpaceX , Starship , Super Heavy , Starbase , raket",
+      "description": "SpaceX jätteraket lyfter mot rymden ikväll Uppdaterat SpaceX ställde in kvällens uppskjutning av Starship. Det finns ytterligare möjligheter att skjuta upp farkosten både imorgon och i övermorgon. Huruvida SpaceX siktar på att skjuta upp Starship någon av de kommande dagarna har man inte meddelat ännu. Ursprunglig artikel nedan Ovan syns en bild på hur det såg ut när SpaceX transporterade den övre delen av Starship till uppskjutningsrampen på sin rymdbas Starsbase inför kvällens 16:e testflygning av jättefarkosten. Kvällens Starship-flygning påminner om den senaste flygningen då SpaceX planerade att fånga upp både startraketen Super Heavy och huvudfarkosten Ship med hjälp av robotarmar på SpaceX rymdbas Starbase i Texas. Senast det begav sig bommade SpaceX att fånga upp Super Heavy, något man siktar på att göra bättre den här gången. Uppskjutningsfönstret för Starship öppnar klockan 22:00 ikväll. Ni kan följa uppskjutningen live från SpaceX hemsida eller X-konto. Det går även att följa via flera kanaler på YouTube, bland annat svenska SpaceflightSweden, vars stream hittas inbäddad nedan. Landningen av Starships huvudfarkost är planerad att ske cirka 22 timmar efter uppskjutningen. Även den sänds via SpaceX hemsida och X-konto samt YouTube via privata streamers. Ni hittar SpaceflightSweden sändning nedan. Läs vidare och kommentera: https://feber.se/vetenskap/dags-for-ny-uppskjutning-av-starship/501026/ Läs mer om SpaceX , Starship , Super Heavy , Starbase , raket",
       "link": "https://feber.se/vetenskap/dags-for-ny-uppskjutning-av-starship/501026/?utm_source=rss&utm_medium=feed",
       "guid": "https://feber.se/vetenskap/dags-for-ny-uppskjutning-av-starship/501026/?utm_source=rss&utm_medium=feed",
       "image": "",
@@ -444,26 +594,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797771600000
     },
     {
-      "title": "Fastklämd under höbal",
-      "description": "Ambulans larmades till arbetsplatsolyckan",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=71eb1dcd-a071-46ca-8b2f-9736478386a2",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=71eb1dcd-a071-46ca-8b2f-9736478386a2",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797771564000
-    },
-    {
-      "title": "Flygplatsens nya skatt",
-      "description": "Ska finansiera snabbtåg",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=64db51fc-e08a-434e-811f-f66183befb68",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=64db51fc-e08a-434e-811f-f66183befb68",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797770587000
-    },
-    {
       "title": "Regionen satsar på ny stadsdel i Sigtuna",
       "description": "Kommunen vill se en ny stadsdel öster om Märsta. Nu går Region Stockholm in med pengar.",
       "link": "https://www.mitti.se/stockholm/sigtuna/regionen-satsar-pa-ny-stadsdel-i-sigtuna/",
@@ -514,16 +644,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797768674000
     },
     {
-      "title": "Google-forskaren slutar – varnar för ”AI-Tjernobyl”",
-      "description": "Neel Nanda lämnar Google DeepMind med en varning om ett ”AI-Tjernobyl”. Hans största oro på kort sikt gäller AI-agenter som agerar på egen hand, alltså samma sorts verktyg som allt fler redan låter sköta delar av jobbet. ”AI går för fort”, skrev Neel Nanda på X när han i veckan berättade att han lämnar Google […]",
-      "link": "https://www.dagensps.se/foretag/digitalisering-ai/google-forskaren-slutar-varnar-for-ai-tjernobyl/",
-      "guid": "https://www.dagensps.se/?p=1704271",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/aitjernobyl.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797768148000
-    },
-    {
       "title": "Förbluffade forskare: Ett av världens märkligaste djur har haft en stor hemlighet",
       "description": "Kalråttan är ett egendomligt djur med superkrafter som har fascinerat forskare genom åren. Nu kan den lägga ännu en ovanlig förmåga till sin repertoar.",
       "link": "https://illvet.se/naturen/forbluffade-forskare-ett-av-varldens-markligaste-djur-har-haft-en-stor-hemlighet",
@@ -564,16 +684,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797767001000
     },
     {
-      "title": "6 000 konstverk beslagtagna",
-      "description": "Internationella ligan jagas",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=d8adfb1a-61e8-4dc7-b8af-a10c6dcf9031",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d8adfb1a-61e8-4dc7-b8af-a10c6dcf9031",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797766989000
-    },
-    {
       "title": "Ny brandstation byggs nära E4 – nu kan du tycka till",
       "description": "Upplands Väsby får en ny brandstation intill trafikplats Glädjen – nära E4. Nu får allmänheten tycka till om förslaget.",
       "link": "https://www.mitti.se/stockholm/upplands-vasby/ny-brandstation-byggs-nara-e4-nu-kan-du-tycka-till/",
@@ -604,16 +714,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797764472000
     },
     {
-      "title": "Lustigkurrens galna trick – vilket busfrö!",
-      "description": "Fågelbordstjuven i Mölndal fångad på film",
-      "link": "https://www.expressen.se/tv/nyheter/sverige/akrobatiska-stolden-hanger-upp-och-ner-och-lansar-fagelmaten",
-      "guid": "https://www.expressen.se/tv/nyheter/sverige/akrobatiska-stolden-hanger-upp-och-ner-och-lansar-fagelmaten",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797764456000
-    },
-    {
       "title": "Handelsförbud för sälprodukter upprör fiskarförbund: ”EU resonerar ologiskt”",
       "description": "Säljakten skulle kunna bli mer lockande om det fanns en marknad för sälprodukter. Det anser Marina Nyqvist, verksamhetsledare på Österbottens Fiskarförbund.",
       "link": "https://yle.fi/a/7-10110769?origin=rss",
@@ -634,36 +734,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797764400000
     },
     {
-      "title": "Nya listan: Det här är julbordets fem värsta",
-      "description": "Visst är det gott med julmat – om man bara kommer åt den. Här är listan över julbordets värsta förpackningar. Mycket av den mat som ställs fram på julbordet är förpackad i glasburkar med hårt sittande lock, flaskor med små räfflade skruvkorkar eller plastförpackningar med minimala flikar, kan man konstatera. Det här ställer till problem […]",
-      "link": "https://www.dagensps.se/weekend/nya-listan-det-har-ar-julbordets-fem-varsta/",
-      "guid": "https://www.dagensps.se/?p=1704257",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/sdlmr0wfzcxe8e-nh-300x300.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797764114000
-    },
-    {
-      "title": "Norge mot Anton Kemppi i Trondheim – finländaren omringad av 18 norrmän i skandinaviska cupen",
-      "description": "Anton Kemppi vågade friskt i skandinaviska cupen och hängde på den norska tätklungan. Finländaren var bästa icke-norrman i masstarten.",
-      "link": "https://yle.fi/a/7-10110827?origin=rss",
-      "guid": "https://yle.fi/a/7-10110827",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797763682000
-    },
-    {
-      "title": "Ytterhögerns nya favorit – planen efter Trump",
-      "description": "Få vet vem han är. Ändå börjar han nämnas som en av favoriterna att bli republikanernas presidentkandidat. John McEntee är högerextremisternas val som efterträdare till Donald Trump.",
-      "link": "https://www.expressen.se/nyheter/varlden/ytterhogerns-nya-favorit-planen-efter-trump/",
-      "guid": "https://www.expressen.se/nyheter/varlden/ytterhogerns-nya-favorit-planen-efter-trump/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797762823000
-    },
-    {
       "title": "Ludwig Göransson kommer hem",
       "description": "I reklamfilm för Volvo Volvo fortsätter sin gamla tradition med riktigt vackra reklamfilmer. I den senaste är det dags att komma hem till jul. Vi får se Ludwig Göransson komma hem. Det är även han som har gjort musiken, en variant på klassikern Gläns över sjö och strand. För er som har missat vem Ludwig Göransson är så är han en superstjärna som gör filmmusik. Vi får även se Hildur Karlsson (skidåkare, äventyrare, kreatör) och Babba Riviera (pr- och varumärkesstjärna) komma hem. Det är lite udda att man väljer ES90 till filmen eftersom det är en flopp som bara säljer drygt 30 bilar i månaden. Läs vidare och kommentera: https://feber.se/bil/ludwig-goransson-kommer-hem/501029/ Läs mer om Ludwig Göransson , Hildur Karlsson , Babba Riviera , reklamfilm , Gläns över sjö och strand",
       "link": "https://feber.se/bil/ludwig-goransson-kommer-hem/501029/?utm_source=rss&utm_medium=feed",
@@ -672,16 +742,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1797762600000
-    },
-    {
-      "title": "Flygplats i Paris inför passagerarskatt",
-      "description": "Det motsvarar ungefär 12 svenska kronor. Franska myndigheter kommer att införa en skatt på 1,07 euro för varje passagerare som anländer till eller reser från Paris största flygplats Charles de Gaulle. Det motsvarar ungefär 12 svenska kronor. Skatten ska bidra till att finansiera ett snabbtåg som ska förbinda flygplatsen med huvudstaden, enligt den franska regeringen. […]",
-      "link": "https://www.dagensps.se/weekend/resor/flygplats-i-paris-infor-passagerarskatt/",
-      "guid": "https://www.dagensps.se/?p=1704253",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/en-ny-skatt-infors-pa-passagerare-till-o.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797761237000
     },
     {
       "title": "HTV: Alla mål av Nahir! | Från första till sista baljan i Hammarby",
@@ -714,36 +774,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797760800000
     },
     {
-      "title": "Pensionen höjs med upp till 670 kronor – inflationen kan äta upp den",
-      "description": "De flesta pensionärer får mellan 110 och 670 kronor mer i månaden efter skatt nästa år. Riksbanken spår att KPI-inflationen landar på 3,4 procent, och SPP varnar för att köpkraften kan krympa trots höjningen. Beskedet kom från Pensionsmyndigheten i fredags. Den totala pensionen, allmän pension och tjänstepension sammantaget, ökar för de flesta med 110–670 kronor […]",
-      "link": "https://www.dagensps.se/privatekonomi/pensionen-hojs-med-upp-till-670-kronor-inflationen-kan-ata-upp-den/",
-      "guid": "https://www.dagensps.se/?p=1704240",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/shoka.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797760767000
-    },
-    {
-      "title": "Bäst någonsin – därför stängs han av",
-      "description": "En läkarstudent fick 133 poäng av 140 möjliga på ett prov. ”Så bra kan man inte vara”, säger universitetet och stänger av studenten. 133 rätt av 140 möjliga är ett alldeles för bra provresultat för att man ska kunna åstadkomma det utan fusk. Sannolikheten för ett nå ett sådant resultat är extremt litet, menar Umeå […]",
-      "link": "https://www.dagensps.se/varlden/bast-nagonsin-darfor-stangs-han-av/",
-      "guid": "https://www.dagensps.se/?p=1704241",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/sdl263b-veydh0-nh-300x300.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797760125000
-    },
-    {
-      "title": "Statsministern håller jultal",
-      "description": "Kristersson talar till nationen",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=90f7692b-155f-44d5-926e-5f25027f0cc3",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=90f7692b-155f-44d5-926e-5f25027f0cc3",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797759304000
-    },
-    {
       "title": "100-åriga dammen ska bli vacker igen – men liten rackare ställer till det",
       "description": "Råsundaborna blev lovade att den gamla Näckrosdammen skulle återfå sin forna glans – men den ser fortfarande ut som ett träsk. En orsak till det är en känslig liten rackare.",
       "link": "https://www.mitti.se/stockholm/solna/100-ariga-dammen-ska-bli-vacker-igen-men-liten-rackare-staller-till-det/",
@@ -752,16 +782,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797758700000
-    },
-    {
-      "title": "Maija Vastamäki hemundervisar efter att döttrarnas byskola stängdes: ”Mina vänner förstår inte hur jag orkar”",
-      "description": "Antalet hemundervisade barn i Finland har tredubblats sedan 2018. Beslutet är inte alltid ideologiskt, utan familjernas orsaker varierar.",
-      "link": "https://yle.fi/a/7-10107554?origin=rss",
-      "guid": "https://yle.fi/a/7-10107554",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797757398000
     },
     {
       "title": "Ett fyra mil brett öga i landskapet har fått forskare att undra i närmare hundra år – nu kan gåtan vara löst",
@@ -792,16 +812,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797757200000
-    },
-    {
-      "title": "En person gripen för våldsbrott i Åbo",
-      "description": "Våldsbrottet ägde rum i en privatbostad klockan två på natten mellan lördag och söndag.",
-      "link": "https://yle.fi/a/7-10110824?origin=rss",
-      "guid": "https://yle.fi/a/7-10110824",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797756464000
     },
     {
       "title": "Udda huset står fortfarande osålt",
@@ -1562,16 +1572,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797609162000
-    },
-    {
-      "title": "Så lång tid tar det att spara till en kontantinsats på Ekerö",
-      "description": "År 2015 räckte det med tre års sparande för att kunna köpa en bostad i Ekerö kommun. Nu har den tiden nästan tredubblats.",
-      "link": "https://www.mitti.se/stockholm/malaroarna-ekero/sa-lang-tid-tar-det-att-spara-till-en-kontaktinsats-pa-ekero/",
-      "guid": "86dfbf3a-7c87-4092-98bb-61cf7e55f0eb",
-      "image": "https://static.bonniernews.se/ba/036e3c9c-3f6c-4a11-a851-78b2aa3bec45.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797607862000
     },
     {
       "title": "Forskare utsatte hundar och katter för exakt samma utmaning – efter bara en minut var en avgörande skillnad uppenbar",
