@@ -1,8 +1,258 @@
 {
-  "updatedAt": "2026-12-21T20:33:06.963Z",
+  "updatedAt": "2026-12-22T02:28:00.613Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Nyårslöftet: Sluta bry dig om vad andra tycker – ett bättre 2027",
+      "description": "Tackar du ja till saker trots att du egentligen inte vill? Då är det kanske dags att tänka om, och komma fram till det bästa nyårslöftet. Forskning visar att vi ofta oroar oss i onödan för hur andra ska reagera när vi säger nej. Det börjar bli dags att tänka på nyårslöften som många av […]",
+      "link": "https://www.dagensps.se/halsa/nyarsloftet-sluta-bry-dig-om-vad-andra-tycker-ett-battre-2027/",
+      "guid": "https://www.dagensps.se/?p=1704683",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/qxxpqwxmwnqe-8tvg3gnq7g7wblln72g3dqm3sss.jpeg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797905142000
+    },
+    {
+      "title": "Trump ökar tryck mot landet – uppges vara del av kampanj att ”avsätta ledare”",
+      "description": "Flera hundra amerikanska marinsoldater skickas till Guantanamo Bay-basen på Kuba. En källa säger till ABC News att utplaceringen är ”en del av den amerikanska påtryckningskampanjen för att avsätta Kubas ledare”.",
+      "link": "https://www.expressen.se/nyheter/varlden/trump-okar-tryck-mot-landet-uppges-vara-del-av-kampanj-att-avsatta-ledare/",
+      "guid": "https://www.expressen.se/nyheter/varlden/trump-okar-tryck-mot-landet-uppges-vara-del-av-kampanj-att-avsatta-ledare/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797904746000
+    },
+    {
+      "title": "Diamanter och whisky för miljoner – Singapore säljer ut kriminellas lyxprylar",
+      "description": "Handväskor för miljoner, exklusiva sportbilar och några av världens dyraste whiskysorter. Efter Singapores största penningtvättshärva auktioneras nu de kriminellas lyxprylar ut – och pengarna går till statskassan. Olika illegala verksamheter göder kriminalitet, inte bara i Sverige utan runt om i världen. I Singapore handlar det ofta om spel och bedrägerier. Vi har redan berättat om […]",
+      "link": "https://www.dagensps.se/varlden/markesvaskor-och-whisky-for-miljoner-singapore-saljer-ut-kriminellas-lyxprylar/",
+      "guid": "https://www.dagensps.se/?p=1704676",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/dyw2ezcyzpubpur-ljf4fg2-lq0borkgr4wmhv1z.jpeg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797901611000
+    },
+    {
+      "title": "AI kan sätta stopp för hackarna – ny teknik hittar säkerhetshålen",
+      "description": "AI har gett hackarna nya kraftfulla verktyg. Men samma teknik kan även sätta stopp för de kriminella. Nu lanserar techjättarna nya AI-modeller som kan upptäcka och åtgärda säkerhetshål på rekordtid. Cyberattacker där kriminella använder AI som verktyg för att snabbare kunna komma över vår information har blivit allt vanligare, bland annat i Australien som på […]",
+      "link": "https://www.dagensps.se/teknik/ai-kan-satta-stopp-for-hackarna-ny-teknik-hittar-sakerhetshalen/",
+      "guid": "https://www.dagensps.se/?p=1704672",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/tj9ibwnwowlnvfymuzgbef0eojbe3q-0q1oo7ayt-300x300.jpeg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797896305000
+    },
+    {
+      "title": "Trumps drag ”har avslöjat akilleshälen”",
+      "description": "Trumps Epstein-veto ”har avslöjat republikanernas akilleshäl” inför nästa presidentval. Det anser New York Post -kolumnisten Rich Lowry. ”Detta kommer sannolikt att hemsöka republikanerna 2028”, skriver Lowry.",
+      "link": "https://www.expressen.se/nyheter/varlden/trumps-drag-har-avslojat-akilleshalen/",
+      "guid": "https://www.expressen.se/nyheter/varlden/trumps-drag-har-avslojat-akilleshalen/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797895534000
+    },
+    {
+      "title": "Alla tre vännerna dog på väg hem till jul",
+      "description": "Vännerna Aubrey Salud, Alexa Musser och Sara Martin skulle åka hem för att fira jul med sina familjer. Då dog alla tre i en olycka. ”Det är så orättvist”, skriver vännen Ella Rabitz.",
+      "link": "https://www.expressen.se/nyheter/varlden/alla-tre-vannerna-dog-pa-vag-hem-till-jul/",
+      "guid": "https://www.expressen.se/nyheter/varlden/alla-tre-vannerna-dog-pa-vag-hem-till-jul/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797895077000
+    },
+    {
+      "title": "Stanley Kubrick Director's Chair",
+      "description": "",
+      "link": "https://uncrate.com/stanley-kubrick-directors-chair/",
+      "guid": "https://uncrate.com/stanley-kubrick-directors-chair/",
+      "image": "https://uncrate.com/assets_c/2026/12/stanley-kubrick-directors-chair-4-darkened-thumb-960xauto-194759.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1797894000000
+    },
+    {
+      "title": "Flygskam? Inte på Kastrup när vi flyger som aldrig förr",
+      "description": "Flygskam är ett begrepp som har slagit rot i Sverige och drabbat flygresandet från Arlanda. Samtidigt går Kastrup starkt framåt när danskarna tar flyget som aldrig förr. Trots att flyget enbart står för runt fyra procent av den globala uppvärmningen hittills har begreppet flygskam gjort att många låter bli att resa med flyg. Så ser […]",
+      "link": "https://www.dagensps.se/weekend/resor/flygskam-inte-pa-kastrup-nar-vi-flyger-som-aldrig-forr/",
+      "guid": "https://www.dagensps.se/?p=1704665",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/sdl356pw5g0sgc-nh.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797893446000
+    },
+    {
+      "title": "350 elbilar i brand – efter storm i svenskfavoriten",
+      "description": "Kaosväder i svenskfavoriten • Saltvatten kom in i bilbatterier",
+      "link": "https://www.expressen.se/tv/nyheter/varlden/har-brinner-350-elbilar-efter-storm",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/har-brinner-350-elbilar-efter-storm",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797892782000
+    },
+    {
+      "title": "Stanley Kubrick's The Shining",
+      "description": "",
+      "link": "https://uncrate.com/stanley-kubricks-the-shining/",
+      "guid": "https://uncrate.com/stanley-kubricks-the-shining/",
+      "image": "https://uncrate.com/assets_c/2026/12/stanley-kubricks-the-shining-1-darkened-thumb-960xauto-194758.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1797892200000
+    },
+    {
+      "title": "Servera den gravade laxen som ett litet paket med äppelfyllning",
+      "description": "Snedskurna bitar med lax och med dill, hoppsan så gott, jag tar en bit till.",
+      "link": "https://yle.fi/a/7-10110778?origin=rss",
+      "guid": "https://yle.fi/a/7-10110778",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797890474000
+    },
+    {
+      "title": "Jacques Marie Mage A Clockwork Orange Eyewear",
+      "description": "",
+      "link": "https://uncrate.com/jacques-marie-mage-a-clockwork-orange-eyewear/",
+      "guid": "https://uncrate.com/jacques-marie-mage-a-clockwork-orange-eyewear/",
+      "image": "https://uncrate.com/assets_c/2026/12/stanley-kubrick-by-jmm-clockwork-orange-5-thumb-960xauto-194752.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1797890400000
+    },
+    {
+      "title": "AI-attackerna rusar 800 procent – intrång på 13 minuter",
+      "description": "Cyberattacker mot AI-system ökar tio gånger snabbare än andra hot. En autonom AI-agent klarade ett intrångsförsök på under 13 minuter. Attackerna mot världens AI-system har exploderat. I en färsk rapport från AWS MadPot – Amazon Web Services globala nätverk av så kallade honungsfällor – avslöjas hur hotbilden förändrats under 2026. Antalet försök att utnyttja sårbarheter […]",
+      "link": "https://www.dagensps.se/teknik/ai-attackerna-rusar-800-procent-intrang-pa-13-minuter/",
+      "guid": "https://www.dagensps.se/?p=1704656",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/vitaly-gariev-pexels-och-aws.png",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797889822000
+    },
+    {
+      "title": "Bidens egna ord: Stoppade Ukraina – rädd för kärnvapen",
+      "description": "Under hösten 2022 höll Ukraina på att driva ut ryssarna ur Cherson. Då klev Vita huset in – och stoppade framfarten. ”Ett katastrofalt genombrott av den ryska frontlinjen skulle kunna leda till ett beslut att använda taktiska kärnvapen”, skriver Joe Biden i sina nya memoarer.",
+      "link": "https://www.expressen.se/nyheter/varlden/bidens-egna-ord-stoppade-ukraina-radd-for-karnvapen/",
+      "guid": "https://www.expressen.se/nyheter/varlden/bidens-egna-ord-stoppade-ukraina-radd-for-karnvapen/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797889752000
+    },
+    {
+      "title": "Hon tar över FN",
+      "description": "Tillfälligt uppdrag",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=201f1cc4-a12b-4ee2-8757-23add727f2bc",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=201f1cc4-a12b-4ee2-8757-23add727f2bc",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797888252000
+    },
+    {
+      "title": "Försvarskommando sågas om jultomten",
+      "description": "Djurrättsorganisationen PETA kritiserar försvarskommandot NORAD med anledning av jultomten. ”Ge renarna en välförtjänt paus”, skriver PETA. Nu har NORAD svarat, skriver The Hill .",
+      "link": "https://www.expressen.se/nyheter/varlden/forsvarskommando--sagas-om-jultomten/",
+      "guid": "https://www.expressen.se/nyheter/varlden/forsvarskommando--sagas-om-jultomten/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797888012000
+    },
+    {
+      "title": "Politikern slutar vid 41 – får 50 000 livet ut",
+      "description": "Clara Herrmann är bara 41 år gammal. Ändå har den tyska politikern rätt till en livslång pension på 50 000 kronor i månaden. ”Inte tidsenligt”, rasar Berlins skattebetalarförbund.",
+      "link": "https://www.expressen.se/nyheter/varlden/politikern-slutar-vid-41-far-50-000-livet-ut/",
+      "guid": "https://www.expressen.se/nyheter/varlden/politikern-slutar-vid-41-far-50-000-livet-ut/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797887170000
+    },
+    {
+      "title": "Eduard Hallberg hittade farten efter snökaoset och knep andra raka pallplatsen",
+      "description": "Eduard Hallberg tog vara på slagläget i de italienska alperna. I ett stabilt andra åk körde han upp sig till tredje plats och tog karriärens femte pallplacering.",
+      "link": "https://yle.fi/a/7-10110913?origin=rss",
+      "guid": "https://yle.fi/a/7-10110913",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797886912000
+    },
+    {
+      "title": "Garb: Crisp",
+      "description": "",
+      "link": "https://uncrate.com/garb-crisp/",
+      "guid": "https://uncrate.com/garb-crisp/",
+      "image": "https://uncrate.com/assets_c/2026/12/Garb-Crisp-darkened-thumb-960xauto-194763.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1797886800000
+    },
+    {
+      "title": "Metas AI går inte att radera – men det finns ett sätt att stoppa den",
+      "description": "Det går inte att radera Metas AI ur Facebook. Men som svensk användare kan du stoppa bolaget från att träna på dina bilder och inlägg. Många läsare hör av sig och är frustrerade över Metas nya AI-funktioner som dyker upp i Facebook, Instagram och WhatsApp. Känslan av att man råkat tacka ja till något man […]",
+      "link": "https://www.dagensps.se/teknik/metas-ai-gar-inte-att-radera-men-det-finns-ett-satt-att-stoppa-den/",
+      "guid": "https://www.dagensps.se/?p=1704659",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/skarmavbild-2026-12-21-kl-211045-300x300.png",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797886712000
+    },
+    {
+      "title": "Nu går vi mot ljusare tider",
+      "description": "Vintersolståndet inträffade på måndagen. Det betyder att nätterna nu blir kortare och dagarna längre.",
+      "link": "https://yle.fi/a/7-10110907?origin=rss",
+      "guid": "https://yle.fi/a/7-10110907",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1797886214000
+    },
+    {
+      "title": "Nu vänder det mot ljusare tider",
+      "description": "Vintersolståndet här",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=89a017a1-0a1a-4721-9aec-81c94fdd41c6",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=89a017a1-0a1a-4721-9aec-81c94fdd41c6",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797886151000
+    },
+    {
+      "title": "Hotet från jultjuvarna: Ostron får polisskydd",
+      "description": "Hovrande helikopter och patrullerande båt. Ostronen utanför Frankrikes kust i Bretagne skyddas av polis så att inga stölder ska ske inför jul- och nyårshelgerna. – Jag har inte råd att sabba julen, säger ostronodlaren Pierre-Henri Aubry.",
+      "link": "https://www.expressen.se/nyheter/varlden/hotet-fran-jultjuvarna-ostron-far-polisskydd/",
+      "guid": "https://www.expressen.se/nyheter/varlden/hotet-fran-jultjuvarna-ostron-far-polisskydd/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797885218000
+    },
+    {
+      "title": "Toshiba 75\" G700 Series ArtVision 4K UHD Smart Fire TV",
+      "description": "",
+      "link": "https://uncrate.com/toshiba-75-g700-series-artvision-4k-uhd-smart-fire-tv/",
+      "guid": "https://uncrate.com/toshiba-75-g700-series-artvision-4k-uhd-smart-fire-tv/",
+      "image": "https://uncrate.com/assets_c/2026/12/toshiba-g700-1-thumb-960xauto-194571.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1797885191000
+    },
+    {
+      "title": "Ryska ilskan – pekas ut för explosionerna i Serbien",
+      "description": "Ryssland har pekats ut för de dödliga explosionerna i Serbien. ”Avskyvärt”, menar Kreml. Samtidigt intensifieras arbetet med att utreda orsaken till katastrofen.",
+      "link": "https://www.expressen.se/nyheter/varlden/ryska-ilskan-pekas-ut-for-explosionerna-i-serbien/",
+      "guid": "https://www.expressen.se/nyheter/varlden/ryska-ilskan-pekas-ut-for-explosionerna-i-serbien/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1797885131000
+    },
     {
       "title": "Ny studie: En viss sak under din barndom kan avslöja hur fort du kommer att åldras som vuxen",
       "description": "Uppgifter från drygt 1 000 personer visar att de som åldras fortast tydligen har något överraskande gemensamt, som kan spåras tillbaka till deras barndom.",
@@ -22,6 +272,16 @@
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1797884371000
+    },
+    {
+      "title": "Blood Oath Bourbon Pact No.12 Bourbon",
+      "description": "",
+      "link": "https://uncrate.com/blood-oath-bourbon-pact-no12-bourbon/",
+      "guid": "https://uncrate.com/blood-oath-bourbon-pact-no12-bourbon/",
+      "image": "https://uncrate.com/assets_c/2026/12/bo-pact-12-1-thumb-960xauto-194751.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1797883201000
     },
     {
       "title": "Gör din partner dig lyckligare?",
@@ -52,16 +312,6 @@
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
       "timestamp": 1797883010000
-    },
-    {
-      "title": "Miljonkuppen mot Putin",
-      "description": "Chockdraget bakom enorma attacken • Byggde tio kopior",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/zelenskyj-avslojar-taktiken-bakom-jattetillslaget",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/zelenskyj-avslojar-taktiken-bakom-jattetillslaget",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797882465000
     },
     {
       "title": "Grav kopplad till Ramses II hittad",
@@ -122,16 +372,6 @@
       "source": "Världens Historia",
       "sourceKey": "https://varldenshistoria.se/feed/rss",
       "timestamp": 1797881400000
-    },
-    {
-      "title": "Hotet från jultjuvarna: Ostron får polisskydd",
-      "description": "Hovrande helikopter och patrullerande båt. Ostronen utanför Frankrikes kust i Bretagne skyddas av polis så att inga stölder ska ske inför jul- och nyårshelgerna. – Jag har inte råd att sabba julen, säger ostronodlaren Pierre-Henri Aubry.",
-      "link": "https://www.expressen.se/nyheter/varlden/hotet-fran-jultjuvarna-ostron-far-polisskydd/",
-      "guid": "https://www.expressen.se/nyheter/varlden/hotet-fran-jultjuvarna-ostron-far-polisskydd/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797881135000
     },
     {
       "title": "S-profilen Daniel Suhonen måste betala för förtal",
@@ -344,26 +584,6 @@
       "timestamp": 1797874056000
     },
     {
-      "title": "Metas AI-agent Muse får uppgifter om dig via andra användare",
-      "description": "Du behöver inte använda Metas AI-agent för att den ska få veta saker om dig. Du behöver inte ens ha Facebook. Så här gör du för att hindra att AI:n samlar in dina uppgifter. Meta beskriver självt uppgifterna på sin hjälpsida för personer som inte använder Muse. Agenten finns i svenska appbutiker, och har släppts […]",
-      "link": "https://www.dagensps.se/foretag/metas-ai-agent-muse-far-uppgifter-om-dig-via-andra-anvandare/",
-      "guid": "https://www.dagensps.se/?p=1704648",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/dagens-ps-2-10.png",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797873509000
-    },
-    {
-      "title": "Hoppet ute: Regn på jul",
-      "description": "Drömmen om en vit jul i södra Sverige levde ett tag. Men inte längre. – Där det ligger snö i dag kommer det nog fortsätta vara vara snö till jul, säger Max Lindberg Stoltz, meteorolog på SMHI.",
-      "link": "https://www.expressen.se/nyheter/vader/hoppet-ute-regn-pa-jul/",
-      "guid": "https://www.expressen.se/nyheter/vader/hoppet-ute-regn-pa-jul/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797872975000
-    },
-    {
       "title": "Doug tar sig en närmare titt på GMA T.50",
       "description": "I pissregn... Nu har även Doug DeMuro fått klämma och känna lite på den exklusiva superbilen GMA T.50. Tyvärr var vädret uselt när han gjorde det men det går ju fortfarande att visa upp alla bilens \"quirks and features\" ändå. När han väl satte sig bakom ratten och körde iväg märkte han att det inte alls kändes konstigt att sitta i mitten av bilen. Han tycker även att det känns som att bilen skulle kunna funka bra till vardags och att den med sin svarta lack faktiskt smälter in i trafiken utan att direkt höja på någons ögonbryn. Han gillar även hur man har blandat modernt med analogt och tycker att den här är en av de mest speciella bilarna som finns där ute nu, och troligtvis i många år framöver. Bonusklipp nedan. Läs vidare och kommentera: https://feber.se/bil/doug-tar-sig-en-narmare-titt-pa-gma-t50/501039/ Läs mer om Doug DeMuro , GMA T.50 , superbil , Gordon Murray Automotive",
       "link": "https://feber.se/bil/doug-tar-sig-en-narmare-titt-pa-gma-t50/501039/?utm_source=rss&utm_medium=feed",
@@ -404,16 +624,6 @@
       "timestamp": 1797871851000
     },
     {
-      "title": "Plötsligt slänger sig alla ner under matchen – efter hotet",
-      "description": "Tvingas avbryta matchen efter oväntade hotet • Flyr undan",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/publiken-flydde-markliga-avbrottet-i-matchen",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/publiken-flydde-markliga-avbrottet-i-matchen",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797871514000
-    },
-    {
       "title": "Ensamma bjuds till julafton i gemenskap",
       "description": "Är du över 65 år och ensam på julafton? Då finns chans att äta julmat tillsammans med andra i Hammarbyhöjden.",
       "link": "https://www.mitti.se/stockholm/hammarby-skarpnack/ensamma-bjuds-till-julafton-i-gemenskap/",
@@ -422,36 +632,6 @@
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797871140000
-    },
-    {
-      "title": "Kronofogdens krav: Mohamed Ali ska betala allt",
-      "description": "Riksdagsledamoten Mohamed Ali (V) ska betala alla de skulder han samlat på sig genom åren. Det står klart sedan kronofogden omprövat hans gamla skuldsanering. – Beloppet höjs eftersom det finns helt andra möjligheter, med en väsentlig förbättring av ekonomin, säger Daniel Kinnerup, pressekreterare på myndigheten.",
-      "link": "https://www.expressen.se/nyheter/sverige/kronofogdens-krav-mohamed-ali-ska-betala-allt/",
-      "guid": "https://www.expressen.se/nyheter/sverige/kronofogdens-krav-mohamed-ali-ska-betala-allt/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797871131000
-    },
-    {
-      "title": "Talmannen åter i tjänst efter fruns bortgång",
-      "description": "Talmannen Andreas Norlén är tillbaka i tjänst efter hustrun Helenas bortgång, meddelar riksdagen.",
-      "link": "https://www.expressen.se/nyheter/politik/talmannen-ater-i-tjanst-efter-fruns-bortgang/",
-      "guid": "https://www.expressen.se/nyheter/politik/talmannen-ater-i-tjanst-efter-fruns-bortgang/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797870933000
-    },
-    {
-      "title": "Uppgifter: SD-falang planerar för ny strid om svenskhet",
-      "description": "SD-bråket om vem som är svensk är inte avgjort. Enligt uppgifter till Expressen tänker internkritiker ta strid mot ledningen. – Det kan spränga hela partiet, säger en källa.",
-      "link": "https://www.expressen.se/nyheter/politik/uppgifter-sd-falang-planerar-for-ny-strid-om-svenskhet/",
-      "guid": "https://www.expressen.se/nyheter/politik/uppgifter-sd-falang-planerar-for-ny-strid-om-svenskhet/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797870676000
     },
     {
       "title": "OpenAI släpper Skydive till Windows",
@@ -482,16 +662,6 @@
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1797870000000
-    },
-    {
-      "title": "Kycklingbaguette kan innehålla räkor – återkallas",
-      "description": "En kycklingbaguette som kan innehålla räkor återkallas, skriver Livsmedelsverket i ett pressmeddelande.",
-      "link": "https://www.expressen.se/nyheter/sverige/kycklingbaguette-kan-innehalla-rakor-aterkallas/",
-      "guid": "https://www.expressen.se/nyheter/sverige/kycklingbaguette-kan-innehalla-rakor-aterkallas/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797869518000
     },
     {
       "title": "Nytt Starship-försök ikväll",
@@ -594,16 +764,6 @@
       "timestamp": 1797867000000
     },
     {
-      "title": "Andreas Norlén tillbaka på jobbet",
-      "description": "Efter hustruns död",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=115c8b29-e81a-46b1-bc74-2e18de20570c",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=115c8b29-e81a-46b1-bc74-2e18de20570c",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797866809000
-    },
-    {
       "title": "Man begärs häktad efter Tyresörånet",
       "description": "Ett par i 60-årsåldern rånades i sin villa i Tyresö förra veckan. Nu har en man begärts häktad på sannolika skäl misstänkt för grovt rån och grov våldtäkt.",
       "link": "https://www.mitti.se/stockholm/tyreso/en-misstankt-efter-tyresoranet/",
@@ -624,6 +784,16 @@
       "timestamp": 1797866400000
     },
     {
+      "title": "Metas AI-agent Muse får uppgifter om dig via andra användare",
+      "description": "Du behöver inte använda Metas AI-agent för att den ska få veta saker om dig. Du behöver inte ens ha Facebook. Så här gör du för att hindra att AI:n samlar in dina uppgifter. Meta beskriver självt uppgifterna på sin hjälpsida för personer som inte använder Muse. Agenten finns i svenska appbutiker, och har släppts […]",
+      "link": "https://www.dagensps.se/foretag/metas-ai-agent-muse-far-uppgifter-om-dig-via-andra-anvandare/",
+      "guid": "https://www.dagensps.se/?p=1704648",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/dagens-ps-2-10.png",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1797866280000
+    },
+    {
       "title": "Förlängt elstöd 2027: Så lite sparar du på släckta lampor",
       "description": "Elstödet förlängs för 2027 och elskatten kan sänkas från februari. Vill du komma ner i pris på elräkningen genom egna medel räcker det föga att släcka lamporna. Vi går igenom vad som gör mer skillnad. Om man tar tio lampor som drar 4 watt var som exempel, så drar de 40 kilowattimmar om året. Sparar […]",
       "link": "https://www.dagensps.se/privatekonomi/forlangt-elstod-2027-sa-lite-sparar-du-pa-slackta-lampor/",
@@ -632,16 +802,6 @@
       "source": "Dagens PS",
       "sourceKey": "https://www.dagensps.se/feed",
       "timestamp": 1797865806000
-    },
-    {
-      "title": "Här hälsar renen på i Ica-butiken: ”Strosade runt”",
-      "description": "Finns det några snälla kunder? Ja, det var rena rama julafton när en oväntad gäst dök upp på Ica i Idre. – Det är första gången det här händer under mina fyra år, säger butikschefen Milton Andersson, 22.",
-      "link": "https://www.expressen.se/nyheter/sverige/har-halsar-renen-pa-i-ica-butiken-strosade-runt/",
-      "guid": "https://www.expressen.se/nyheter/sverige/har-halsar-renen-pa-i-ica-butiken-strosade-runt/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797865805000
     },
     {
       "title": "Proton lanserar översättningstjänst på webben",
@@ -712,26 +872,6 @@
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1797864984000
-    },
-    {
-      "title": "Nooshi Dadgostar kritiserar regeringen för höga elpriser",
-      "description": "Ulf Kristersson säger att Sverige är orimligt påverkat av ”andra länders energipolitik”. Nooshi Dadgostar (V) lägger i stället skulden på statsministern själv. – Regeringen pratar tvärtomspråket och för svenskarna bakom ljuset, säger hon.",
-      "link": "https://www.expressen.se/nyheter/politik/nooshi-dadgostar-kritiserar-regeringen-for-hoga-elpriser/",
-      "guid": "https://www.expressen.se/nyheter/politik/nooshi-dadgostar-kritiserar-regeringen-for-hoga-elpriser/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1797864972000
-    },
-    {
-      "title": "Norrmännen betalar 42 öre för elen – du betalar 172",
-      "description": "I södra Norge har staten låst elpriset för tre av fyra hushåll. Svenska villaägare betalar i december fyra till sex gånger mer. Det norska kristdemokratiska partiet KrF vill att alla hushåll i landets fyra sydligaste prisområden ska få så kallat norgespris automatiskt, rapporterar NRK. Den som inte vill ha det får i så fall själv […]",
-      "link": "https://www.dagensps.se/privatekonomi/norrmannen-betalar-42-ore-for-elen-du-betalar-172/",
-      "guid": "https://www.dagensps.se/?p=1704632",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/carloskarnorge.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797864851000
     },
     {
       "title": "Lobster roll med löjrom",
@@ -894,16 +1034,6 @@
       "timestamp": 1797860954000
     },
     {
-      "title": "FT: Abramovitj bakom Kremls väg runt sanktionerna",
-      "description": "Den tidigare Chelseaägaren Roman Abramovitj ska ha banat väg för A7, betalnätverket som blivit Rysslands viktigaste kanal förbi västs sanktioner. Det visar en granskning från Financial Times som bygger på läckta interna dokument och fyra källor med insyn. A7 startade 2024 och flyttar pengar åt ryska råvarujättar och försvarsindustrin, trots sanktionerna. Bolaget ägs till 51 […]",
-      "link": "https://www.dagensps.se/bors-finans/makro/ft-abramovitj-bakom-kremls-vag-runt-sanktionerna/",
-      "guid": "https://www.dagensps.se/?p=1704625",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/sdlit5c-57lsye-normalhires.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797860944000
-    },
-    {
       "title": "Slussens blå trappor stänger – så går du i stället",
       "description": "Busstrafikens flytt in i Katarinaberget ritar snabbt om kartan vid kajen i Slussen. Gamla terminalen blir arbetsområde – och såväl gångtunnel som trappor ska bort.",
       "link": "https://www.mitti.se/stockholm/sodermalm/slussens-bla-trappor-stanger-sa-gar-du-i-stallet/",
@@ -974,26 +1104,6 @@
       "timestamp": 1797858700000
     },
     {
-      "title": "Du behöver mindre pengar i bufferten än du tror – så ska du räkna",
-      "description": "När sparsugna människor räknar på hur stor buffert de behöver är det vanligt att de utgår från vad de brukar spendera varje månad. Men enligt privatekonomen Christine Benz på Morningstar kan det göra att man sätter sitt sparmål onödigt högt. Var tredje svensk kan inte betala en oväntad utgift på 10 000 kronor med egna […]",
-      "link": "https://www.dagensps.se/privatekonomi/du-behover-mindre-pengar-i-bufferten-an-du-tror-sa-ska-du-rakna/",
-      "guid": "https://www.dagensps.se/?p=1704454",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/kopia-8.png",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797858540000
-    },
-    {
-      "title": "Tesla ska anställa tusentals – facket klagar på lönerna",
-      "description": "Tesla satsar stort i Tyskland och behöver samla på sig stora mängder arbetskraft. Men trots återkommande kritik mot låga löner och långa arbetsveckor verkar inte alla anställda vara missnöjda. Grünheides fabrikschef André Thierig talar om flera tusen nya jobb. Bakom rekryteringsbehovet i fabriken, där omkring 13 000 personer redan arbetar, finns bland annat den planerade […]",
-      "link": "https://www.dagensps.se/varlden/tesla-ska-anstalla-tusentals-facket-klagar-pa-lonerna/",
-      "guid": "https://www.dagensps.se/?p=1704538",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/tesla-tyskland.png",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797858420000
-    },
-    {
       "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
       "description": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
@@ -1024,36 +1134,6 @@
       "timestamp": 1797858000000
     },
     {
-      "title": "(M) vill stoppa konstinköp för att spara pengar",
-      "description": "Dålig ekonomi i regionen? Stäng kulturkranen. I två regioner vill Moderaterna nu stoppa alla inköp av konst i ekonomiskt utsatta lägen. När man under andra världskriget i Storbritannien föreslog nedskärningar i kulturbudgeten påstås Winston Churchill ha sagt ”Vad ska vi då slåss för?” Det uttalandet är inte belagt, men i ett anförande inför Royal Academy […]",
-      "link": "https://www.dagensps.se/foretag/m-vill-stoppa-konstinkop-for-att-spara-pengar/",
-      "guid": "https://www.dagensps.se/?p=1704595",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/sdlmssdm8esl3a-nh-300x300.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797857943000
-    },
-    {
-      "title": "Försäkringsmissen sabbar julresan – bärgning kan kosta multum i jul",
-      "description": "Ett motorstopp på väg till julfirandet kan bli en dyr historia. Bärgningen kan kosta flera tusen kronor, och billigare blir det inte under julhelgen. Den som behöver en hyrbil för att komma vidare riskerar dessutom ytterligare utgifter, men rätt försäkringsskydd kan göra stor skillnad. Med julen runt hörnet väntar några av årets mest intensiva resdagar. […]",
-      "link": "https://www.dagensps.se/motor/forsakringsmissen-sabbar-julresan-bargning-kan-kosta-multum-i-jul/",
-      "guid": "https://www.dagensps.se/?p=1704431",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/bargning-vinter.png",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1797857820000
-    },
-    {
-      "title": "Fler lämnade kyrkan i år, konservatism en växande orsak",
-      "description": "Över 40 000 finländare har lämnat kyrkan sedan årskiftet. Kyrkoskatten är en orsak, men allt fler pekar också på kyrkans liberala värderingar.",
-      "link": "https://yle.fi/a/7-10110885?origin=rss",
-      "guid": "https://yle.fi/a/7-10110885",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797857227000
-    },
-    {
       "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
       "description": "Scientists have discovered a previously unknown genetic cause of diabetes in babies lurking within an overlooked region of human DNA. Mutations in two genes that do not produce proteins were found to disrupt around 800 other genes, many connected to the immune system. The breakthrough could reveal previously unknown mechanisms behind type 1 diabetes and open the door to new treatment strategies.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
@@ -1072,16 +1152,6 @@
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1797856200000
-    },
-    {
-      "title": "Maria Hoikkala blir ny polischef vid Sydvästra Finlands polisinrättning",
-      "description": "Polisstyrelsen valde Maria Hoikkala bland tre sökande. Hon har tidigare varit polismästare på Åland och polisöverinspektör vid Polisstyrelsen.",
-      "link": "https://yle.fi/a/7-10110888?origin=rss",
-      "guid": "https://yle.fi/a/7-10110888",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797856153000
     },
     {
       "title": "Han fick upp spåret på Sveriges dyraste försvunna tavla",
@@ -1152,16 +1222,6 @@
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797854400000
-    },
-    {
-      "title": "Beslutet är fattat: köksverksamheten på Flätan, Småland och Mocca läggs ner",
-      "description": "Egentliga Finlands välfärdsområde lägger ner verksamheten för att spara pengar. Aktivitetscentren är till för personer med funktionsnedsättningar.",
-      "link": "https://yle.fi/a/7-10110877?origin=rss",
-      "guid": "https://yle.fi/a/7-10110877",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1797852240000
     },
     {
       "title": "Fixa sista minuten-klapp på Centralstationen",
@@ -1972,66 +2032,6 @@
       "source": "Uncrate",
       "sourceKey": "https://feeds.feedburner.com/uncrate",
       "timestamp": 1797631200000
-    },
-    {
-      "title": "Uncrate Quick Ship Gifts",
-      "description": "",
-      "link": "https://uncrate.com/uncrate-quick-ship-gifts/",
-      "guid": "https://uncrate.com/uncrate-quick-ship-gifts/",
-      "image": "https://uncrate.com/assets_c/2025/12/9-11-black-3-thumb-960xauto-187552.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1797630534000
-    },
-    {
-      "title": "Current Backyard Holiday Gift Guide",
-      "description": "",
-      "link": "https://uncrate.com/current-backyard-holiday-gift-guide/",
-      "guid": "https://uncrate.com/current-backyard-holiday-gift-guide/",
-      "image": "https://uncrate.com/assets_c/2026/12/current-oven-ls-2-thumb-960xauto-194572.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1797628243000
-    },
-    {
-      "title": "Holden Puffy Slides",
-      "description": "",
-      "link": "https://uncrate.com/holden-puffy-slides/",
-      "guid": "https://uncrate.com/holden-puffy-slides/",
-      "image": "https://uncrate.com/assets_c/2026/12/holden-puffy-slide-black-darkened-thumb-960xauto-194734.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1797627600000
-    },
-    {
-      "title": "Supreme x Dyson V12 Detect Vacuum",
-      "description": "",
-      "link": "https://uncrate.com/supreme-x-dyson-v12-detect-vacuum/",
-      "guid": "https://uncrate.com/supreme-x-dyson-v12-detect-vacuum/",
-      "image": "https://uncrate.com/assets_c/2026/12/supreme-x-dyson-v12-detect-vacuum-1-darkened-thumb-960xauto-194736.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1797626700000
-    },
-    {
-      "title": "AG1 Pro",
-      "description": "",
-      "link": "https://uncrate.com/ag1-pro/",
-      "guid": "https://uncrate.com/ag1-pro/",
-      "image": "https://uncrate.com/assets_c/2026/12/ag1-61-thumb-960xauto-194715.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1797625810000
-    },
-    {
-      "title": "Marcellin Blacksmith Cleaver",
-      "description": "",
-      "link": "https://uncrate.com/marcellin-blacksmith-cleaver/",
-      "guid": "https://uncrate.com/marcellin-blacksmith-cleaver/",
-      "image": "https://uncrate.com/assets_c/2026/03/marcellin-blacksmith-cleaver-1-darkened-thumb-960xauto-189783.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1797624000000
     },
     {
       "title": "Förbjudna amoriner gömdes under golvet: Sällsynta takdelar från 1600-talet hittade i Genève trots religiöst förbud",
