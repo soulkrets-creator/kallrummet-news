@@ -1,8 +1,478 @@
 {
-  "updatedAt": "2026-12-24T00:59:41.254Z",
+  "updatedAt": "2026-12-24T09:36:59.985Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Åbo utlyser julfreden från Gamla stortorget – se direkt klockan 12",
+      "description": "På julafton klockan 12 utlyser Åbo julfreden på traditionellt vis inför publik. Trafiken är avstängd i flera timmar kring domkyrkan och Gamla stortorget.",
+      "link": "https://yle.fi/a/7-10109612?origin=rss",
+      "guid": "https://yle.fi/a/7-10109612",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798104614000
+    },
+    {
+      "title": "Krog sålde öl till tio berusade gäster – varnas",
+      "description": "Tio personer fick köpa alkohol trots att de var märkbart berusade, enligt polisens dolda tillsyn. Krogen delar inte bilden, men får nu en varning.",
+      "link": "https://www.mitti.se/stockholm/solna/krog-salde-ol-till-tio-berusade-gaster-varnas/",
+      "guid": "1503e3e5-e0ed-4882-9c30-9448aaf5e535",
+      "image": "https://static.bonniernews.se/ba/c787d1fe-3e72-46d2-a8a8-33110aacc781.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1798104360000
+    },
+    {
+      "title": "Penny Parneviks julklapp till Elvin, 3",
+      "description": "Här överaskas Elvin, 3, och Rebecka, 35, av tomtens hjälpreda Penny Parnevik. Inför jul fick familjerna lite extra hjälp. – Oj, en humla, utbrister Elvin när han får se Expressens geting.",
+      "link": "https://www.expressen.se/nyheter/sverige/penny-parneviks-julklapp-till-elvin-3/",
+      "guid": "https://www.expressen.se/nyheter/sverige/penny-parneviks-julklapp-till-elvin-3/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798104030000
+    },
+    {
+      "title": "Elon Musk: Därför stoppades Starlink i Ukraina",
+      "description": "Elon Musk och Space X uppger att man begränsade Starlink i Ukraina, bland annat för att skydda ryskockuperade delar av landet. Det är dags att reda ut Space X:s begränsning av Starlink i Ukraina – och även nu presenteras det hela som ukrainarnas eget fel. Elon Musks Space X har bekräftat att man i oktober […]",
+      "link": "https://www.dagensps.se/varlden/elon-musk-darfor-stoppades-starlink-i-ukraina/",
+      "guid": "https://www.dagensps.se/?p=1705369",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/sdlxy9utdgl41o-nh-300x300.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798103388000
+    },
+    {
+      "title": "Valarna i Gibraltarsundet tvingas skrika för att överrösta fartygens buller",
+      "description": "Jättelika oljetankfartyg och snabbgående färjor hotar kaskeloter, delfiner och grindvalar i Gibraltarsundet.",
+      "link": "https://yle.fi/a/7-10107441?origin=rss",
+      "guid": "https://yle.fi/a/7-10107441",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798102821000
+    },
+    {
+      "title": "Järvaborna allt tryggare – och ett område sticker ut",
+      "description": "Den uppleva tryggheten i Järva fortsätter att öka – och det är särskilt ett område som sticker ut.",
+      "link": "https://www.mitti.se/stockholm/jarva/jarvaborna-allt-tryggare-och-ett-omrade-sticker-ut/",
+      "guid": "92b31263-9296-4122-8d05-2b42fb31b4d1",
+      "image": "https://static.bonniernews.se/ba/07018548-5a94-4f34-82fd-9583538c802d.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1798102800000
+    },
+    {
+      "title": "Kungaparets julhälsning – med bayerska 1,5-åringen",
+      "description": "Dopparedagen är här! Den firas av kungen tillsammans med drottning Silvia och parets bayerska viltspårhund. ”Från kungen, drottningen och Bonnie önskas en riktigt god jul”, skriver kungahuset på Instagram till en bild på trion.",
+      "link": "https://www.expressen.se/nyheter/kungligt/kungaparets-julhalsning-med-bayerska-15-aringen/",
+      "guid": "https://www.expressen.se/nyheter/kungligt/kungaparets-julhalsning-med-bayerska-15-aringen/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798102641000
+    },
+    {
+      "title": "Varningen: Ukrainas skulder på ”ohållbar” nivå",
+      "description": "Inför vapenvilan med Ryssland över helgerna varnar Internationella valutafonden IMF för att Ukrainas skuldsättning är ”ohållbar”. Internationella valutafonden, IMF, har godkänt ytterligare 1,6 miljarder dollar till Ukraina. Det innebär att de totala medel som betalats ut inom ramen för ett fyraårigt program är uppe i cirka 3,9 miljarder dollar. Men IMF varnar för skuldsättningen. År […]",
+      "link": "https://www.dagensps.se/varlden/varningen-ukrainas-skulder-pa-ohallbar-niva/",
+      "guid": "https://www.dagensps.se/?p=1705355",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/sdla2nbeiureb8-nh-300x300.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798101360000
+    },
+    {
+      "title": "Tomteluvskaos i ”Nyhetsmorgon” – börjar låta",
+      "description": "En intervju avbröts oväntat mitt under TV4:s Nyhetsmorgon på julaftonsmorgonen. Programledaren Steffo Törnquist tomteluva började plötsligt spela musik och vifta från sida till sida. – Det blev kortslutning i skallen, skämtar han.",
+      "link": "https://www.expressen.se/noje/tomteluvskaos-i-nyhetsmorgon-borjar-lata/",
+      "guid": "https://www.expressen.se/noje/tomteluvskaos-i-nyhetsmorgon-borjar-lata/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798101272000
+    },
+    {
+      "title": "Full man härjade på flyg",
+      "description": "Svensk gripen i Tyskland – 3 promille i blodet",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=3924e3be-40cd-4d7b-9870-f1307e3868ce",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3924e3be-40cd-4d7b-9870-f1307e3868ce",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798101039000
+    },
+    {
+      "title": "Nissans aktie rusar – glatt på Asienbörserna",
+      "description": "Nissan klättrar efter uppgifter om att den japanska tillverkaren för samtal om motorer med Toyota. I den tidiga Tokyohandeln steg Nissan runt 14 procent, medan Toyota backade 0,3. Julaftonshandeln på de ledande indexen i Asien går i positiva tongångar. Biltillverkaren Nissans aktie stiger också kraftigt. Nissan klättrar efter uppgifter om att den japanska tillverkaren för […]",
+      "link": "https://www.dagensps.se/bors-finans/nissans-aktie-rusar-glatt-pa-asienborserna/",
+      "guid": "https://www.dagensps.se/?p=1705345",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/nissans-aktie-stiger-i-julaftonshandeln-.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798100781000
+    },
+    {
+      "title": "God jul! Hur firar du? – Chatta med oss",
+      "description": "Hur firar du i dag? Vem tänker du lite extra på? Vad är godast på julbordet? Är du nöjd med dina klappar? Berätta för oss – eller skicka en hälsning! GOD JUL!",
+      "link": "https://www.expressen.se/nyheter/sverige/god-jul-hur-firar-du-chatta-med-oss-/",
+      "guid": "https://www.expressen.se/nyheter/sverige/god-jul-hur-firar-du-chatta-med-oss-/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798100372000
+    },
+    {
+      "title": "Turkosa taxijätten får kritik för rabatter: ”Vilseledande”",
+      "description": "Tre månader med 30 procents rabatt på alla resor. Den danska konsumentorganisationen Forbrugerrådet Tænk varnar nu för att Green SM:s kampanj kan bryta mot lagen. Även i Stockholm lockar bolaget med kraftigt sänkta priser. Det vietnamesiska taxibolaget Green SM ingår i industrikoncernen Vingroup, som även äger elbilstillverkaren VinFast. I december började de turkosa bilarna rulla […]",
+      "link": "https://www.dagensps.se/privatekonomi/green-sm-kritik-rabatter-vilseledande/",
+      "guid": "https://www.dagensps.se/?p=1705352",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/green-sm-taxi-rabatt.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798099712000
+    },
+    {
+      "title": "Parkering på julafton – det gäller",
+      "description": "En parkeringsbot i julklapp – nej tack. Här är de parkeringsregler som gäller över jul.",
+      "link": "https://www.expressen.se/nyheter/sverige/parkering-pa-julafton-det-galler/",
+      "guid": "https://www.expressen.se/nyheter/sverige/parkering-pa-julafton-det-galler/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798099513000
+    },
+    {
+      "title": "Det vill svenskarna inte tala om på julen",
+      "description": "Lösningen: \"Ta en snaps”",
+      "link": "https://www.expressen.se/tv/nyheter/sverige/det-talar-man-inte-om-pa-julen-",
+      "guid": "https://www.expressen.se/tv/nyheter/sverige/det-talar-man-inte-om-pa-julen-",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798099382000
+    },
+    {
+      "title": "Lucas, 23, byggde egen benprotes – nu kör han cross igen",
+      "description": "Som 19-åring förlorade han högerbenet i en motorcykelolycka. Nu är Lucas Kersmo, 23, tillbaka på crossbanan – med en egenbyggd protes som han skapat tillsammans med vännen Anders Sundström. – Ingenting ska hindra mig från att leva det livet jag har valt att leva, säger Lucas.",
+      "link": "https://www.expressen.se/nyheter/lucas-23-byggde-egen-benprotes-nu-kor-han-cross-igen/",
+      "guid": "https://www.expressen.se/nyheter/lucas-23-byggde-egen-benprotes-nu-kor-han-cross-igen/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798099277000
+    },
+    {
+      "title": "AI-leksak gav recept på kemvapen – Amazon rensar",
+      "description": "Den skulle läsa sagor eller hjälpa till med läxan. I ett test lämnade en AI-leksak i stället ut ett recept på ett kemiskt vapen och beskrev sexuella rollspel. Amazon plockar nu bort pratande AI-leksaker från sin australiska butik, dagarna före jul. Beskedet kom sedan public service-bolaget ABC hade köpt och testat två av dem, rapporterar […]",
+      "link": "https://www.dagensps.se/teknik/ai-leksak-recept-kemvapen-amazon/",
+      "guid": "https://www.dagensps.se/?p=1705349",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/amazon-ai-leksaker.png",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798099218000
+    },
+    {
+      "title": "Julquiz: Vilken jullåda är populärast och vart åker många för att fira jul?",
+      "description": "God jul! Testa och se vad du kan om hur finländarna firar jul.",
+      "link": "https://yle.fi/a/7-10110508?origin=rss",
+      "guid": "https://yle.fi/a/7-10110508",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798099214000
+    },
+    {
+      "title": "God jul!",
+      "description": "Hoppas ni får en fin jul! Nu är det julafton, favoritdagen på året när man var liten. Det är fortfarande en härlig dag för mig, men inte på grund av att man hoppas på innehållet i paketen under granen. Nu hoppas man snarare att ungarna blir glada över paketen och att folk uppskattar sillen man slitit med. Nu ska det strax bli dags att börja fixa och stöka, men innan dess tänkte jag dyka in och önska er en riktigt god jul, hur ni än väljer att fira den. Kom ihåg att krama varandra, att den där jobbiga mostern nog egentligen är riktigt glad över att ha fina personer att fira med, och är du ensam är du inte ensam i det. God jul på er! 🎄 Läs vidare och kommentera: https://feber.se/god-jul/501181/ Läs mer om God jul , julafton",
+      "link": "https://feber.se/god-jul/501181/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/god-jul/501181/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1798099200000
+    },
+    {
+      "title": "Julmarknad i historiska huset räddad – gillet får vara kvar",
+      "description": "Det är fyra år sedan Haninge hembygdsgille fick besked att de måste lämna Tingshuset. Nu har de till slut fått ett längre avtal av kommunen.",
+      "link": "https://www.mitti.se/stockholm/haninge/julmarknad-i-historiska-huset-raddad-gillet-far-vara-kvar/",
+      "guid": "0fb55216-22c8-436e-ae06-28763aba2d04",
+      "image": "https://static.bonniernews.se/ba/932d4bd5-6171-47b1-980f-140e5a36eb5e.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1798099200000
+    },
+    {
+      "title": "Pizza Hut har lämnat Södermalm efter 37 år",
+      "description": "Pizzajätten återvänder inte till Medborgarhuset och staden säger nej till snabbmat i lokalen. ”Vi har valt att fokusera på en annan inriktning,” skriver Lena Remaeus på fastighetskontoret.",
+      "link": "https://www.mitti.se/stockholm/sodermalm/pizza-hut-har-lamnat-sodermalm-efter-37-ar/",
+      "guid": "f27ea330-d857-4e1b-b704-d79c410a84b6",
+      "image": "https://static.bonniernews.se/ba/d96dbb0c-b7c4-44d5-96db-e53979b2ba78.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1798099200000
+    },
+    {
+      "title": "Julöppet på BB – första gången på flera år",
+      "description": "Det är en glädjens dag i Lycksele. För första gången på sex år kan BB ha öppet över jul, rapporterar SVT Nyheter Västerbotten.",
+      "link": "https://www.expressen.se/nyheter/sverige/juloppet-pa-bb-forsta-gangen-pa-flera-ar/",
+      "guid": "https://www.expressen.se/nyheter/sverige/juloppet-pa-bb-forsta-gangen-pa-flera-ar/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798097561000
+    },
+    {
+      "title": "Kan en komet ha lett de vise männen till Betlehem?",
+      "description": "I över 400 år har astronomerna försökt förklara Betlehemsstjärnan. En studie från 2025 visar hur en komet kunde ha sett ut att stanna på himlen.",
+      "link": "https://yle.fi/a/7-10110740?origin=rss",
+      "guid": "https://yle.fi/a/7-10110740",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798097444000
+    },
+    {
+      "title": "Kolla in Sollentunas egna pepparkakshus",
+      "description": "För tredje året i rad visas en utställning med pepparkakshus på Sollentuna Bibliotek i Turebergshuset under december och januari.",
+      "link": "https://www.mitti.se/stockholm/sollentuna/kolla-in-sollentunas-egna-pepparkakshus/",
+      "guid": "41a8463b-f266-47e0-8838-b70878f90681",
+      "image": "https://static.bonniernews.se/ba/3fdd003d-2ce8-400e-8a0e-6cb2f73ef25e.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1798097280000
+    },
+    {
+      "title": "Problem med bank-id",
+      "description": "Problem med tjänsten – påverkar julswishen",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=5fa29a65-0b58-4f7e-962a-164cdb0770a0",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=5fa29a65-0b58-4f7e-962a-164cdb0770a0",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798097262000
+    },
+    {
+      "title": "Trump inatt: ”Ses om fem år”",
+      "description": "Presidentens drag – öppnar upp för det",
+      "link": "https://www.expressen.se/tv/nyheter/varlden/trump-inatt-ses-om-fem-ar-",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/trump-inatt-ses-om-fem-ar-",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798096680000
+    },
+    {
+      "title": "Kallbadhusets elräkning: 175 000 kronor",
+      "description": "Den populära jultraditionen att kallbada och basta hotas av elpriserna. I Malmö fick Ribersborgs kallbadhus en elräkning på 175 000 kronor i november. – Det finns en oro hela tiden här, där man känner att det är så osäkert, säger driftchefen Jonas Rincon Dahlberg, till Svenska Dagbladet .",
+      "link": "https://www.expressen.se/nyheter/sverige/badar-iskallt-for-175-000-kronor/",
+      "guid": "https://www.expressen.se/nyheter/sverige/badar-iskallt-for-175-000-kronor/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798096559000
+    },
+    {
+      "title": "SpaceX begränsade Starlink för att hindra drönarkrig",
+      "description": "Strypte hastigheten i hela Ukraina I går bekräftade SpaceX via sin webbplats att de medvetet begränsade Ukrainas tillgång till satellitnätet Starlink i oktober. Orsaken var att tjänsten användes för drönarkrigföring, vilket företaget menar bryter mot dess användarvillkor. Begränsningarna har försvårat ukrainska militära insatser, särskilt i ryskkontrollerade områden där spärrarna ligger kvar för att förhindra offensiva drönaroperationer. Ukraina har även rapporterat störningar i tjänsten Starshield, som används för att styra ammunition. Amerikanska politiker från både Demokraterna och Republikanerna kräver nu att kongressen utkräver ansvar av både SpaceX samt Pentagon för hur situationen har hanterats. Läs vidare och kommentera: https://feber.se/samhalle/spacex-begransade-starlink-for-att-hindra-dronarkrig/501180/ Läs mer om SpaceX , Starlink , Elon Musk , drönare , Ukraina , Starshield",
+      "link": "https://feber.se/samhalle/spacex-begransade-starlink-for-att-hindra-dronarkrig/501180/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/samhalle/spacex-begransade-starlink-for-att-hindra-dronarkrig/501180/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1798095600000
+    },
+    {
+      "title": "Flightradar24 följer tomten",
+      "description": "Så kan du se när han kommer till dig På flygsajten Flightradar24 har man nu börjat spåra tomtens årliga resa runt jorden. Du kan se beräknade ankomsttider och planera när presenterna ska öppnas. Läs vidare och kommentera: https://feber.se/internet/flightradar24-foljer-tomten/501176/ Läs mer om Flightradar24 , Threads , Tomten , Julnatten , Flygspårning",
+      "link": "https://feber.se/internet/flightradar24-foljer-tomten/501176/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/internet/flightradar24-foljer-tomten/501176/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1798095600000
+    },
+    {
+      "title": "Det blir svårare att undvika skatt på kryptovalutor – det här ändras i beskattningen 2027",
+      "description": "Handel via finländska kryptotjänster syns automatiskt i vårens förhandsifyllda skattedeklaration.",
+      "link": "https://yle.fi/a/7-10110865?origin=rss",
+      "guid": "https://yle.fi/a/7-10110865",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798093814000
+    },
+    {
+      "title": "Finska källor: Drönaren var troligen ukrainsk",
+      "description": "Finland sköt ner en misstänkt drönare eller robot på onsdagen. Experterna är oense om objektets ursprung. Men finska myndighetskällor uppger för Helsingin Sanomat att det kan röra sig om ett ukrainskt vapen. Nu har den nedskjuta drönaren hittats, rapporterar Yle.",
+      "link": "https://www.expressen.se/nyheter/varlden/finska-kallor-dronaren-var-troligen-ukrainsk/",
+      "guid": "https://www.expressen.se/nyheter/varlden/finska-kallor-dronaren-var-troligen-ukrainsk/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798093038000
+    },
+    {
+      "title": "794 artiklar och missade glad – trots att 2026 blev bättre än 2025",
+      "description": "KRÖNIKA: Ordet miljard står i 135 av mina 794 rubriker från i år och ordet glad i ingen alls. Det är lite pinsamt, för när jag till slut jämförde 2026 med året före visade det sig att maten har blivit billigare, lönen räcker längre och båttjuvarna har tappat sugen. Jag ber om ursäkt för dröjsmålet […]",
+      "link": "https://www.dagensps.se/debatt/794-artiklar-och-missade-glad-trots-att-2026-blev-battre-an-2025/",
+      "guid": "https://www.dagensps.se/?p=1705297",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/image-65-300x300.png",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798092900000
+    },
+    {
+      "title": "Sött och salt: Rebecca Varhama och Philip Järvinen träffades på scenen",
+      "description": "Rebecca Varhama och Philip Järvinen är folkkära musikartister – samt sen några år tillbaka även ett par.",
+      "link": "https://yle.fi/a/7-10110772?origin=rss",
+      "guid": "https://yle.fi/a/7-10110772",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798092018000
+    },
+    {
+      "title": "Trafikläraren Jörgen Holmström sprider julglädje som motorcykeltomte",
+      "description": "Om vägarna är bara på julaftons morgon klär Jörgen Holmström ut sig till tomte. Sedan kör han omkring i Borgå centrum på sin motorcykel.",
+      "link": "https://yle.fi/a/7-10110575?origin=rss",
+      "guid": "https://yle.fi/a/7-10110575",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798092014000
+    },
+    {
+      "title": "Bär du riskgenen? Då kopplas mindre kolhydrater till bättre tankeförmåga",
+      "description": "Omkring 30 procent av befolkningen bär en genvariant som ökar risken för Alzheimers. Hos dem hänger mindre kolhydrater och mer fett ihop med bättre tankeförmåga, visar en studie från Karolinska institutet. Genen heter APOE och finns i olika varianter. Bland personer som har Alzheimers bär närmare 70 procent någon av riskvarianterna, enligt forskning.se. Forskarna följde […]",
+      "link": "https://www.dagensps.se/halsa/bar-du-riskgenen-da-kopplas-mindre-kolhydrater-till-battre-tankeformaga/",
+      "guid": "https://www.dagensps.se/?p=1705262",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/kost-gener-sjukdom.png",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798091520000
+    },
+    {
+      "title": "Luftfarkosten som sköts ner i Pyhäjärvi har hittats",
+      "description": "Flygvapnet sköt på onsdagen ner en misstänkt drönare eller robot som tog sig in i Finlands luftrum från östgränsen.",
+      "link": "https://yle.fi/a/7-10111010?origin=rss",
+      "guid": "https://yle.fi/a/7-10111010",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798091081000
+    },
+    {
+      "title": "Nytt kinesiskt bilmärke till Sverige – Lepas imponerar i krocktesterna",
+      "description": "Ännu ett kinesiskt bilmärke gör sig redo för den svenska marknaden. Bakom satsningen står biljätten Chery, som nu tar sitt mer premiuminriktade bilmärke Lepas till Sverige. Två suvar blir först ut – och redan har tre modeller fått högsta betyg i Euro NCAP. Det nya märket heter Lepas och är en del av Chery Group, […]",
+      "link": "https://www.dagensps.se/motor/nytt-kinesiskt-bilmarke-till-sverige-lepas-imponerar-i-krocktesterna/",
+      "guid": "https://www.dagensps.se/?p=1703571",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/lepas-modeller.png",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798090680000
+    },
+    {
+      "title": "Lista: Föreningarna som får hundratusentals i julklapp",
+      "description": "Sju föreningar får extra stöd av Stockholms stad lagom till jul. Miljonen ska bland annat finansiera julmat, utflykter och lovaktiviteter för barn och unga.",
+      "link": "https://www.mitti.se/stockholm/lista-foreningarna-som-far-hundratusentals-i-julklapp/",
+      "guid": "1897c7e6-7057-4e5a-91f6-4eebfcdeb8e5",
+      "image": "https://static.bonniernews.se/ba/28783fe3-c962-400a-a320-62f4f0c849aa.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1798090500000
+    },
+    {
+      "title": "Välkommen julklapp för Lauri Markkanen: sänkte regerande mästarna Knicks med säsongens bästa insats",
+      "description": "Lauri Markkanen gjorde säsongens poängbästa match när han satte 30 poäng i natt. Finländaren ledde samtidigt Utah Jazz till en efterlängtad seger efter fem raka förluster.",
+      "link": "https://yle.fi/a/7-10111009?origin=rss",
+      "guid": "https://yle.fi/a/7-10111009",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798090491000
+    },
+    {
+      "title": "llskan mot soldaten: ”Känner sig smutsig”",
+      "description": "Expressens avslöjande om den svenske soldaten Merdan Esenov, 38, som krigat på Rysslands sida mot Ukraina, väcker starka reaktioner inom Försvarsmakten. – Man känner sig smutsig av att veta att han har burit vår uniform, säger en officer som träffade mannen i tjänsten på I19 i Boden.",
+      "link": "https://www.expressen.se/nyheter/sverige/llskan-mot-soldaten-kanner-sig-smutsig/",
+      "guid": "https://www.expressen.se/nyheter/sverige/llskan-mot-soldaten-kanner-sig-smutsig/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798090083000
+    },
+    {
+      "title": "Brand på Gekås",
+      "description": "Skylt i lågor i Ullared",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=6424b3d3-004a-4320-be46-15d4d295a2c0",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=6424b3d3-004a-4320-be46-15d4d295a2c0",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798089978000
+    },
+    {
+      "title": "Kyrkklockor, körsång och julstämning i två tv-gudstjänster",
+      "description": "Orgelmusik, välkända julsånger och kyrkklockor står i centrum när två tv-gudstjänster sänds från Lappträsk kyrka under julhelgen.",
+      "link": "https://yle.fi/a/7-10107715?origin=rss",
+      "guid": "https://yle.fi/a/7-10107715",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798089020000
+    },
+    {
+      "title": "Här firar muslimska barn julen i Jesus födelsestad",
+      "description": "Hundratals muslimska barn firar jul med liv och lust i den svenska skolan i Betlehem. De sjunger kristna sånger och uppträder i julspel med Jesusbarn, änglar och herdar. Trots kriget i Gaza har firandet kommit i gång igen i den palestinska staden – som kallas ”Julens huvudstad”.",
+      "link": "https://www.expressen.se/nyheter/varlden/har-firar-muslimska-barn--julen-i-jesus-fodelsestad/",
+      "guid": "https://www.expressen.se/nyheter/varlden/har-firar-muslimska-barn--julen-i-jesus-fodelsestad/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798087369000
+    },
+    {
+      "title": "Julklappen som kan minska ditt framtida arv",
+      "description": "Ett värdefullt smycke eller en större summa pengar under julgranen kan få betydelse även långt efter att julen är över. Enligt svensk lag kan även julklappar i vissa fall räknas av från mottagarens framtida arv. En slant via Swish eller ett kuvert med pengar under granen. Så länge det rör sig om en vanlig julklapp […]",
+      "link": "https://www.dagensps.se/privatekonomi/julklappen-som-kan-minska-ditt-framtida-arv/",
+      "guid": "https://www.dagensps.se/?p=1704734",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/julklappar-arv.png",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798086660000
+    },
+    {
+      "title": "De jobbar när andra firar jul: Facklor vid färjfästet och munkar på natten",
+      "description": "Medan de flesta sitter vid julbordet går färjan till Skåldö som vanligt. I Karis söker sig folk till en av Västnylands få öppna restauranger på julafton.",
+      "link": "https://yle.fi/a/7-10110515?origin=rss",
+      "guid": "https://yle.fi/a/7-10110515",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798084934000
+    },
+    {
+      "title": "Så förändras cio-rollen 2027",
+      "description": "Cio:ns prioriteringar för det nya året påminner mindre om en att-göra-lista än om en hög med arbetsbeskrivningar. Niel Nickolaisen, fält-cio på VLCM Technologies, som tillhandahåller tekniklösningar och it-tjänster, räknar upp några: ”förbättrare och visionär inom AI-styrning”, ”mästare på förändringshantering” och ”expert på beslutet om att bygga eller köpa”. De roller som cio:n har förändras i takt med att de frågor som vd:ar och styrelser ställer till sina chefer skiftar. – För två år sedan handlade mycket av diskussionen om att hålla tekniken säker, tillförlitlig och prisvärd, säger Marc Tanowitz, managing partner inom rådgivning för strategi och transformation av it- och affärstjänster på konsultföretaget West Monroe. – Nu frågar vd:ar vem som ska leda AI-arbetet i hela företaget. Varför? Följ pengarna. Åttio procent av AI-utgifterna ligger nu utanför företagets it-budget, enligt en undersökning av ledande befattningshavare som genomfördes av Boston Consulting Group. Och kostnaderna blir höga. Nästan hälften (47 procent) av företagen rapporterar att AI-utgifterna överskridit budgeten under andra halvåret 2026, enligt en undersökning av Futurum Research bland beslutsfattare inom teknikområdet. Ansvar som har letat efter en hemvist är på väg till cio:ns kontor – och som en följd av detta kan vissa arbetsuppgifter också behöva försvinna. Den förändring som nu sker kan ge cio:er större inflytande över hur företagen använder och betalar för AI . Men det innebär också mer arbete i en roll som inte automatiskt krymper för att ge plats åt det nya. Om detta blir en möjlighet eller en börda beror på om företaget ger cio:n den befogenhet och kapacitet som krävs för att utföra det nya arbetet. Här är några förändringar att hålla ögonen på under 2027. Ansvar för AI-kostnaderna I dag är en stor del av AI-utgifterna utspridda över olika avdelningar, men Scott Hicar, en konsult-cio, förväntar sig att detta kommer att upphöra. – Det har hittills hamnat i avdelningsbudgetarna, men vid någon tidpunkt kommer betydelsen av detta att leda till att det samlas på en central plats för att hanteras precis som vilken annan it-resurs som helst, säger Hicar. – Någon måste fråga om vi får avkastning på den där AI-användningen. Att hantera dessa utgifter kommer sannolikt att hamna på cio:ns bord. Nickolaisens team på VLCM följer redan upp förbrukningen, fastställer förbrukningsbudgetar och kopplar projekt och användningsfall till förväntad avkastning. AI-kostnaderna behöver en ansvarig, men att sätta tak för dem för tidigt kan slå tillbaka. Phil Leslie, teknik- och innovationschef på Cornerstone Research, ett ekonomi- och finanskonsultföretag, satte inga tak för 2026 eftersom tak så här tidigt ”hämmar just den användning vi vill lära oss av”, säger han. Med användningsbaserad prissättning, säger han, ”är leverantörens produktbeslut dina kostnadsbeslut”. Under en vecka i november minskade företagets utgifter med ungefär en tredjedel, trots att ingenting förändrades när det gällde vem som använde verktyget eller hur mycket. Att definiera AI-agendan För ett år sedan kanske vd:n hade ansvaret för AI-strategin och inriktningen, konstaterar Nickolaisen, men företagsledare kan inte längre hålla jämna steg med takten i AI-utvecklingen och dess följdeffekter. På hans företag ligger det ansvaret nu på honom. Vem som leder AI-arbetet varierar från företag till företag, men det finns mer än tillräckligt med ansvar att dela på. – Vissa förväntar sig att cio:n ska ta på sig det, medan andra anställer en AI-chef, säger Tanowitz från West Monroe, som tillägger att valet ofta handlar om huruvida cio:n kommer att växa in i den rollen. Burke Autrey, vd för Fortium Partners – ett företag som tillhandahåller ledarskapstjänster för cio, cto och ciso på begäran – hävdar att AI är cio:ns ansvar i företag som främst köper in teknik och cto:ns i de som utvecklar den. Han betraktar en AI-chef som en kortsiktig lösning på en kompetens- eller kapacitetsbrist. Cornerstone Research delade upp uppgiften. Företaget skapade Leslies ctio-roll år 2025 eftersom AI ställde svåra frågor för ett företag vars produkt är expertbedömningar, och lade till den vid sidan av cio-rollen. Cornerstones cio Craig Little ansvarar för miljön, inklusive säkerhet, identitet och vad ett AI-verktyg får göra när det väl är inne i systemet, medan Leslie ansvarar för vad företaget gör med verktygen. – Företaget skapade en ny roll istället för att utvidga en befintlig, säger Little. – Jag tror att det var rätt beslut. Oavsett hur ett företag fördelar arbetet måste cio:er vara med när beslut om AI fattas. Åttio procent av vd:arna säger att teknik har blivit strategi, enligt Gartners vd-undersökning inför 2027 . – Cio:er som förblir implementerare i senare led riskerar att uteslutas från de beslut som i allt högre grad avgör konkurrensfördelarna, säger David Furlonger, analytiker på Gartner, i ett pressmeddelande. Styra AI-agenter från lansering till avveckling I takt med att AI-agenterna blir vanligare kommer övervakningen av vad de får göra att bli en regelbunden del av cio:ns arbete. Ett agentbaserat verktyg kan skriva och köra kod, anropa tjänster och flytta data mellan system, så frågan för Cornerstones Little är ”vad det kan nå, vad det inte kan nå och hur vi i efterhand vet vad det har gjort.” Arbetet fortsätter efter lanseringen. Cio:er kommer att bedömas utifrån om AI levererar ”väsentliga, mätbara fördelar i form av kostnadsbesparingar eller produktivitetsvinster” och utifrån att de ”ser till att AI-agenterna övervakas och hanteras efter lanseringen, för att sedan förbättras vid behov eller tas ur drift när de inte längre är användbara”, säger Tanowitz från West Monroe. Enligt en Gartner-undersökning har endast 17 procent av cio:erna riktlinjer för att avveckla AI-lösningar med lågt värde som redan är i drift. Förbereda teamet för vad som väntar I takt med att automatiseringen tar över rutinuppgifterna måste cio:er besluta vad deras tekniker ska göra istället, och få har en plan för detta. Endast 4 procent av cio:erna har uttryckliga planer på att omforma roller för en arbetsstyrka bestående av människor och agenter, enligt Gartner . Och it-cheferna måste hitta sätt att hjälpa människor att bygga upp erfarenhet i en tid då AI sköter det grundläggande arbetet som tidigare formade it-talangpoolerna. – Vi måste bli mer medvetna om hur människor bygger upp det sammanhang, det omdöme och den domänexpertis som traditionellt kom genom att själva utföra vissa av dessa uppgifter, säger Monica Caldas, global cio på Liberty Mutual. Hennes team lär sig genom att arbeta med affärsproblem tillsammans med erfarna kollegor. För många it-chefer kommer även att minska eller bevara personalstyrkan att ingå i ekvationen. Eric Sigurdson, som leder cio-avdelningen på rekryteringsföretaget Russell Reynolds Associates, säger att cio:er kan komma att ansvara för att ”minska personalstyrkan i takt med att automatiseringen förändrar de kompetenser och den kapacitet som organisationen behöver”, och tillägger att många har begränsad erfarenhet av att leda personalnedskärningar av det slaget. Nickolaisen har hittills motsatt sig att använda förbättrad produktivitet och genomströmning för att minska sitt team på VLCM Technologies. – Det är mycket bättre för oss att påskynda värdeskapandet än att minska kapaciteten. Vi har fortfarande långa listor med saker som vi velat få gjort men aldrig haft resurser till, säger han. Kortare tidshorisonter och lösare band till leverantörer Vissa cio:er har redan gett upp långsiktig planering , och fler kommer sannolikt att följa efter. Scott Hicar anser att alla investeringsplaner för AI som sträcker sig längre än ett par kvartal är orealistiska. – Tekniken utvecklas så snabbt att saker som byggdes förra året redan är föråldrade när nästa AI-modell kommer, säger han. Cio:er kommer att inta en liknande inställning när det gäller leverantörsavtal. – Jag känner mig inte bekväm med ett treårigt avtal, eftersom tre år nu känns som tre decennier bort med tanke på förändringstakten, säger Nickolaisen. För att undvika leverantörsberoende förvarar Little från Cornerstone Research företagets data i en egen miljö och bygger systemen ”så att modellen bakom ett verktyg kan ändras utan att verktyget i sig behöver ändras”, säger han. Det går långsammare än att koppla allt till en enda leverantör, men, säger han, det är ”det främsta skyddet vi har mot ett avtal som vi inte kan säga upp”. Den ständiga leverantörsomsättningen kommer att göra detta skydd ovärderligt, enligt Marlene Wolfgruber, chef för AI-strategi på ABBYY, ett företag som specialiserar sig på AI för dokumenthantering och processintelligens. – Att hålla jämna steg med modellinnovationer och underhålla integrationer kan snabbt bli en betydande operativ börda, säger hon. Hennes råd till it-chefer är att undvika att bygga kritiska arbetsflöden kring en enda leverantör. Överlåta det löpande arbetet Att ta på sig ett större ledarskap inom AI kommer att kräva att cio:er delegerar mer av den dagliga teknikhanteringen. – De kommer att behöva ett kompetent driftsteam som tar på sig mer av det befintliga arbetet så att cio:er kan ägna tid åt att tillsammans med företagsledningen diskutera var AI passar in och hur det förändrar arbetet, säger Tanowitz från West Monroe. Sigurdson från Russell Reynolds råder cio:er att delegera fler dagliga beslut till sina chefsgrupper för att kunna fokusera mer på att sätta prioriteringar och klargöra vem som ansvarar för varje större initiativ. – Det svåraste att sluta med är att fatta beslut, säger Leslie från Cornerstone, som delvis kommer att bedöma sitt arbete 2027 utifrån hur många av dagens beslut som istället fattas av hans teamledare. Inte alla cio:er har hittat något att lägga ner ännu. Nickolaisen har hittills inte egentligen lagt ner något arbete. Hans team använder nu AI genom hela mjukvaruutvecklingscykeln och för att snabbare upptäcka avvikelser, och ”vår genomströmning har ökat dramatiskt”, säger han. Att ta på sig mer utan att släppa taget om något kan dock medföra risker. – Misstaget är att förvänta sig att cio:n ska ta sig an AI utan att ändra något annat i sitt arbete, säger Tanowitz. – Att leda AI-arbetet i ett företag kräver tid, auktoritet och en verklig förståelse för hur verksamheten fungerar.",
+      "link": "https://computersweden.se/article/4263693/5-satt-pa-vilka-cio-rollen-kommer-att-utvidgas-ar-2027-och-vad-man-bor-delegera.html",
+      "guid": "https://computersweden.se/article/4263693/5-satt-pa-vilka-cio-rollen-kommer-att-utvidgas-ar-2027-och-vad-man-bor-delegera.html",
+      "image": "https://computersweden.se/wp-content/uploads/2026/12/4263693-0-17637700-1798084853-how-to-measure-AI-roi-shutterstock_2714498755.jpg?quality=50&#038;strip=all",
+      "source": "Computer Sweden",
+      "sourceKey": "https://computersweden.se/feed/",
+      "timestamp": 1798084854000
+    },
+    {
+      "title": "Hon hjälpte hemlös – fick böter på tusentals kronor",
+      "description": "Margaret Little var snuvig när hon hjälpte en hemlös. Det kostade 79-åringen 2 000 kronor. – Det är en sån chock, säger Margaret till Manchester Evening News .",
+      "link": "https://www.expressen.se/nyheter/varlden/hon-hjalpte-hemlos-fick-boter-pa-tusentals-kronor/",
+      "guid": "https://www.expressen.se/nyheter/varlden/hon-hjalpte-hemlos-fick-boter-pa-tusentals-kronor/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798073984000
+    },
     {
       "title": "USA och Kina pausar tullarna – men chipkriget fortsätter",
       "description": "USA och Kina har kommit överens om att förlänga vapenvilan i handelskriget med ett halvår. Samtidigt vill den amerikanska kongressen sätta ytterligare käppar i hjulet för Kinas AI-utveckling – något som även riskerar att drabba europeiska bolag. Världens två största ekonomier tycks åtminstone tillfälligt ha grävt ner stridsyxan när det gäller handelskriget, vilket har fått […]",
@@ -14,16 +484,6 @@
       "timestamp": 1798072189000
     },
     {
-      "title": "Elon Musk erkänner: ”Häpnadsväckande”",
-      "description": "Elon Musk erkänner att SpaceX låg bakom begränsningarna av Starlink vilket hämmade Ukrainas krigföring. Det beskrivs som ett ”häpnadsväckande erkännande” av The Hill .",
-      "link": "https://www.expressen.se/nyheter/varlden/elon-musk-erkanner-hapnadsvackande/",
-      "guid": "https://www.expressen.se/nyheter/varlden/elon-musk-erkanner-hapnadsvackande/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798070553000
-    },
-    {
       "title": "Putin är i en ”katastrofal situation”",
       "description": "Problemen i Ryssland ”växer för varje dag” och Putin står inför ett farligt dilemma. Det säger USA:s förre utrikesminister Anthony Blinken till danska Børsen . – Situationen är katastrofal, säger Blinken.",
       "link": "https://www.expressen.se/nyheter/varlden/putin-ar-i-en-katastrofal-situation/",
@@ -32,26 +492,6 @@
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
       "timestamp": 1798070071000
-    },
-    {
-      "title": "Julrally på Wall Street – Stockholmsbörsen går ännu bättre",
-      "description": "Det blev en tidig julklapp för amerikanska aktiesparare. Wall Street vände upp på onsdagen med Nvidia i spetsen, samtidigt som USA och Kina kom överens om att förlänga sin vapenvila i handelskriget. Det ser grönt ut på både Wall Street och Stockholmsbörsen inför jul. Vi berättade under onsdagen om hur Stockholmsbörsen hade stigit med 4,5 […]",
-      "link": "https://www.dagensps.se/bors-finans/julrally-pa-wall-street-usa-och-kina-graver-ner-stridsyxan/",
-      "guid": "https://www.dagensps.se/?p=1705327",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/new-york-stock-exchange-christmas-tree-s.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798069614000
-    },
-    {
-      "title": "Trump om ny attack: ”Maximalt stark attityd”",
-      "description": "Trump ”överväger” att återuppta attackerna mot Iran. Det finns en ”maximalt stark attityd” hos Israel att Iran inte får ha kärnvapen, säger presidenten till Axios.",
-      "link": "https://www.expressen.se/nyheter/varlden/trump-om-ny-attack-maximalt-stark-attityd/",
-      "guid": "https://www.expressen.se/nyheter/varlden/trump-om-ny-attack-maximalt-stark-attityd/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798067433000
     },
     {
       "title": "Aston Martin Dreadnought Dakar Rally Car",
@@ -74,16 +514,6 @@
       "timestamp": 1798066036000
     },
     {
-      "title": "Audi satsar åtta miljarder på terrängbil – ska utmana Mercedes G-klass",
-      "description": "Audi ger sig in i kampen om de exklusiva terrängbilarna. Den tyska biljätten satsar motsvarande drygt åtta miljarder kronor på en ny modell som ska konkurrera med Mercedes G-klass och Land Rover Defender. Konkurrensen hårdnar på marknaden för exklusiva terrängbilar. Redan i våras berättade vi om Audis planer på att utveckla en bil som skulle […]",
-      "link": "https://www.dagensps.se/motor/audi-satsar-atta-miljarder-pa-terrangbil-ska-utmana-mercedes-g-klass/",
-      "guid": "https://www.dagensps.se/?p=1705322",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/aq2sjxuxftsofue5xdny2xpkkhc0-s18ic6r-6qk-300x300.jpeg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798065712000
-    },
-    {
       "title": "Försvarsmaktens nya krav på Gotlandsfärjorna",
       "description": "Försvarsmakten vill kunna ta över Gotlandsfärjorna vid händelse av ”förvärrat omvärldsläge”. Det framkommer av en ny utredning från Trafikverket. ”När det gäller fartygens utformning behöver militära förband, svenska och allierade, kunna transporteras”, skriver man bland annat i utredningen.",
       "link": "https://www.expressen.se/nyheter/sverige/forsvarsmaktens-nya-krav-pa-gotlandsfarjorna/",
@@ -102,16 +532,6 @@
       "source": "Uncrate",
       "sourceKey": "https://feeds.feedburner.com/uncrate",
       "timestamp": 1798065000000
-    },
-    {
-      "title": "Trots spionrisken – norska försvaret hyr 800 kinesiskägda bilar om dagen",
-      "description": "Kinesiska bilar som filmade norska soldater väckte stor uppmärksamhet i höstas. Nu visar det sig att det norska försvaret är betydligt mer beroende av det kinesiskägda hyrbilsbolaget Hertz Norge än vad regeringen tidigare har uppgett. Kinesiska bilar kan vara ett känsligt ämne ur ett säkerhetsperspektiv. Det visar exemplet från september i Norge när kinesiska elbilar […]",
-      "link": "https://www.dagensps.se/motor/trots-spionrisken-norska-forsvaret-hyr-800-kinesiskagda-bilar-om-dagen/",
-      "guid": "https://www.dagensps.se/?p=1705314",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/yurv1j9zfmckxo4ikz8ylaldov1kk4uoe5-jmog3.jpeg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798063301000
     },
     {
       "title": "Ett digitalt julkort att dela med släkt och vänner",
@@ -134,36 +554,6 @@
       "timestamp": 1798063200000
     },
     {
-      "title": "Wallströms kritiska ”julhälsning” till Busch",
-      "description": "Regeringen fryser 4,4 miljarder i bistånd och vill inte återinföra stödet till FN:s hjälporganisation för palestinska flyktingar. Margot Wallström pikar nu utrikesminister Ebba Busch i en ”julhälsning” i sociala medier. ”Din trovärdighet kommer att vara avhängig hur resurser fördelas, inte bara vad du säger”, skriver hon.",
-      "link": "https://www.expressen.se/nyheter/politik/wallstroms-kritiska-julhalsning-till-busch/",
-      "guid": "https://www.expressen.se/nyheter/politik/wallstroms-kritiska-julhalsning-till-busch/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798060826000
-    },
-    {
-      "title": "Chatboten stal Sarahs identitet",
-      "description": "ChatGPT stal Sarah Hammills identitet. – Jag heter Sarah. Du är en AI, sade chatboten till Sarah. Det hela var ”djupt oroande” för henne, enligt New York Post .",
-      "link": "https://www.expressen.se/nyheter/varlden/chatboten-stal-sarahs-identitet/",
-      "guid": "https://www.expressen.se/nyheter/varlden/chatboten-stal-sarahs-identitet/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798060748000
-    },
-    {
-      "title": "S-planen för mer el: Pressa kommunerna",
-      "description": "Med mer vindkraft i södra Sverige hade elpriserna varit lägre. Det menar S – som vill begränsa det kommunala vetot. – Varje kommunpolitiker som säger nej till vindkraft säger också ja till lite högre elpriser, säger Fredrik Olovsson, energipolitisk talesperson, till TV4 Nyheterna.",
-      "link": "https://www.expressen.se/ekonomi/s-planen-for-mer-el-pressa-kommunerna/",
-      "guid": "https://www.expressen.se/ekonomi/s-planen-for-mer-el-pressa-kommunerna/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798059870000
-    },
-    {
       "title": "Nissan Fairlady Z Special Custom Sports Car",
       "description": "",
       "link": "https://uncrate.com/nissan-fairlady-z-special-custom-sports-car/",
@@ -172,26 +562,6 @@
       "source": "Uncrate",
       "sourceKey": "https://feeds.feedburner.com/uncrate",
       "timestamp": 1798059600000
-    },
-    {
-      "title": "Snökaos på flygplatsen – strandade i timmar",
-      "description": "Larmet från USA • Myndigheternas granskning",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/snokaoset-pa-flygplatsen-paradox",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/snokaoset-pa-flygplatsen-paradox",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798059301000
-    },
-    {
-      "title": "Gåtan: Vem skickar julkort till Robin?",
-      "description": "När det första julkortet från ”Kasper och Josefin” damp ner i brevlådan trodde Robin Olsson, 35, och hans sambo att det kommit fel. Nu har familjen fått ett mystiskt julkort igen – för tredje året i rad. – Det är en ”snällstalker” brukar jag säga, säger Robin.",
-      "link": "https://www.expressen.se/nyheter/sverige/gatan-vem-skickar-julkort-till-robin/",
-      "guid": "https://www.expressen.se/nyheter/sverige/gatan-vem-skickar-julkort-till-robin/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798058119000
     },
     {
       "title": "Demensforskare: En vanlig känsla kan avsevärt öka din risk att drabbas av det dödliga sjukdomstillståndet – men kanske kan vi göra något åt det",
@@ -225,23 +595,13 @@
     },
     {
       "title": "Det här vet vi om den nedskjutna luftfarkosten",
-      "description": "Polisen leder arbetet med att hitta den obemannade luftfarkosten som sköts ner i Pyhäjärvi på onsdagen.",
+      "description": "Den obemannade luftfarkosten som sköts ner i Pyhäjärvi på onsdagen har hittats.",
       "link": "https://yle.fi/a/7-10111006?origin=rss",
       "guid": "https://yle.fi/a/7-10111006",
       "image": "",
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1798054939000
-    },
-    {
-      "title": "Bohlins svar om elskatten: Visar glasspriserna 1990",
-      "description": "Socialdemokraterna KU-anmälde Carl-Oskar Bohlin för att han sagt att elskatten sänkts, fast den är på lika många öre nu som 2022. Nu kontrar Bohlin med att S missat inflationen – och illustrerar sin poäng med en GB-affisch från 1990, då en Magnum gick att köpa för nio kronor.",
-      "link": "https://www.expressen.se/nyheter/sverige/bohlins-svar-om-elskatten--visar-glasspriserna-1990/",
-      "guid": "https://www.expressen.se/nyheter/sverige/bohlins-svar-om-elskatten--visar-glasspriserna-1990/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798054623000
     },
     {
       "title": "En hel familj hade mördats och den huvudmisstänkte såg ut att gå fri – tills biologer upptäckte ett avgörande bevis på hans bil",
@@ -274,26 +634,6 @@
       "timestamp": 1798054200000
     },
     {
-      "title": "Putins taktik inför julhelgen: ”Vettlös ondska”",
-      "description": "Vid midnatt träder julvapenvilan mellan Ryssland och Ukraina i kraft. Då passar Putin på att attackera Ukrainas civilbefolkning – bara under de senaste 24 timmarna har 15 civila dödats och över 60 skadats. – Jag bad Putin att inte göra det, säger Trump till Axios.",
-      "link": "https://www.expressen.se/nyheter/varlden/putins-taktik-infor-julhelgen-vettlos-ondska/",
-      "guid": "https://www.expressen.se/nyheter/varlden/putins-taktik-infor-julhelgen-vettlos-ondska/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798053003000
-    },
-    {
-      "title": "Zelenskyjs ilska",
-      "description": "Ryska attackerna – inför vapenvilan",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/zelenskyjs-ilska-infor-julvapenvilan",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/zelenskyjs-ilska-infor-julvapenvilan",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798052629000
-    },
-    {
       "title": "Svenskarna köpte SpaceX före NVIDIA",
       "description": "Anthropic på fjärdeplats Enligt ett pressmeddelande från Nordnet var SpaceX den mest nettoköpta aktien bland aktiehandlaren av svenska kunder under 2026. Investor hamnade på andraplats, följt av NVIDIA och Anthropic. Enligt Nordnets sparekonom Carl-Henrik Söderberg har amerikansk teknik och hajpade noteringar stått i centrum för privatspararna i Sverige, men även trygghet på hemmaplan syns i topplistan. Storbankerna Handelsbanken, Swedbank och Nordea tar alla plats på köplistan tillsammans med Atlas Copco, Volvo samt AstraZeneca. På säljsidan tycks tålamodet ha tagit slut för bolag som Evolution, Embracer, Sinch, H&M, Neobo och SBB. Läs vidare och kommentera: https://feber.se/samhalle/svenskarna-kopte-spacex-fore-nvidia/501163/ Läs mer om Nordnet , SpaceX , Nvidia , Anthropic , aktier",
       "link": "https://feber.se/samhalle/svenskarna-kopte-spacex-fore-nvidia/501163/?utm_source=rss&utm_medium=feed",
@@ -312,36 +652,6 @@
       "source": "Uncrate",
       "sourceKey": "https://feeds.feedburner.com/uncrate",
       "timestamp": 1798052400000
-    },
-    {
-      "title": "Kustbevakningens galna miljardfynd mitt i havet",
-      "description": "Jagas av helikopter • Kustbevakningen slog till i Stilla havet",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/kustbevakningens-galna-miljardfynd-mitt-i-havet",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/kustbevakningens-galna-miljardfynd-mitt-i-havet",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798052391000
-    },
-    {
-      "title": "Kanada till folket: Ha kontanter för 72 timmar hemma",
-      "description": "Kanadas regering vill att hushållen har sedlar hemma om en cyberattack slår ut betalningarna. Följer en svensk barnfamilj Riksbankens råd räcker pengarna till mat i drygt sex dagar. Kontanterna ska täcka nödvändiga varor i 72 timmar, enligt finansminister François-Philippe Champagnes kontor. ”Allas situation ser olika ut. Men det handlar om små belopp”, säger pressekreteraren John […]",
-      "link": "https://www.dagensps.se/privatekonomi/kanada-kontanter-hemma-72-timmar/",
-      "guid": "https://www.dagensps.se/?p=1705307",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/mark-carney-kontanter-cyberattacker.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798052305000
-    },
-    {
-      "title": "66 kända personer som lämnade oss 2026",
-      "description": "Countrymusikens drottning, en norsk kung, en svensk prinsessa och en av Hollywoods allra största. Skådespelare, politiker, tv-profiler, idrottare, artister och serieskapare. Här är 66 kända personer vi förlorade 2026.",
-      "link": "https://www.expressen.se/nyheter/varlden/66-kanda-personer-som-lamnade-oss-2026/",
-      "guid": "https://www.expressen.se/nyheter/varlden/66-kanda-personer-som-lamnade-oss-2026/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798051342000
     },
     {
       "title": "CHEF iQ Smart Cooking Essentials",
@@ -434,26 +744,6 @@
       "timestamp": 1798048518000
     },
     {
-      "title": "Kan ha varit robot – experten: Det tyder på Ukraina",
-      "description": "En drönare eller robot sköts ner över Finland på onsdagen. Men det är oklart var den kommer ifrån. – Det finska luftförsvaret har fungerat väldigt bra, säger tidigare överstelöjtnant Joakim Paasikivi.",
-      "link": "https://www.expressen.se/nyheter/varlden/kan-ha-varit-robot-experten-det-tyder-pa-ukraina/",
-      "guid": "https://www.expressen.se/nyheter/varlden/kan-ha-varit-robot-experten-det-tyder-pa-ukraina/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798048281000
-    },
-    {
-      "title": "Sigurd Storms maxade julgran – med diamanter",
-      "description": "En billig plastgran från ett varuhus för 399? En lyxig premiumgran för 999? Sigurds gran är en på miljonen.",
-      "link": "https://www.expressen.se/nyheter/sigurd-storms-maxade-julgran-med-diamanter/",
-      "guid": "https://www.expressen.se/nyheter/sigurd-storms-maxade-julgran-med-diamanter/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798047863000
-    },
-    {
       "title": "Brighter Lamp",
       "description": "",
       "link": "https://uncrate.com/brighter-lamp/",
@@ -482,16 +772,6 @@
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1798046860000
-    },
-    {
-      "title": "De sista-minuten-shoppar: \"Man lär sig aldrig\"",
-      "description": "Expressen tar tempen bland julshopparna: ”Bara blir så”",
-      "link": "https://www.expressen.se/tv/nyheter/sverige/de-sista-minuten-shoppar-man-lar-sig-aldrig-",
-      "guid": "https://www.expressen.se/tv/nyheter/sverige/de-sista-minuten-shoppar-man-lar-sig-aldrig-",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798046681000
     },
     {
       "title": "Juniorlejonen inleder U20-VM mot Sverige: ”Vi är inte favoriter, men vi kan absolut utmana”",
@@ -564,16 +844,6 @@
       "timestamp": 1798043400000
     },
     {
-      "title": "Åtalet: Mamma tvingade dotter ha heltäckande slöja",
-      "description": "En mamma står åtalad för tre år av hedersförtryck mot sin dotter. Hon bet flickan, slog henne med en laddsladd, stampade på henne, tvångsklippte henne – och tvingade henne att bära heltäckande slöja, enligt åtalet. – Om jag har byxor är jag en hora. Om jag har halvsjal är jag hora. Om jag har för mycket smink är jag hora, har flickan sagt i polisförhör.",
-      "link": "https://www.expressen.se/nyheter/sverige/atalet-mamma-tvingade-dotter-ha-heltackande-sloja/",
-      "guid": "https://www.expressen.se/nyheter/sverige/atalet-mamma-tvingade-dotter-ha-heltackande-sloja/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798043057000
-    },
-    {
       "title": "Analys: Rysk provokation eller en förirrad drönare?",
       "description": "Om farkosten visar sig vara rysk så är det ytterligare en upptrappning från Moskva.",
       "link": "https://yle.fi/a/7-10111004?origin=rss",
@@ -582,16 +852,6 @@
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1798042910000
-    },
-    {
-      "title": "Så ska du tänka inför julfirandet",
-      "description": "Covid- och influensatider • Epidemiologen reder ut",
-      "link": "https://www.expressen.se/tv/nyheter/sverige/sa-slar-virusen-nar-julen-narmar-sig",
-      "guid": "https://www.expressen.se/tv/nyheter/sverige/sa-slar-virusen-nar-julen-narmar-sig",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798042149000
     },
     {
       "title": "Klassiska Mysteriet på Greveholm gör comeback",
@@ -622,16 +882,6 @@
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1798039800000
-    },
-    {
-      "title": "Verkstadsproffs i tre länder varnar för Volvo, Nissan och Peugeot",
-      "description": "En dekal under motorhuven kan avslöja om den begagnade Volvon har den växellåda som en finsk verkstadschef varnar för. En bilmekaniker i USA dömer ut samma typ av låda. En tysk verkstad och en brittisk mekaniker lyfter andra svaga punkter med olika bilar. Att laga Volvos dubbelkopplingslåda Powershift kan kosta uppemot 64 000 kronor, varnade […]",
-      "link": "https://www.dagensps.se/motor/verkstadsproffs-i-tre-lander-varnar-for-volvo-nissan-och-peugeot/",
-      "guid": "https://www.dagensps.se/?p=1705257",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/dagens-ps-1-24.png",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798039427000
     },
     {
       "title": "Chokladbakelse – enkelt recept med två ingredienser",
@@ -694,16 +944,6 @@
       "timestamp": 1798038000000
     },
     {
-      "title": "Pensionärerna flockas till paradisön – 17 500 kronor bara i hyra",
-      "description": "På fem år har Mallorca fått drygt 9 000 fler utländska invånare som fyllt 65 år. Men för svenska pensionärer med planer på att bosätta sig på ön kan en stor del av pensionen gå åt till att betala hyran. Tyskarna är flest bland Mallorcas äldre utländska invånare. Enligt nya siffror från den spanska statistikmyndigheten […]",
-      "link": "https://www.dagensps.se/privatekonomi/pensionarerna-flockas-till-paradison-17-500-kronor-bara-i-hyra/",
-      "guid": "https://www.dagensps.se/?p=1705059",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/alexis-presa-n46bzr4kroo-unsplash-1.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798036860000
-    },
-    {
       "title": "Hjärnan anpassar sig till extra tumme",
       "description": "Efter bara en vecka Ett gäng forskare vid University of Cambridge ville se hur folks hjärnor anpassade sig när de sprang runt med en extra kroppsdel. För att kolla detta studerade de ett gäng volontärer som fick använda en 3D-printad extra tumme som fästes på handen. Studien visade att vi människor har en förvånansvärd förmåga att anpassa oss till nya kroppsdelar, då testpersonernas hjärnor började behandla den mekaniska protesen nästan som ett riktigt finger efter bara någon vecka. Trots att robottummen inte var direkt kopplad till nervsystemet lyckades hjärnan anpassa sig genom att tolka indirekt feedback via tryck mot handleden. Under experimentet fick deltagarna utföra olika uppgifter, som att plocka upp föremål eller känna efter vibrationer, ibland med ögonbindel. Resultaten visade att hjärnan är extremt flexibel när det gäller att införliva externa verktyg som en del av den egna kroppen. Med hjälp av undersökning med magnetkamera kunde forskarna se att hjärnan började koppla samman informationen från robottummen med de vanliga fingrarna. Forskarna hoppas nu att dessa insikter ska leda till utvecklingen av mer intuitiva proteser. Du hittar hela forskningsrapporten via länken nedan. Läs vidare och kommentera: https://feber.se/vetenskap/hjarnan-anpassar-sig-till-extra-tumme/501154/ Läs mer om protes , University of Cambridge , hjärna , extra tumme",
       "link": "https://feber.se/vetenskap/hjarnan-anpassar-sig-till-extra-tumme/501154/?utm_source=rss&utm_medium=feed",
@@ -712,26 +952,6 @@
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1798036200000
-    },
-    {
-      "title": "17 av 20 har backat – här är börsens billigaste aktier",
-      "description": "Kursrasen har gjort flera av börsens aktier billiga inför 2027. Fagerhult har tappat tre fjärdedelar av sitt värde, men även SSAB som rusat 33 procent platsar bland de lägst värderade. Rea brukar locka i mellandagarna. På börsen har den redan börjat. Av de 20 lägst värderade bolagen på Stockholmsbörsen har 17 fallit i år. I […]",
-      "link": "https://www.dagensps.se/bors-finans/17-av-20-har-backat-har-ar-borsens-billigaste-aktier/",
-      "guid": "https://www.dagensps.se/?p=1705263",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/borsens-billigaste-aktier-2027.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798035930000
-    },
-    {
-      "title": "Forskare: Du kan sitta för mycket – även om du tränar",
-      "description": "Du kanske tycker att du rör hyfsat på dig. Det hindrar inte att du kan sitta för mycket. Framför allt är högutbildade i farozonen. Även den som lever upp till alla rekommendationer om fysisk aktivitet kan tillbringa en stor del av sin dag sittande. Nu visar en studie från Lunds universitet att långvarigt stillasittande är […]",
-      "link": "https://www.dagensps.se/halsa/forskare-du-kan-sitta-for-mycket-aven-om-du-tranar/",
-      "guid": "https://www.dagensps.se/?p=1705268",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/sdlbkptpkrbxk8-nh-300x300.webp",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798035631000
     },
     {
       "title": "Polisen: 50 brott stoppade – varnar inför jullovet",
@@ -784,26 +1004,6 @@
       "timestamp": 1798034400000
     },
     {
-      "title": "Brist på frivilliga stänger Mielis svenska kristelefon över jul och nyår",
-      "description": "Antalet samtal ökar och julångesten börjar allt tidigare. Nu hoppas Mieli kunna utbilda fler frivilliga till nästa år.",
-      "link": "https://yle.fi/a/7-10110985?origin=rss",
-      "guid": "https://yle.fi/a/7-10110985",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798033243000
-    },
-    {
-      "title": "Svenskarna tror på lugn börs – hänt tre gånger på 45 år",
-      "description": "Stockholmsbörsen väntas knappt röra sig under 2027, om svenskarna får gissa. Slår tipset in blir nästa år en raritet i börshistorien. I snitt räknar svenskarna med en börsuppgång på 2,2 procent nästa år, visar en ny undersökning från Länsförsäkringar. Av dem som vågade sig på en gissning tror 59 procent att börsen slutar mindre än […]",
-      "link": "https://www.dagensps.se/bors-finans/lugnt-borsar-2027-stockholmsborsen/",
-      "guid": "https://www.dagensps.se/?p=1705187",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/stockholmsborsen-borsklocka-lugnt-borsar.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798033200000
-    },
-    {
       "title": "Hollow Knight: Silksong får expansionen Steelslayer",
       "description": "Gratis för alla nästa år Team Cherry har avslöjat Steelslayer, som är en ny gratis expansion till Hollow Knight: Silksong. Expansionen lovar nya dödliga bossar, nya verktyg till Hornets arsenal och ny musik . Som sagt kommer denna expansion att vara precis lika gratis som deras första expansion, Sea of Sorrow, var, vilket är ytterst sympatiskt. Exakt när Steelslayer ska släppas är oklart, men någon gång nästa år ska det dyka upp. Läs vidare och kommentera: https://feber.se/spel/hollow-knight-silksong-far-expansionen-steelslayer/501148/ Läs mer om Team Cherry , Steelslayer , Sea of Sorrow , Hornet , spel",
       "link": "https://feber.se/spel/hollow-knight-silksong-far-expansionen-steelslayer/501148/?utm_source=rss&utm_medium=feed",
@@ -824,16 +1024,6 @@
       "timestamp": 1798032180000
     },
     {
-      "title": "Fem vargar har fällts inom Pyttis kvotområde",
-      "description": "Hittills har fem av nio vargar fällts inom Pyttis kvotområde. Vargflocken har anfallit både hundar och får.",
-      "link": "https://yle.fi/a/7-10110974?origin=rss",
-      "guid": "https://yle.fi/a/7-10110974",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798031150000
-    },
-    {
       "title": "Kan AI bygga nästa AI i sommar?",
       "description": "Anthropic tror det AI-jätten Anthropic tänker att nästa riktigt stora genombrott för AI kan komma till sommaren. Då tror de nämligen att självförbättrande AI kan vara verklighet på riktigt. Tekniken, som kallas rekursiv självförbättring (RSI), innebär att AI-system kan utveckla nästa generation av AI helt utan mänsklig inblandning. Det skulle innebära en enorm acceleration av hur dessa system utvecklas, vilket kritiker varnar för eftersom människor då riskerar att tappa kontrollen och insynen i hur systemen förbättras. Anthropics vd säger att han är medveten om riskerna och har föreslagit en form av hastighetsbegränsning för branschen. Bolaget vill se en obligatorisk karenstid på 60–90 dagar innan en ny modell får börja utveckla sin efterföljare. Hur fan det ska hjälpa är oklart för mig, men you do you liksom. Läs vidare och kommentera: https://feber.se/samhalle/kan-ai-bygga-nasta-ai-i-sommar/501155/ Läs mer om Anthropic , självförbättrande AI , rekursiv självförbättring",
       "link": "https://feber.se/samhalle/kan-ai-bygga-nasta-ai-i-sommar/501155/?utm_source=rss&utm_medium=feed",
@@ -842,26 +1032,6 @@
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1798030800000
-    },
-    {
-      "title": "Behöver du en paus i julandet? Underhåll dig med de här juliga ordpyramiderna!",
-      "description": "Vi och ni som skapar ordpyramider älskar julen. Åtminstone älskar vi att jula till våra pyramider. Här är en hel säck!",
-      "link": "https://yle.fi/a/7-10110884?origin=rss",
-      "guid": "https://yle.fi/a/7-10110884",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798030651000
-    },
-    {
-      "title": "Slaget: Hur ser framtiden ut för finländsk ishockey? ”Någon kommer att vika ner blicken”",
-      "description": "I onsdagens Slaget diskuterar Peter Ahlstedt och Christoffer Herberts ishockeyns framtid i Finland efter de senaste dagarnas nyheter. Mikaela Löv är programvärd.",
-      "link": "https://yle.fi/a/7-10110996?origin=rss",
-      "guid": "https://yle.fi/a/7-10110996",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798029944000
     },
     {
       "title": "Här är konsten att hålla koll på under jullovet",
@@ -882,26 +1052,6 @@
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1798029000000
-    },
-    {
-      "title": "Spanien bojkottar Eurovisionen 2027",
-      "description": "Protest mot Israels medverkan.",
-      "link": "https://yle.fi/a/7-10110994?origin=rss",
-      "guid": "https://yle.fi/a/7-10110994",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798028425000
-    },
-    {
-      "title": "Polisen vill häkta 67-åring som körde på tulltjänsteman i Åbo hamn",
-      "description": "Den misstänkta är en 67-årig polsk medborgare. Polisen yrkar på att mannen ska häktas misstänkt för mordförsök.",
-      "link": "https://yle.fi/a/7-10110995?origin=rss",
-      "guid": "https://yle.fi/a/7-10110995",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798027649000
     },
     {
       "title": "Visa intresse för oss vid Norra Bantorget, SL!",
@@ -974,16 +1124,6 @@
       "timestamp": 1798026303000
     },
     {
-      "title": "Raseborg går vidare med stor solkraftspark i Skogby–Harparskog",
-      "description": "Stadsstyrelsen godkände avtalet om att inleda detaljplaneringen för en solkraftspark på omkring 170 hektar. Parken skulle kunna få en effekt på upp till 150 megawatt.",
-      "link": "https://yle.fi/a/7-10110912?origin=rss",
-      "guid": "https://yle.fi/a/7-10110912",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798026288000
-    },
-    {
       "title": "Ivanti stänger ner molntjänst efter AI-driven cyberattack",
       "description": "Ivanti har stängt ner hela sin molnbaserade plattform för ITSM-tjänster efter en AI-driven cyberattack, rapporterar The Register . Programvaruföretaget upptäckte misstänkt aktivitet den 17 december och tre dagar senare observerades misstänkta inloggningar från bland annat Kina och Singapore. Enligt Ivanti har angriparna använt AI-verktyg som Artext för att automatisera attacken och utnyttja legitima funktioner i plattformen. Angriparna ska ha fått tillgång till en databas med kunders autentiseringsuppgifter. Enligt Microsoft har dessa använts för att kartlägga kundernas it-miljöer, söka igenom e-post och säkra fortsatt åtkomst till systemet. Ivanti uppger att ett fåtal kunder drabbats och att dessa kontaktats. Företaget uppmanar nu kunder att omedelbart byta potentiellt exponerade inloggningsuppgifter. Det är fortfarande oklart när tjänsten kan vara i drift igen.",
       "link": "https://computersweden.se/article/4264854/ivanti-stanger-ner-molntjanst-efter-ai-driven-cyberattack.html",
@@ -1034,16 +1174,6 @@
       "timestamp": 1798025400000
     },
     {
-      "title": "Flygvapnet sköt ned en sannolik drönare ovanför Finland",
-      "description": "Försvarsminister Häkkänen bekräftar att han beviljade tillstånd att öppna eld.",
-      "link": "https://yle.fi/a/7-10110992?origin=rss",
-      "guid": "https://yle.fi/a/7-10110992",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798023714000
-    },
-    {
       "title": "Extremely Large Telescope har testat sin första kamera",
       "description": "Micado är en del av Europas superteleskop Forskare på Max Planck-institutet för utomjordisk fysik i Tyskland har nu testat det första vetenskapliga instrumentet till European Southern Observatorys (ESO) kommande superteleskop Extremely Large Telescope (ELT). Vad är Micado? Det handlar om kameran Micado (Multi-AO Imaging Camera for Deep Observations) som är utvecklad för att ta infraröda bilder med en känslighet som liknar James Webb-teleskopets, men sex gånger skarpare. Under testet den 14 december fotade man med ljus från en testkälla som skickades genom kamerans kryostat, optik och mekanik och fångades upp av detektorn. Allt skedde under verkliga driftförhållanden: −190 °C och ett tryck lägre än en miljarddels atmosfärstryck, vilket krävs för att instrumentets egen värmestrålning inte ska störa de infraröda mätningarna. Från exoplaneter till svarta hål När Micado tas i drift på ELT kommer astronomer att använda kameran för att studera strukturer hos avlägsna galaxer och deras svarta hål, urskilja enskilda stjärnor i närliggande galaxer, undersöka exoplaneter samt följa stjärnornas rörelser runt det supermassiva svarta hålet i Vintergatans centrum. Observationer påbörjas 2030 ESO planerar att ta ELT i drift 2029, med start för de första vetenskapliga observationerna någon gång under 2030. Nedan hittas ett videoklipp där man snackar lite mer om Micado på ELT. Läs vidare och kommentera: https://feber.se/vetenskap/extremely-large-telescope-har-testat-sin-forsta-kamera/501139/ Läs mer om Micado , Extremely Large Telescope , ESO , European Southern Observatory , James Webb-teleskopet",
       "link": "https://feber.se/vetenskap/extremely-large-telescope-har-testat-sin-forsta-kamera/501139/?utm_source=rss&utm_medium=feed",
@@ -1064,26 +1194,6 @@
       "timestamp": 1798023600000
     },
     {
-      "title": "Vad händer bakom kulisserna då Åbo utlyser julfreden? Testa vårt kluriga quiz!",
-      "description": "Då Åbo utlyser julfred till en miljonpublik på julafton ska allt sitta perfekt. Testa här om du vet vad som händer bakom kulisserna och lär dig nya saker om julfredstraditionen.",
-      "link": "https://yle.fi/a/7-10110683?origin=rss",
-      "guid": "https://yle.fi/a/7-10110683",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798023127000
-    },
-    {
-      "title": "Dataintrång hos bolag som hanterar räkningar åt tusentals företag",
-      "description": "Intrånget berör många kommuner, välfärdsområden och företag, rapporterar Helsingin Sanomat.",
-      "link": "https://yle.fi/a/7-10110991?origin=rss",
-      "guid": "https://yle.fi/a/7-10110991",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798022923000
-    },
-    {
       "title": "Tack Bajen Premium!",
       "description": "Under hösten har Hammarbybutiken lanserats, både som fysisk butik på Södermalm och som webbshop. Resultatet av ett långt arbete mot att få ett klubbstyrt butikskoncept där alla Hammarby Fotbolls produ",
       "link": "https://www.hammarbyfotboll.se/nyheter/tack-bajen-premium",
@@ -1102,16 +1212,6 @@
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1798021800000
-    },
-    {
-      "title": "Fallet med stadsdirektören i Kaskö fortsätter in på nästa år: ”Det är lite som en cirkus”",
-      "description": "När året närmar sig sitt slut står det klart att Kaskö stad är oerhört tudelad. Också beslutet att på nytt utreda trakasserianklagelserna mot stadsdirektören kan komma att rivas upp.",
-      "link": "https://yle.fi/a/7-10110960?origin=rss",
-      "guid": "https://yle.fi/a/7-10110960",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798021756000
     },
     {
       "title": "Torghandeln är livsnerven i Skärholmen!",
@@ -1384,36 +1484,6 @@
       "timestamp": 1797978600000
     },
     {
-      "title": "Vi har testat Lenco ORBITA-360",
-      "description": "En musikalisk kettlebell Lenco är ju ett märke som i alla fall jag mest förknippar med äldre lp-spelare, men som jag på senare tid inte hört alltför mycket om. Men under hösten släppte de en lite rolig högtalare som ser ut som en kettlebell eller girja. Med sina fyra kilo är det kanske inte direkt något man blir alltför stark av, men det är ju inte heller meningen. Den sfäriska formen sprider musiken åt alla håll, vilket är hela poängen med den här mackapären. Istället för att gömma högtalaren i ett hörn och rikta den mot gästerna ställer du den bara mitt på bordet när det vankas häng, så alla hör lika bra. Läs vidare och kommentera: https://feber.se/pryl/vi-har-testat-lenco-orbita-360/501121/ Läs mer om högtalare , Lenco ORBITA-360 , Lenco , Auracast , Bluetooth-högtalare , IPX6",
-      "link": "https://feber.se/pryl/vi-har-testat-lenco-orbita-360/501121/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/pryl/vi-har-testat-lenco-orbita-360/501121/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797969600000
-    },
-    {
-      "title": "Starship 16 satte landningen av Ship också",
-      "description": "Första gången SpaceX fångar både Super Heavy och Ship SpaceX lyckades precis fånga upp Ship i uppskjutningsrampen på Starbase i Texas efter att rymdfarkosten tillbringat närmare ett dygn i omloppsbana runt jorden. Den 16:e testflygningen med Starship inleddes igår kväll svensk tid och då fångade SpaceX även upp startraketen Super Heavy i uppskjutningsrampen på Starbase, något som var första gången man fångade en Super Heavy från den tredje generationens Starship. SpaceX fångade upp Ship även under den 15:e testflygningen förra månaden, men med den 16:e flygningen lyckades man alltså fånga både Super Heavy och Ship under en och samma flygning. Det här innebär att SpaceX nu har visat att det finns möjlighet att återanvända en hel raket och man är ett steg närmare att bygga ett system för att snabbt kunna återanvända raketer, något som sannolikt kommer krävas för alla Starlink- och datacentersatelliter som SpaceX planerar att skicka upp till rymden de närmaste åren. SpaceX skriver på sin webbplats om den lyckade flygningen: \"Humanity now has a fully reusable rocket. Starship Flight 16 launched on Monday, December 21 from Pad 2 at Starbase, Texas, returned the upper stage on Tuesday, December 22, and marked the first time an entire orbital launch system was recovered.\" [...] \"This milestone represents the fundamental breakthrough needed to make life multiplanetary and open humanity’s pathway to the stars. Congratulations to the entire team at SpaceX!\" I det inbäddade inlägget nedan kan ni kolla in hur det såg ur när Ship fångades upp tidigare i kväll. Läs vidare och kommentera: https://feber.se/vetenskap/starship-16-satte-landningen-av-ship-ocksa/501140/ Läs mer om SpaceX , Starship , Super Heavy , Starbase , Ship , Starlink , återanvändbar raket",
-      "link": "https://feber.se/vetenskap/starship-16-satte-landningen-av-ship-ocksa/501140/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/vetenskap/starship-16-satte-landningen-av-ship-ocksa/501140/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797969000000
-    },
-    {
-      "title": "Ska du jobba i jul?",
-      "description": "Dagens arbetslivsfråga Så här dan före dan före dopparedan tänkte jag att vi kunde kolla hur ni läsare planerar att jobba under dagarna runt jul och nyår. Här på Feber gick några kollegor på semester idag, men vi är ett gäng kvar som ska försöka hålla temperaturen uppe även under mellandagarna. Svara gärna på vår enkät nedan. Vill ni snacka mer om juljobb eller jobb i största allmänhet kan ni göra det i kommentarsfältet. Läs vidare och kommentera: https://feber.se/ska-du-jobba-i-jul/501138/ Läs mer om jul , arbetsliv , nyår , jobb , mellandagarna",
-      "link": "https://feber.se/ska-du-jobba-i-jul/501138/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/ska-du-jobba-i-jul/501138/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1797967800000
-    },
-    {
       "title": "Forskare analyserar Beatles med hjälp av en matematisk formel – och motbevisar en populär myt om världens största band",
       "description": "Tre forskare har med hjälp av matematik analyserat 90 låtar från The Beatles första år. Resultatet ifrågasätter en utbredd uppfattning om bandets två huvudsakliga låtskrivare.",
       "link": "https://varldenshistoria.se/kultur/kulturpersonligheter/forskare-analyserar-beatles-med-hjalp-av-en-matematisk-formel-och-motbevisar-en-popular-myt-om-varldens-storsta-band/",
@@ -1584,16 +1654,6 @@
       "timestamp": 1797948430000
     },
     {
-      "title": "Man hittad död i buskage på Södermalm",
-      "description": "Polisen är på plats på Södermalm efter att en man har hittats död i ett buskage.",
-      "link": "https://www.mitti.se/stockholm/sodermalm/man-hittad-dod-i-buske-pa-sodermalm/",
-      "guid": "92769266-f674-4edb-867e-462bbc0b70d5",
-      "image": "https://static.bonniernews.se/ba/4ffcfba2-05bb-4ac7-b550-db6a2ce32199.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797948217000
-    },
-    {
       "title": "Misstänkt i väskmordet är flykting – kan utvisas",
       "description": "Den 15-årige pojken riskerade att mördas i hemlandet för sitt religionsbyte och fick permanent uppehållstillstånd. När han elva år senare sitter häktad, misstänkt för att ha mördat en man och dumpat honom i en väska, ser Migrationsverket inga hinder för att utvisa honom.",
       "link": "https://www.mitti.se/stockholm/nacka/misstankt-i-vaskmordet-ar-flykting-kan-utvisas/",
@@ -1612,16 +1672,6 @@
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797947980000
-    },
-    {
-      "title": "Två till misstänks för inblandning i mord i Jordbro",
-      "description": "Ytterligare två personer misstänks för inblandning i mordet på en 15-årig pojke i Jordbro.",
-      "link": "https://www.mitti.se/stockholm/haninge/tva-till-misstankts-for-inblandning-i-mord-i-jordbro/",
-      "guid": "346d164c-1217-45f9-bf3b-830e5ea5a866",
-      "image": "https://static.bonniernews.se/ba/10a5c884-2da5-4cfe-8222-9acb6a5908a3.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797947796000
     },
     {
       "title": "Man menade att kofot var till redan uppbrutna dörrar",
@@ -1724,16 +1774,6 @@
       "timestamp": 1797940853000
     },
     {
-      "title": "En till man gripen efter misstänkta kryptorånet i Tyresö",
-      "description": "18-åringen som greps efter rånet mot ett par i Tyresö har häktats, misstänkt på sannolika skäl för grovt rån och två fall av grov våldtäkt. En till man i 20-årsåldern är gripen, misstänkt för samma brott.",
-      "link": "https://www.mitti.se/stockholm/tyreso/18-aring-haktas-efter-misstankt-valdtakt-och-kryptoran/",
-      "guid": "47c45e48-493e-4f4d-9693-26418bcea2d2",
-      "image": "https://static.bonniernews.se/ba/759fc069-1493-4d8b-aa70-35527c023888.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797938307000
-    },
-    {
       "title": "Bröt sig in i hem – åtalas för grovt rån",
       "description": "Två män bröt sig in i ett hem i Täby och hotade de boende med tillhyggen. Nu åtalas de misstänkta för försök till grovt rån.",
       "link": "https://www.mitti.se/stockholm/taby/brot-sig-in-i-hem-atalas-for-grovt-ran/",
@@ -1792,26 +1832,6 @@
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1797934080000
-    },
-    {
-      "title": "Så ser du JVM med ditt abonnemang",
-      "description": "Se Sveriges guldjakt i jul och nyår – för dig som kund, med tillgång till +Allt. Som +Allt-kund får du tillgång till alla matcher i JVM i ishockey.",
-      "link": "https://www.mitti.se/sport/sa-ser-du-jvm-med-ditt-abonnemang/",
-      "guid": "18374242-314f-4824-ab30-2f71d761b213",
-      "image": "https://static.bonniernews.se/ba/6f4e1cb3-0c18-4baa-8d42-9d9470ba2bc3.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797932441000
-    },
-    {
-      "title": "Här byggs 220 nya hyresrätter",
-      "description": "Omkring 220 nya hyresrätter planeras vid tunnelbanespåret i Sätra. – Det är viktigt att skapa nya bostäder som bidrar till trygghet och stadsliv, säger projektledaren Jenny Bertram.",
-      "link": "https://www.mitti.se/stockholm/skarholmen/har-byggs-220-nya-hyresratter/",
-      "guid": "3cc49e6c-19f3-48ab-bd5d-aaf5d570d115",
-      "image": "https://static.bonniernews.se/ba/e5d6ad8a-7689-47b1-9d96-14dab1b2a5f6.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1797930000000
     },
     {
       "title": "Kändisarnas favoriter på julbordet: ”Älskar”",
@@ -2042,16 +2062,6 @@
       "source": "Computer Sweden",
       "sourceKey": "https://computersweden.se/feed/",
       "timestamp": 1797845791000
-    },
-    {
-      "title": "Anthropic hindrar Claude från att förträna nya AI-modeller",
-      "description": "Anthropic meddelar att nästa version av företagets AI-modell Claude Opus kommer att blockera forskning som rör förträning. Alltså det första steget i att utveckla stora språkmodeller. Beslutet motiveras av att AI-modeller gjort det mycket snabbare att utveckla nya kraftfullare modeller, vilket enligt Anthropic kan leda till en spridning av kraftfulla AI-modeller utan säkerhetsspärrar och att människan tappar kontrollen över utvecklingen. Anthropic säger att de också vill förhindra Kina från att komma ikapp USA inom AI-utvecklingen. Vanlig programmering och maskininlärning som inte rör stora språkmodeller ska i regel vara opåverkade. Anthropic skriver att deras egna interna forskningsmodeller däremot kommer att undantas från begränsningarna. CNBC uppmärksammar att beslutet kritiserats på flera håll. Bland annat av Hugging Face vd Clement Delangue. ”Jag anser att det är ett mycket dåligt beslut som gör världen betydligt farligare genom att påskynda koncentrationen av extrem makt och resurser till ett allt färre antal aktörer,” skriver Delangue i ett inlägg på X.",
-      "link": "https://computersweden.se/article/4263702/anthropic-hindrar-claude-fran-att-fortrana-nya-ai-modeller.html",
-      "guid": "https://computersweden.se/article/4263702/anthropic-hindrar-claude-fran-att-fortrana-nya-ai-modeller.html",
-      "image": "https://computersweden.se/wp-content/uploads/2026/11/4247316-0-32765700-1794399562-shutterstock_2338803257.jpg?quality=50&#038;strip=all",
-      "source": "Computer Sweden",
-      "sourceKey": "https://computersweden.se/feed/",
-      "timestamp": 1797845747000
     },
     {
       "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
