@@ -1,8 +1,188 @@
 window.KALLRUMMET_NEWS_CACHE = {
-  "updatedAt": "2026-12-24T18:02:46.880Z",
+  "updatedAt": "2026-12-25T00:57:00.777Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Trumps nya utspel om Grönland",
+      "description": "Trump har kommit med ett nytt utspel om Grönland. Han sade att USA har ”full kontroll” över ön. – Kalla det ägande om ni vill, säger Trump.",
+      "link": "https://www.expressen.se/nyheter/varlden/trumps-nya-utspel-om-gronland-mfwec/",
+      "guid": "https://www.expressen.se/nyheter/varlden/trumps-nya-utspel-om-gronland-mfwec/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798157132000
+    },
+    {
+      "title": "Skrufs ägare nära affär på över 400 miljarder – vad händer med snusfabriken?",
+      "description": "Efter att ha nobbat fyra bud är den brittiska tobaksjätten Imperial Brands nu beredd att säga ja till en affär värd omkring 408 miljarder kronor. Därmed kan svenska Skruf snart få en amerikansk ägare – men vad händer med snusfabriken i småländska Sävsjö? Det har varit många turer kring försäljningen av tobaksjätten Imperial Brands under […]",
+      "link": "https://www.dagensps.se/foretag/skrufs-agare-nara-affar-pa-over-400-miljarder-vad-hander-med-snusfabriken/",
+      "guid": "https://www.dagensps.se/?p=1705446",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/gceqywfueymy6ty-a6ftvepzivf0zuoei8rn8jmy.jpeg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798156444000
+    },
+    {
+      "title": "Kina stryper exporten – Ukraina drabbas hårdare än Ryssland",
+      "description": "Kina har skärpt exportrestriktionerna för små jetmotorer som används i drönare. Det är dock inte Ryssland som ser ut att drabbas hårdast, utan Ukraina. Utvecklingen visar hur beroende den europeiska försvarsindustrin fortfarande är av kinesisk teknik. Drönare har fått en allt större betydelse i kriget mellan Ryssland och Ukraina. Samtidigt pågår en snabb teknisk utveckling […]",
+      "link": "https://www.dagensps.se/varlden/kina-stryper-exporten-ukraina-drabbas-hardare-an-ryssland/",
+      "guid": "https://www.dagensps.se/?p=1705443",
+      "image": "https://images.dagensps.se/app/uploads/2026/09/jetdronare-300x300.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798154481000
+    },
+    {
+      "title": "Jättegruva stängs – osäker tillgång på koppar inför 2027",
+      "description": "Efterfrågan på koppar ökar i takt med elektrifieringen och AI-utvecklingen. Samtidigt har gruvbolagen allt svårare att öka produktionen. Nu tvingas en av Chiles stora koppargruvor hålla stängt – något som ytterligare spär på oron inför det nya året. Koppar har blivit en allt viktigare råvara i världsekonomin. Det behövs enorma mängder koppar när elnäten ska […]",
+      "link": "https://www.dagensps.se/bors-finans/ravaror/jattegruva-stangs-osaker-tillgang-pa-koppar-infor-2027/",
+      "guid": "https://www.dagensps.se/?p=1705439",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/pqlhrlsjk6aclf-nn-7zmhf9tlmwraa5zkc027lj.jpeg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798152717000
+    },
+    {
+      "title": "Maffialedaren död – blev 81 år",
+      "description": "Han tros ha hundratals mord på sitt samvete. På torsdagen dog maffialedaren Giuseppe Piromalli, 81, i fängelset. Han var ledare för världens mäktigaste maffia, kalabriska 'Ndrangheta.",
+      "link": "https://www.expressen.se/nyheter/varlden/maffialedaren-dod-blev-81-ar/",
+      "guid": "https://www.expressen.se/nyheter/varlden/maffialedaren-dod-blev-81-ar/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798151556000
+    },
+    {
+      "title": "Svenska kraftnäts tidigare generaldirektör försvarar elområdena",
+      "description": "Under sin tid som generaldirektör för Svenska kraftnät fattade Mikael Odenberg beslut om att dela in Sverige i fyra elområden. Han försvarar draget – och skriver på DN:s debattsida att ”alla 2000-talets regeringar bär ansvar” för elmarknadens problem.",
+      "link": "https://www.expressen.se/ekonomi/svenska-kraftnats-tidigare-generaldirektor--forsvarar-elomradena/",
+      "guid": "https://www.expressen.se/ekonomi/svenska-kraftnats-tidigare-generaldirektor--forsvarar-elomradena/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798151543000
+    },
+    {
+      "title": "Tesla gör comeback i Europa – men BYD drar ifrån",
+      "description": "Efter en tuff period för Tesla har européerna återigen börjat köpa den amerikanska elbilsjättens bilar. Nyregistreringarna inom EU ökade med hela 141 procent i november. Kinesiska BYD drar dock iväg och ligger fortfarande steget före på kontinenten. Tesla har börjat se ljuset i EU-tunneln igen. Allt fler av oss blickar återigen mot Elon Musks bilar. […]",
+      "link": "https://www.dagensps.se/motor/tesla-rusar-i-eu-men-byd-saljer-fler-bilar-i-europa/",
+      "guid": "https://www.dagensps.se/?p=1705435",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/2024-byd-seal-06-ifm8.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798150535000
+    },
+    {
+      "title": "Teorin: Då attackerar Trump Kuba",
+      "description": "USA kommer att invadera Kuba under 2027. Det spår den danske analytikern Mikkel Rosenvold. – Det blir en turbulent period, säger han till Ekstra Bladet . Trump säger att svaret kommer ”inom de närmaste veckorna”.",
+      "link": "https://www.expressen.se/nyheter/varlden/teorin-da-attackerar-trump-kuba/",
+      "guid": "https://www.expressen.se/nyheter/varlden/teorin-da-attackerar-trump-kuba/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798150279000
+    },
+    {
+      "title": "Fullt utvecklad villabrand – väg har stängts av",
+      "description": "Villabrand – väg avstängd",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=82bc9be8-eb37-4cbc-b877-4e96859e3159",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=82bc9be8-eb37-4cbc-b877-4e96859e3159",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798149207000
+    },
+    {
+      "title": "Skräcken: Hela byggnaden rasar ner",
+      "description": "Flera personer inne i lagerbyggnaden • Tre döda",
+      "link": "https://www.expressen.se/tv/nyheter/varlden/lagerlokalen-rasar-in-flera-inne-i-byggnaden",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/lagerlokalen-rasar-in-flera-inne-i-byggnaden",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798149018000
+    },
+    {
+      "title": "Gör handsignalen – det räddar hennes liv",
+      "description": "Den unga kvinnan gjorde en handsignal. – Den räddade mitt liv, säger kvinnan. Nu har kvinnans plågoande dömts till elva års fängelse, skriver BBC .",
+      "link": "https://www.expressen.se/nyheter/varlden/gor-handsignalen-det-raddar-hennes-liv/",
+      "guid": "https://www.expressen.se/nyheter/varlden/gor-handsignalen-det-raddar-hennes-liv/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798148111000
+    },
+    {
+      "title": "Ny uppskattning: Nästan 35 000 dog i Venezuelas jordbävningar",
+      "description": "Enligt konsultföretaget Anovas beräkning kan antalet döda vara drygt fem gånger så högt som den officiellt uppgivna siffran.",
+      "link": "https://yle.fi/a/7-10111017?origin=rss",
+      "guid": "https://yle.fi/a/7-10111017",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798144433000
+    },
+    {
+      "title": "Kungens julklapp från kompisen: En burk hundmat",
+      "description": "Kungen älskade maten på Sigtunaskolan. Enligt egen utsago åt han som en häst. Det ledde till en oväntad julklapp.",
+      "link": "https://www.expressen.se/nyheter/kungligt/kungens-julklapp-fran-kompisen-en-burk-hundmat-/",
+      "guid": "https://www.expressen.se/nyheter/kungligt/kungens-julklapp-fran-kompisen-en-burk-hundmat-/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798140618000
+    },
+    {
+      "title": "Äckliga fyndet – i Icas köttbullar",
+      "description": "Jenny Korhonen märkte hur det knastrade om köttbullarna. När hon granskade den hon hade på tallriken upptäckte hon en liten metalltråd. – Jag tänker på andra som äter de här köttbullarna, att de ska vara lite mer uppmärksamma. Ica beklagar det inträffade.",
+      "link": "https://www.expressen.se/nyheter/sverige/ackliga-fyndet-i-icas-kottbullar/",
+      "guid": "https://www.expressen.se/nyheter/sverige/ackliga-fyndet-i-icas-kottbullar/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798140440000
+    },
+    {
+      "title": "Renytterfilé med enbärssmör",
+      "description": "Renkött har en rik och fyllig viltsmak. Det blir lätt torrt om det översteks, så här är det extra viktigt att använda en köttermometer för att mäta till rätt innertemperatur.",
+      "link": "https://alltommat.expressen.se/recept/renytterfile-med-enbarssmor/",
+      "guid": "https://alltommat.expressen.se/recept/renytterfile-med-enbarssmor/",
+      "image": "",
+      "source": "Allt om Mat",
+      "sourceKey": "https://feeds.expressen.se/alltommat/",
+      "timestamp": 1798139280000
+    },
+    {
+      "title": "Vad fick du (ge) i julklapp?",
+      "description": "Dagens julfråga Som barn var väntan på julklapparna fylld av nervositet: innehöll paketen det man drömt om, eller var det bara ett par nya kalsonger? I vuxen ålder har perspektivet skiftat en aning, då jag personligen ser mer spänningen i att se om gåvorna man ger tas emot med samma glädje som de gavs. Nu när de flesta säkert öppnat och gett bort årets julklappar undrar vi om du fått något fint, gett bort något uppskattat eller valt att helt stå över julklappshetsen? Läs vidare och kommentera: https://feber.se/vad-fick-du-ge-i-julklapp/501167/ Läs mer om jul , julklapp , julklappshets , gåva",
+      "link": "https://feber.se/vad-fick-du-ge-i-julklapp/501167/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/vad-fick-du-ge-i-julklapp/501167/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1798138800000
+    },
+    {
+      "title": "Putin tvärvänder – efter anklagelserna",
+      "description": "Dementerar anklagelserna",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=72a90a7c-3df4-4135-8b3a-0c4dbd368fd7",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=72a90a7c-3df4-4135-8b3a-0c4dbd368fd7",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798138225000
+    },
+    {
+      "title": "Person påkörd av spårvagn i Göteborg",
+      "description": "Skadeläget oklart",
+      "link": "https://www.expressen.se/nyheter/sverige/person-pakord-av-sparvagn-i-goteborg/",
+      "guid": "https://www.expressen.se/nyheter/sverige/person-pakord-av-sparvagn-i-goteborg/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798137596000
+    },
     {
       "title": "Paniken på planet när lågorna sprider sig",
       "description": "Kabinen fylls med rök • Tvingas vända – minuter efter start",
@@ -14,16 +194,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798135046000
     },
     {
-      "title": "Putin tvärvänder – efter anklagelserna",
-      "description": "Dementerar anklagelserna",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=72a90a7c-3df4-4135-8b3a-0c4dbd368fd7",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=72a90a7c-3df4-4135-8b3a-0c4dbd368fd7",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798134156000
-    },
-    {
       "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
       "description": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
@@ -32,16 +202,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1798134053000
-    },
-    {
-      "title": "Person påkörd av spårvagn i Göteborg",
-      "description": "Skadeläget oklart",
-      "link": "https://www.expressen.se/nyheter/sverige/person-pakord-av-sparvagn-i-goteborg/",
-      "guid": "https://www.expressen.se/nyheter/sverige/person-pakord-av-sparvagn-i-goteborg/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798133232000
     },
     {
       "title": "Fanny och Alexander firar jul i drömhuset",
@@ -214,16 +374,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798118770000
     },
     {
-      "title": "Ryska orden om finska drönaren",
-      "description": "Svarar om insatsen i Finland",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=29013e45-90c2-44dc-b208-47aee16e5968",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=29013e45-90c2-44dc-b208-47aee16e5968",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798118235000
-    },
-    {
       "title": "Så här kommenterar Moskva den nedskjutna luftfarkosten",
       "description": "Kreml vill inte uttala sig om luftfarkosten före en officiell utredning, men konstaterar att det är ”svårt att säga vart de ukrainska drönarna flyger”.",
       "link": "https://yle.fi/a/7-10111014?origin=rss",
@@ -254,46 +404,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798117200000
     },
     {
-      "title": "Kvinna hittad död i Västerås",
-      "description": "Kvinna hittad död – en gripen",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=218d80c4-5d4d-4052-9b7c-f1d541e7d86e",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=218d80c4-5d4d-4052-9b7c-f1d541e7d86e",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798117130000
-    },
-    {
-      "title": "Prins Daniels julanekdot – barnens ord hemma",
-      "description": "Kronprinsessfamiljen besökte hemtjänstpersonal i Solna på julafton. Då bjöd prins Daniel på en anekdot om familjens jargong hemma – och Victoria berättade om det viktigaste under julen. – För oss är det att vara tillsammans som familj, säger kronprinsessan Victoria till Expressen.",
-      "link": "https://www.expressen.se/nyheter/kungligt/prins-daniels-julanekdot-barnens-ord-hemma/",
-      "guid": "https://www.expressen.se/nyheter/kungligt/prins-daniels-julanekdot-barnens-ord-hemma/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798116423000
-    },
-    {
-      "title": "Kvinna försvunnen – stor sökinsats utanför Norrtälje",
-      "description": "Det pågår en stor sökinsats i Norrtäljetrakten efter att en kvinna i 90-årsåldern försvunnit. Hennes bil har hittats fastkörd i lera vid en sjö. Hon tros ha på sig en blå dunjacka och mjukisbyxor.",
-      "link": "https://www.expressen.se/nyheter/sverige/kvinna-forsvunnen-stor-sokinsats-utanfor-norrtalje/",
-      "guid": "https://www.expressen.se/nyheter/sverige/kvinna-forsvunnen-stor-sokinsats-utanfor-norrtalje/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798116062000
-    },
-    {
-      "title": "Misstänkt sabotage vid försvarsindustri",
-      "description": "Säpo utreder misstänkt försök till sabotage efter att en man greps i tisdags. Enligt häktningsframställan greps den 62-åriga mannen misstänkt för ett brott begånget i ett industriområde i Karlskoga där både Saab och Bofors är verksamma.",
-      "link": "https://www.expressen.se/nyheter/sverige/misstankt-sabotage-vid-forsvarsindustri/",
-      "guid": "https://www.expressen.se/nyheter/sverige/misstankt-sabotage-vid-forsvarsindustri/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798115764000
-    },
-    {
       "title": "Armén firar jul med nya pansarvagnar",
       "description": "Den norska armén får en ovanlig julklapp i år. Det handlar om de två första pansarfordonen från finska Patria. De två första pansarfordonen från finska företaget Patria har nu anlänt till Rena och därmed till den norska armén som får en välkommen julklapp. I augusti tecknade NDMA, det norska försvarsmaterielverket som är motsvarigheten till vårt […]",
       "link": "https://www.dagensps.se/varlden/armen-firar-jul-med-nya-pansarvagnar/",
@@ -302,16 +412,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Dagens PS",
       "sourceKey": "https://www.dagensps.se/feed",
       "timestamp": 1798115159000
-    },
-    {
-      "title": "Så firar statsministern jul – bilderna med familjen",
-      "description": "Statsminister Ulf Kristersson (M) firar jul tillsammans med familjen i Strängnäs. Dagen började med att förbereda ett julbord i domkyrkan.",
-      "link": "https://www.expressen.se/nyheter/politik/sa-firar-statsministern-jul-bilderna-med-familjen/",
-      "guid": "https://www.expressen.se/nyheter/politik/sa-firar-statsministern-jul-bilderna-med-familjen/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798114314000
     },
     {
       "title": "Forskare ska odla mat på månen: Nu har överraskande försök avslöjat en avgörande ingrediens",
@@ -354,16 +454,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798110717000
     },
     {
-      "title": "Stor sökinsats efter kvinna i Norrtälje kommun",
-      "description": "Stor insats vid sjö – kvinna försvunnen",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=ff232f86-2a6a-46a4-a716-c0ec3b80c249",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=ff232f86-2a6a-46a4-a716-c0ec3b80c249",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798110132000
-    },
-    {
       "title": "3 Body Problem får trailer för säsong två",
       "description": "Premiär den 14 januari Här har vi den första ordentliga trailern för Netflix-serien 3 Body Problem, som är baserad på den kinesiske författaren Liu Cixins trilogi Remembrance of Earth's Past. Seriens andra säsong har primärt hämtat sin handling från The Dark Forest, den andra boken i Cixins trilogi. Mänskligheten gör sig redo att möta den utomjordiska flottan som man upptäckte var på väg mot jorden i seriens första säsong. Andra säsongen av 3 Body Problem drar igång den 14 januari. Läs vidare och kommentera: https://feber.se/film/3-body-problem-far-trailer-for-sasong-tva/501177/ Läs mer om 3 Body Problem , Liu Cixin , The Dark Forest , Remembrance of Earth's Past , utomjordingar",
       "link": "https://feber.se/film/3-body-problem-far-trailer-for-sasong-tva/501177/?utm_source=rss&utm_medium=feed",
@@ -404,16 +494,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798108102000
     },
     {
-      "title": "Svenska Harry, Ron och Hermione om nya Harry Potter-serien",
-      "description": "På juldagen släpps den nya Harry Potter-serien. Svenskarna Harry, Ron och Hermione är försiktigt positiva. – Men det är nog svårt att slå de gamla filmerna, säger 17-årige Harry Potter från Gotland.",
-      "link": "https://www.expressen.se/noje/svenska-harry-ron-och-hermione-om-nya-harry-potter-serien/",
-      "guid": "https://www.expressen.se/noje/svenska-harry-ron-och-hermione-om-nya-harry-potter-serien/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798107941000
-    },
-    {
       "title": "Scientists discover a surprisingly human trait in baboons",
       "description": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
@@ -422,16 +502,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1798107895000
-    },
-    {
-      "title": "Rojavakommittéernas aktion – heilande docka",
-      "description": "Aktivistgruppen Rojavakommittéerna har ställt ut en heilande docka med C-ledaren Elisabeth Thand Ringqvists ansikte vid partiets lokaler. – Vi har tagit en skyltdocka i beslag, säger Daniel Wikdahl på polisen. Nu utreder man hets mot folkgrupp.",
-      "link": "https://www.expressen.se/nyheter/sverige/rojavakommitteernas-aktion-heilande-docka/",
-      "guid": "https://www.expressen.se/nyheter/sverige/rojavakommitteernas-aktion-heilande-docka/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798107884000
     },
     {
       "title": "Ensam på julresan: Då kan eget rum kosta 5 575 kronor extra",
@@ -484,16 +554,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798104360000
     },
     {
-      "title": "Elon Musk: Därför stoppades Starlink i Ukraina",
-      "description": "Elon Musk och Space X uppger att man begränsade Starlink i Ukraina, bland annat för att skydda ryskockuperade delar av landet. Det är dags att reda ut Space X:s begränsning av Starlink i Ukraina – och även nu presenteras det hela som ukrainarnas eget fel. Elon Musks Space X har bekräftat att man i oktober […]",
-      "link": "https://www.dagensps.se/varlden/elon-musk-darfor-stoppades-starlink-i-ukraina/",
-      "guid": "https://www.dagensps.se/?p=1705369",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/sdlxy9utdgl41o-nh-300x300.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798103388000
-    },
-    {
       "title": "Valarna i Gibraltarsundet tvingas skrika för att överrösta fartygens buller",
       "description": "Jättelika oljetankfartyg och snabbgående färjor hotar kaskeloter, delfiner och grindvalar i Gibraltarsundet.",
       "link": "https://yle.fi/a/7-10107441?origin=rss",
@@ -532,36 +592,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1798102800000
-    },
-    {
-      "title": "Varningen: Ukrainas skulder på ”ohållbar” nivå",
-      "description": "Inför vapenvilan med Ryssland över helgerna varnar Internationella valutafonden IMF för att Ukrainas skuldsättning är ”ohållbar”. Internationella valutafonden, IMF, har godkänt ytterligare 1,6 miljarder dollar till Ukraina. Det innebär att de totala medel som betalats ut inom ramen för ett fyraårigt program är uppe i cirka 3,9 miljarder dollar. Men IMF varnar för skuldsättningen. År […]",
-      "link": "https://www.dagensps.se/varlden/varningen-ukrainas-skulder-pa-ohallbar-niva/",
-      "guid": "https://www.dagensps.se/?p=1705355",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/sdla2nbeiureb8-nh-300x300.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798101360000
-    },
-    {
-      "title": "Nissans aktie rusar – glatt på Asienbörserna",
-      "description": "Nissan klättrar efter uppgifter om att den japanska tillverkaren för samtal om motorer med Toyota. I den tidiga Tokyohandeln steg Nissan runt 14 procent, medan Toyota backade 0,3. Julaftonshandeln på de ledande indexen i Asien går i positiva tongångar. Biltillverkaren Nissans aktie stiger också kraftigt. Nissan klättrar efter uppgifter om att den japanska tillverkaren för […]",
-      "link": "https://www.dagensps.se/bors-finans/nissans-aktie-rusar-glatt-pa-asienborserna/",
-      "guid": "https://www.dagensps.se/?p=1705345",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/nissans-aktie-stiger-i-julaftonshandeln-.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798100781000
-    },
-    {
-      "title": "Turkosa taxijätten får kritik för rabatter: ”Vilseledande”",
-      "description": "Tre månader med 30 procents rabatt på alla resor. Den danska konsumentorganisationen Forbrugerrådet Tænk varnar nu för att Green SM:s kampanj kan bryta mot lagen. Även i Stockholm lockar bolaget med kraftigt sänkta priser. Det vietnamesiska taxibolaget Green SM ingår i industrikoncernen Vingroup, som även äger elbilstillverkaren VinFast. I december började de turkosa bilarna rulla […]",
-      "link": "https://www.dagensps.se/privatekonomi/green-sm-kritik-rabatter-vilseledande/",
-      "guid": "https://www.dagensps.se/?p=1705352",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/green-sm-taxi-rabatt.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798099712000
     },
     {
       "title": "Julquiz: Vilken jullåda är populärast och vart åker många för att fira jul?",
@@ -744,6 +774,16 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798066800000
     },
     {
+      "title": "Uncrate Supply Digital Gift Card",
+      "description": "",
+      "link": "https://uncrate.com/uncrate-supply-digital-gift-card/",
+      "guid": "https://uncrate.com/uncrate-supply-digital-gift-card/",
+      "image": "https://uncrate.com/assets_c/2018/08/uncrate-supply-black-card-thumb-960xauto-88584.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1798065647000
+    },
+    {
       "title": "Everyday Carry: Snow Day",
       "description": "",
       "link": "https://uncrate.com/everyday-carry-snow-day/",
@@ -892,16 +932,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1798050600000
-    },
-    {
-      "title": "Eduard Hallberg åkte ut tidigt i Madonna di Campiglio",
-      "description": "Två pallplatser i rad följdes av en snabb sorti. Eduard Hallbergs nästa chans i slalomvärldscupen kommer i januari.",
-      "link": "https://yle.fi/a/7-10111007?origin=rss",
-      "guid": "https://yle.fi/a/7-10111007",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798050154000
     },
     {
       "title": "AI-grunkan Friend prishöjer abonnemanget rejält",
@@ -1444,16 +1474,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798015140000
     },
     {
-      "title": "Katten Donut jamar högst i världen",
-      "description": "Men kan inte höra det själv Den fyraåriga katten Donut som bor hos sin husse och matte i brittiska Nottingham är nu officiell världsrekordhållare som världens högst jamande katt. Guinness World Records besökte Donut förra månaden och uppmätte då flera jam som låg på över 80 dBA, med det högsta registrerade jamet på 82,7 dBA. Donut är döv sedan födseln, men verkar ha uppfattat att hans jamande väcker uppmärksamhet säger kattens ägare till Guinness World Records. Här nedanför kan ni själva lyssna på hur det låter: Donut har även ett Instagramkonto med över 1,1 miljoner följare, något som gör att katten även innehar världsrekordet för flest följare för en döv katt på Instagram. Läs vidare och kommentera: https://feber.se/samhalle/katten-donut-jamar-hogst-i-varlden/501144/ Läs mer om Guinness World Records , Donut , Instagram , katt , djurfeber , Nottingham",
-      "link": "https://feber.se/samhalle/katten-donut-jamar-hogst-i-varlden/501144/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/samhalle/katten-donut-jamar-hogst-i-varlden/501144/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1798014600000
-    },
-    {
       "title": "Här kan du fira jul tillsammans med andra",
       "description": "För många förknippas julen med gemenskap och mys med de närmaste. Men för den som har det knapert, saknar ett socialt nätverk eller bara vill hjälpa till finns flera gemensamma julfiranden i Stockholm.",
       "link": "https://www.mitti.se/stockholm/lanet/har-kan-du-fira-jul-tillsammans-med-andra/",
@@ -1602,16 +1622,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Uncrate",
       "sourceKey": "https://feeds.feedburner.com/uncrate",
       "timestamp": 1797980400000
-    },
-    {
-      "title": "Seiko 5 Sports Field Series Nylon Strap Watch",
-      "description": "",
-      "link": "https://uncrate.com/seiko-5-sports-field-series-nylon-strap-watch/",
-      "guid": "https://uncrate.com/seiko-5-sports-field-series-nylon-strap-watch/",
-      "image": "https://uncrate.com/assets_c/2026/07/seiko-5-sports-field-series-nylon-strap-watch-1-thumb-960xauto-192381.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1797978600000
     },
     {
       "title": "Forskare analyserar Beatles med hjälp av en matematisk formel – och motbevisar en populär myt om världens största band",
@@ -2644,16 +2654,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797507789000
     },
     {
-      "title": "Varför hade de allierades flygplan zebraränder under D-dagen?",
-      "description": "Några dagar före invasionen av Normandie 1944 fick soldaterna på de allierades flygbaser en ovanlig order: Tusentals flygplan skulle få svarta och vita ränder – och det kunde inte gå fort nog.",
-      "link": "https://varldenshistoria.se/krig/andra-varldskriget/varfor-hade-de-allierades-flygplan-zebrarander-under-d-dagen/",
-      "guid": "54965c69-770a-4dca-aabf-fc7e468a6460",
-      "image": "https://static.bonniernews.se/ba/47dddcb2-048e-4239-8610-e2fd2d488ec0.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1797505200000
-    },
-    {
       "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
       "description": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
@@ -2732,16 +2732,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797417732000
-    },
-    {
-      "title": "Vintersallad med korn, apelsin och karamelliserade nötter",
-      "description": "En fräsch och mättande vintersallad med pärlkorn som bas. Hittar du inte pärlkorn kan du välja kornris i stället. Apelsin och granatäpple bryter av med syra och sötma, medan karamelliserade valnötter ger både crunch och djup.",
-      "link": "https://alltommat.expressen.se/recept/vintersallad-med-korn-apelsin-och-karamelliserade-notter/",
-      "guid": "https://alltommat.expressen.se/recept/vintersallad-med-korn-apelsin-och-karamelliserade-notter/",
-      "image": "",
-      "source": "Allt om Mat",
-      "sourceKey": "https://feeds.expressen.se/alltommat/",
-      "timestamp": 1797412619000
     },
     {
       "title": "Nu kommer Matchprogrammets årskrönika – så fixar du den före jul",
