@@ -1,8 +1,188 @@
 window.KALLRUMMET_NEWS_CACHE = {
-  "updatedAt": "2026-12-25T18:02:32.143Z",
+  "updatedAt": "2026-12-26T00:43:50.002Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Fyra i gisslan på rättspsyk i Nederländerna",
+      "description": "Ett gisslandrama utspelar sig på en rättspsykiatrisk mottagning i Nederländerna. Gärningsmännen hotar med vapen och en skarpladdad handgranat.",
+      "link": "https://www.expressen.se/nyheter/varlden/fyra-i-gisslan-pa-rattspsyk-i-nederlanderna/",
+      "guid": "https://www.expressen.se/nyheter/varlden/fyra-i-gisslan-pa-rattspsyk-i-nederlanderna/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798244897000
+    },
+    {
+      "title": "Förbereder sig – placerar ut specialförband",
+      "description": "Donald Trump har varnat dem. Nu förbereder sig invånarna i Kuba på en amerikansk invasion. – Vissa säger ”jag önskar att de kommer”, säger kubanska journalisten Yeris Curbelo till WSJ .",
+      "link": "https://www.expressen.se/nyheter/varlden/forbereder-sig-placerar-ut-specialforband/",
+      "guid": "https://www.expressen.se/nyheter/varlden/forbereder-sig-placerar-ut-specialforband/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798243063000
+    },
+    {
+      "title": "Gisslandrama på sjukhus",
+      "description": "Fyra i gisslan på rättspsyk Nederländerna",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=20bc0ea3-5ff1-486a-a7e8-1634c7cd3f13",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=20bc0ea3-5ff1-486a-a7e8-1634c7cd3f13",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798241893000
+    },
+    {
+      "title": "Dansbana brinner i Halmstad",
+      "description": "Klassisk dansbana • ”Hela stan var upplyst”",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=139554a4-f166-4149-b3d1-bd948ac61106",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=139554a4-f166-4149-b3d1-bd948ac61106",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798237827000
+    },
+    {
+      "title": "Vapenvilan slut – Ryssland och Ukraina anklagar varandra",
+      "description": "Ryssland och Ukraina anklagar varandra",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=f51f4bb7-751b-4a43-b844-ae35c6aa41ba",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=f51f4bb7-751b-4a43-b844-ae35c6aa41ba",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798235409000
+    },
+    {
+      "title": "Mamma till gängkriminell vräks",
+      "description": "En ensamstående mamma vräks från sin hyresrätt på grund av sin son. Han kopplas till gängkriminalitet och dömdes till fängelse förra året. Det rapporterar Hem & Hyra .",
+      "link": "https://www.expressen.se/nyheter/krim/mamma-till-gangkriminell-vraks/",
+      "guid": "https://www.expressen.se/nyheter/krim/mamma-till-gangkriminell-vraks/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798235251000
+    },
+    {
+      "title": "SMHI förlänger gul varning för ishalka",
+      "description": "Risk för besvärlig halka",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=b718b557-4a69-42ad-98a2-b9c9faa376d4",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b718b557-4a69-42ad-98a2-b9c9faa376d4",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798233626000
+    },
+    {
+      "title": "Vilken är er julfilmsfavorit?",
+      "description": "Die Hard eller Die Hard? Vi började prata om julfilmer på redaktionen, Wille konstaterade att Die Hard-filmerna har oväntat höga betyg. Ja, fram till nummer fem då. Dagens fråga blir inte vilken Die Hard-film som är bäst utan vilken julfilm som har fått rulla hemma hos er ikväll. (Psst, Die Hard 1 finns på SVT Play just nu!) Läs vidare och kommentera: https://feber.se/vilken-ar-er-julfilmsfavorit/501196/ Läs mer om Die Hard , film , julfilm",
+      "link": "https://feber.se/vilken-ar-er-julfilmsfavorit/501196/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/vilken-ar-er-julfilmsfavorit/501196/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1798233600000
+    },
+    {
+      "title": "Misstänkt rysk kränkning över Finska viken",
+      "description": "Ett ryskt militärflygplan misstänks ha kränkt Finlands luftrum över Finska viken. Det rapporterar Yle. ”Vi ser allvarligt på detta och en utredning inleds omedelbart” , skriver försvarsminister Antti Häkkänen på X.",
+      "link": "https://www.expressen.se/nyheter/varlden/misstankt-rysk-krankning-over-finska-viken/",
+      "guid": "https://www.expressen.se/nyheter/varlden/misstankt-rysk-krankning-over-finska-viken/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798231161000
+    },
+    {
+      "title": "Misstänkt rysk kränkning",
+      "description": "Militärflygplan över Finska viken",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=0c43ffdd-8318-4d5c-9790-11e035cbada6",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=0c43ffdd-8318-4d5c-9790-11e035cbada6",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798230832000
+    },
+    {
+      "title": "Ryskt plan misstänks ha kränkt finskt luftrum över Finska viken",
+      "description": "Kränkningen misstänks ha skett nu på fredagskvällen och en utredning har inletts. Hornetflygningar i Åbo- och Tammerforsområdet hade samband med kränkningen.",
+      "link": "https://yle.fi/a/7-10111024?origin=rss",
+      "guid": "https://yle.fi/a/7-10111024",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798230550000
+    },
+    {
+      "title": "Tommy Karf greps efter 2,5 år på flykt – hungerstrejkar i häktet",
+      "description": "Efter 2,5 år på flykt greps de finländska åttabarnsföräldrarna Karoliina och Tommy Karf nyligen i Norge. Nu hungerstrejkar pappan. ”Tommy är nu nere på 57 kilo”, skriver advokaten Gard A. Lier till Yle.",
+      "link": "https://www.expressen.se/nyheter/varlden/tommy-karf-greps-efter-25-ar-pa-flykt-hungerstrejkar-i-haktet/",
+      "guid": "https://www.expressen.se/nyheter/varlden/tommy-karf-greps-efter-25-ar-pa-flykt-hungerstrejkar-i-haktet/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798228923000
+    },
+    {
+      "title": "Trafikolycka i Eslöv – vägen avstängd",
+      "description": "En person förd till sjukhus",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=ef90f759-86fe-4f16-a05c-ffde316c0567",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=ef90f759-86fe-4f16-a05c-ffde316c0567",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798227892000
+    },
+    {
+      "title": "Avfyrade fyrverkerier i trapphus",
+      "description": "Polisen rycker ut",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=6c719984-5eeb-4fb2-ad87-4afcaaaa6473",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=6c719984-5eeb-4fb2-ad87-4afcaaaa6473",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798227823000
+    },
+    {
+      "title": "Tonåring misstänkt för terrorbrott i Norge",
+      "description": "Tonårspojke gripen i Norge",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=7298b82b-e6b5-4a21-8636-6067f21c9174",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=7298b82b-e6b5-4a21-8636-6067f21c9174",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798227478000
+    },
+    {
+      "title": "Ny studie: Speciell neandertalargen skyddar oss mot schizofreni",
+      "description": "Våra förfäder fick barn med neandertalare för tiotusentals år sedan. Nu har forskare hittat ett genetiskt arv som kan ha en oväntad fördel.",
+      "link": "https://varldenshistoria.se/stenalder/ny-studie-speciell-neandertalargen-skyddar-oss-mot-schizofreni/",
+      "guid": "54a12a72-fbac-471f-8b27-b97f9d48bc97",
+      "image": "https://static.bonniernews.se/ba/69fca436-faf5-417f-b4e1-36301119d95b.jpeg?width=600",
+      "source": "Världens Historia",
+      "sourceKey": "https://varldenshistoria.se/feed/rss",
+      "timestamp": 1798227000000
+    },
+    {
+      "title": "Världen firar in 2027 med en känsla av bävan",
+      "description": "Snart är det 2027. Ah. Oh. Uh oh!",
+      "link": "https://www.expressen.se/kronikorer/mats-larsson/varlden-firar-in-2027-med-en-kansla-av-bavan/",
+      "guid": "https://www.expressen.se/kronikorer/mats-larsson/varlden-firar-in-2027-med-en-kansla-av-bavan/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798225216000
+    },
+    {
+      "title": "Bildt om USA:s medling: ”Chockerande amatörmässig”",
+      "description": "Trumpadministrationen missköter förhandlingarna mellan Ukraina och Ryssland. Det tycker Sveriges tidigare utrikesminister Carl Bildt. – Det är, tycker jag, en chockerande amatörmässig hantering som sker från amerikansk sida, säger han i Radiokorrespondenterna Ryssland .",
+      "link": "https://www.expressen.se/nyheter/varlden/bildt-om-usas-medling-chockerande-amatormassig/",
+      "guid": "https://www.expressen.se/nyheter/varlden/bildt-om-usas-medling-chockerande-amatormassig/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798222010000
+    },
     {
       "title": "17-åriga talanger får stor roll i Finlands trupp i junior-VM i Kanada: ”Vi siktar på att bli världsmästare”",
       "description": "Finland går in i U20-VM utan stora förväntningar på sig. Landslagstränaren Ville Mäntymaa ser ett lag med sammanhållning, motivation och vilja att överraska.",
@@ -124,16 +304,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798214697000
     },
     {
-      "title": "Sökinsats efter kvinna avslutas – två hittade döda",
-      "description": "Bil fastkörd på skogsväg • Man avliden",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=b11c4269-7c4e-45a5-87a7-d7240ff6602b",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b11c4269-7c4e-45a5-87a7-d7240ff6602b",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798214691000
-    },
-    {
       "title": "Charly Salonius-Pasternak nöjd med Finlands hantering av roboten",
       "description": "Det blir stora säkerhetspolitiska konsekvenser om robotintrånget visar sig ha varit avsiktligt, säger säkerhetsexperten.",
       "link": "https://yle.fi/a/7-10111022?origin=rss",
@@ -142,16 +312,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1798214213000
-    },
-    {
-      "title": "Enormt ångmoln i rysk stad",
-      "description": "Kusliga bilderna från motorvägen",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/enormt-angmoln-over-ryska-staden-ror-sonder",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/enormt-angmoln-over-ryska-staden-ror-sonder",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798213132000
     },
     {
       "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
@@ -194,26 +354,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798208798000
     },
     {
-      "title": "Drottning Sonja om sorgen efter kungen: ”Stor, stor saknad”",
-      "description": "Nästan 60 år tillbringade norska kung Harald och drottning Sonja som gifta. Nu öppnar drottningen upp om sorgen efter sin stora kärlek. – Jag tror han har det bättre nu, säger drottningen i NRK:s ”Året med kungafamiljen”.",
-      "link": "https://www.expressen.se/nyheter/kungligt/drottning-sonja-om-sorgen-efter-kungen-stor-stor-saknad/",
-      "guid": "https://www.expressen.se/nyheter/kungligt/drottning-sonja-om-sorgen-efter-kungen-stor-stor-saknad/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798206627000
-    },
-    {
-      "title": "Den ryska roboten på väg mot en finsk vapendepå",
-      "description": "Roboten var på väg mot finsk vapendepå",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=748e5f70-d77d-43c3-8680-b64b782a7b98",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=748e5f70-d77d-43c3-8680-b64b782a7b98",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798206548000
-    },
-    {
       "title": "Påven vädjade till människors samveten",
       "description": "Talade till staden och världen på Peterskyrkans balkong.",
       "link": "https://yle.fi/a/7-10111020?origin=rss",
@@ -234,16 +374,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798205941000
     },
     {
-      "title": "Putin kallar in 286 000 ryssar till värnplikt",
-      "description": "Rysslands president Vladimir Putin har skrivit under ett dekret som kallar in 286 000 ryssar till militärtjänstgöring under nästa år, rapporterar ryska medier. Det rör sig om medborgare mellan 18 och 30 år.",
-      "link": "https://www.expressen.se/nyheter/varlden/putin-kallar-in-286-000--till-varnplikt/",
-      "guid": "https://www.expressen.se/nyheter/varlden/putin-kallar-in-286-000--till-varnplikt/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798204715000
-    },
-    {
       "title": "Porsche gav kunderna guldklocka – om de inte rörde motorn",
       "description": "Guldklockan brukar komma från arbetsgivaren, som tack för lång och trogen tjänst. På 1950-talet kunde Porscheägare få en av fabriken i stället, förutsatt att det var bilen som hade varit trogen. Gränsen gick vid 100 000 kilometer, alltså 10 000 mil. I en begagnatannons är det i dag knappt värt ett utropstecken. En svensk personbil […]",
       "link": "https://www.dagensps.se/motor/klassiska-bilar/porsche-gav-kunderna-guldklocka-om-de-inte-rorde-motorn/",
@@ -254,18 +384,8 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798204080000
     },
     {
-      "title": "Finland har kallat upp Rysslands ambassadör",
-      "description": "”Exceptionella kränkningen”",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=e6a489b2-5885-444c-b8a4-b84d06ff6409",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e6a489b2-5885-444c-b8a4-b84d06ff6409",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798203663000
-    },
-    {
       "title": "Kolla in när Kungen håller sitt jultal",
-      "description": "Fokus på samarbete och medkänsla Om du är en sådan person som känner att det här med att lyssna på kung Carl XVI Gustaf hålla sitt jultal är något för dig, har du tur. För precis som vanligt levererade han ett sådant i år, som du kan kolla in i klippet ovan. Hans huvudbudskap denna gång var att samarbete och medkänsla är avgörande i oroliga tider. Kungen nämnde att både säkerhetsläget och klimatförändringarna kräver långsiktigt ansvar samt sammanhållning, såväl i Norden som i resten av världen. Läs vidare och kommentera: https://feber.se/samhalle/kolla-in-nar-kungen-haller-sitt-jultal/501188/ Läs mer om kung Carl XVI Gustaf , jultal , Kungahuset",
+      "description": "Fokus på samarbete och medkänsla Om du är en sådan person som känner att det här med att lyssna på kung Carl XVI Gustaf hålla sitt jultal är något för dig, har du tur. För precis som vanligt levererade han ett sådant i år, som du kan kolla in i klippet ovan. Hans huvudbudskap denna gång var att samarbete och medkänsla är avgörande i oroliga tider. Kungen nämnde att både säkerhetsläget och klimatförändringarna kräver långsiktigt ansvar samt sammanhållning, såväl i Norden som i resten av världen. Bonuskung nedan. Läs vidare och kommentera: https://feber.se/samhalle/kolla-in-nar-kungen-haller-sitt-jultal/501188/ Läs mer om kung Carl XVI Gustaf , jultal , Kungahuset",
       "link": "https://feber.se/samhalle/kolla-in-nar-kungen-haller-sitt-jultal/501188/?utm_source=rss&utm_medium=feed",
       "guid": "https://feber.se/samhalle/kolla-in-nar-kungen-haller-sitt-jultal/501188/?utm_source=rss&utm_medium=feed",
       "image": "",
@@ -294,16 +414,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798203316000
     },
     {
-      "title": "Vilma, 33, blev hotad under Tiktok-livesändning",
-      "description": "En lättsam livesändning på Tiktok tog en obekväm vändning när Vilma Muhr, 33, fick ett hotfullt sms. Någon påstod sig stå utanför hennes lägenhet med ett basebollträ. – Jag var livrädd, säger hon.",
-      "link": "https://www.expressen.se/nyheter/sverige/vilma-33-blev-hotad-under-tiktok-livesandning/",
-      "guid": "https://www.expressen.se/nyheter/sverige/vilma-33-blev-hotad-under-tiktok-livesandning/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798203216000
-    },
-    {
       "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
       "description": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care alone. They also experienced improved cardiovascular fitness, fewer hospital admissions, and a reduced need for heart rhythm procedures.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
@@ -314,26 +424,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798202018000
     },
     {
-      "title": "Tidigare brittiske försvarsministern åtalas i Ryssland: ”Grundlöst”",
-      "description": "Ben Wallace, tidigare brittisk försvarsminister, har länge varit en förespråkare för Ukraina-stöd. Nu åtalas han i Ryssland – för medhjälp till terrorism. – Jag tror att det är ett av de sätt på vilka de försöker skrämma människor, säger han till Sky News .",
-      "link": "https://www.expressen.se/nyheter/varlden/tidigare-brittiske-forsvarsministern-atalas-i-ryssland-grundlost/",
-      "guid": "https://www.expressen.se/nyheter/varlden/tidigare-brittiske-forsvarsministern-atalas-i-ryssland-grundlost/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798200769000
-    },
-    {
-      "title": "Kungens uppmaning i jultalet: ”Bli mer spontana”",
-      "description": "I sitt årliga jultal ser kung Carl XVI Gustaf tillbaka på ett valår, besök i Ukraina– och förlusten av en syster. Han uppmanar också till omtanke.",
-      "link": "https://www.expressen.se/nyheter/sverige/kungens-uppmaning-i-jultalet-bli-mer-spontana/",
-      "guid": "https://www.expressen.se/nyheter/sverige/kungens-uppmaning-i-jultalet-bli-mer-spontana/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798200610000
-    },
-    {
       "title": "Spionshejken överger Trump: Slagskeppsmuseum kan få pengar",
       "description": "Fyra dagar innan Trump svors in köpte ett bolag, med stöd av spionshejken, nästan halva Trumpfamiljens kryptobolag för 500 miljoner dollar. Andelen har nu skänkts bort och ett slagskeppsmuseum kan få pengarna istället. Investerarna har även lämnat familjens planerade bank. Investerare med stöd av Förenade arabemiratens säkerhetsrådgivare Tahnoon bin Zayed al Nahyan, även kallad spionshejken, […]",
       "link": "https://www.dagensps.se/varlden/spionshejken-overger-trump-slagskeppsmuseum-kan-fa-pengar/",
@@ -342,16 +432,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Dagens PS",
       "sourceKey": "https://www.dagensps.se/feed",
       "timestamp": 1798200576000
-    },
-    {
-      "title": "Experten om ryska roboten: ”Mycket allvarligt”",
-      "description": "En rysk robot kränkte finskt luftrum dagen före julafton, säger Finlands president Alexander Stubb. Händelsen är allvarlig – och Ryssland lär lägga locket på, säger försvarsexperten Johan Huovinen. – Det är ett mönster som håller i sig. Samtidigt tror han att Finland redan bestämt sig för hur man kommer svara.",
-      "link": "https://www.expressen.se/nyheter/varlden/experten-om-ryska-roboten-mycket-allvarligt/",
-      "guid": "https://www.expressen.se/nyheter/varlden/experten-om-ryska-roboten-mycket-allvarligt/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798200123000
     },
     {
       "title": "Forskare hittar spår efter något ovanligt i utkanten av vårt solsystem",
@@ -404,16 +484,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798199630000
     },
     {
-      "title": "Explosion – lågor i New York",
-      "description": "Storbrand i kända stadsdelen",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/har-stiger-roken-over-new-york-efter-explosionen",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/har-stiger-roken-over-new-york-efter-explosionen",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798198842000
-    },
-    {
       "title": "Allt fler i Sollentuna får fira sin 100-årsdag",
       "description": "I år har tolv personer i kommunen fyllt tresiffrigt – en tydlig ökning jämfört med för några decennier sedan.",
       "link": "https://www.mitti.se/stockholm/sollentuna/allt-fler-i-sollentuna-far-fira-sin-100-arsdag/",
@@ -432,16 +502,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Dagens PS",
       "sourceKey": "https://www.dagensps.se/feed",
       "timestamp": 1798197749000
-    },
-    {
-      "title": "Kristersson: Full solidaritet med Finland",
-      "description": "Går ut i gemensamt uttalande",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=9a130701-4066-4cda-8bc3-0f94024083c0",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=9a130701-4066-4cda-8bc3-0f94024083c0",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798197596000
     },
     {
       "title": "Kyrkans kris: Bara sju procent tror på bättre tider",
@@ -464,26 +524,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798196400000
     },
     {
-      "title": "Stubb pekar ut Ryssland för roboten",
-      "description": "Finlands president Alexander Stubb uppger att roboten som sköts ner av landet innehöll sprängämnen och pekar ut Ryssland. Roboten kan ha varit på väg rakt mot en finsk vapendepå. – Händelsen var ytterst allvarlig och exceptionell, säger Stubb.",
-      "link": "https://www.expressen.se/nyheter/varlden/stubb-pekar-ut-ryssland--for-roboten/",
-      "guid": "https://www.expressen.se/nyheter/varlden/stubb-pekar-ut-ryssland--for-roboten/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798196330000
-    },
-    {
-      "title": "”Rysk robot”",
-      "description": "Sköts ner över Finland • Stubb håller pressträff",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=16d7f252-877a-425b-9ecc-f101db514fc1",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=16d7f252-877a-425b-9ecc-f101db514fc1",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798195712000
-    },
-    {
       "title": "Energinotan 2026: 7.130 miljarder kronor dyrare",
       "description": "Länder som importerar energi betalade 2026 motsvarande drygt 7.130 miljarder kronor extra för bränsle. USA och Ryssland vann på energikrisen. Det är USA:s krig mot Iran och Rysslands krig mot Ukraina som är orsakerna till att kostnaderna drivits upp. Paradoxen är att Ryssland är den näst största vinnaren i sammanhanget, trots ukrainska attacker mot rysk […]",
       "link": "https://www.dagensps.se/bors-finans/makro/energinotan-2026-7-130-miljarder-kronor-dyrare/",
@@ -492,16 +532,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Dagens PS",
       "sourceKey": "https://www.dagensps.se/feed",
       "timestamp": 1798195018000
-    },
-    {
-      "title": "Sveps med – över 100 döda i skyfall",
-      "description": "Översvämningar slår mot Kongos jättestad",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/har-sveps-bilarna-med-i-vattenmassorna-minst-115-doda",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/har-sveps-bilarna-med-i-vattenmassorna-minst-115-doda",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798193669000
     },
     {
       "title": "AI:n skulle sälja chips – blev rikare än hela världen",
@@ -554,7 +584,7 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798192705000
     },
     {
-      "title": "Ryska kryssningsroboten har nu oskadliggjorts",
+      "title": "Militärexpert tror inte på en slump",
       "description": "Kryssningsroboten var på väg rakt mot en vapendepå när den sköts ner, sa Flygvapnets kommendör på myndigheternas presskonferens på fredagen.",
       "link": "https://yle.fi/a/7-10111021?origin=rss",
       "guid": "https://yle.fi/a/7-10111021",
@@ -762,16 +792,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1798169246000
-    },
-    {
-      "title": "Ny uppskattning: Nästan 35 000 dog i Venezuelas jordbävningar i somras",
-      "description": "Enligt konsultföretaget Anovas beräkning kan antalet döda vara drygt fem gånger så högt som den officiellt uppgivna siffran.",
-      "link": "https://yle.fi/a/7-10111017?origin=rss",
-      "guid": "https://yle.fi/a/7-10111017",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798144433000
     },
     {
       "title": "Renytterfilé med enbärssmör",
@@ -1532,16 +1552,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Illustrerad Vetenskap",
       "sourceKey": "https://illvet.se/feed/rss",
       "timestamp": 1798027234000
-    },
-    {
-      "title": "Robotar lär sig av sina misstag i The Loop",
-      "description": "Figure AI visar upp ny forskningsanläggning Det amerikanska robotföretaget Figure AI har släppt ett videoklipp där man visar upp en ny forskningsanläggning som man har gett namnet \"The Loop\". 400 robotar, en diskbänk Inuti The Loop har Figure ställt in 400 stycken humanoida F.03-robotar som man försöker träna upp genom att låta dem utföra olika vardagssysslor som människor utför och lära sig av sina egna misstag, det som kallas för förstärkningsinlärning. I ett blogginlägg skriver Figure: \"Inside, 400 robots run continuously on a task you would see in any home: washing dishes and loading the dishwasher. Every five minutes, all 400 robots upload their experience, both successes and failures, to the same place. We use that data to fine-tune our largest models, then send updated policies straight back to the fleet over the air. Then we do it again, over and over. That cycle is why we call it The Loop.\" Enligt Figure är The Loop den största forskningsanläggningen i sitt slag. Här nedanför kan ni kolla in hur det ser ut inuti anläggningen. Läs vidare och kommentera: https://feber.se/pryl/robotar-lar-sig-av-sina-misstag-i-the-loop/501156/ Läs mer om Figure AI , The Loop , humanoid robot , förstärkningsinlärning , F.03",
-      "link": "https://feber.se/pryl/robotar-lar-sig-av-sina-misstag-i-the-loop/501156/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/pryl/robotar-lar-sig-av-sina-misstag-i-the-loop/501156/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1798027200000
     },
     {
       "title": "Stomatolskylten i Slussen är till salu",
@@ -2504,16 +2514,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797647719000
     },
     {
-      "title": "Förbjudna amoriner gömdes under golvet: Sällsynta takdelar från 1600-talet hittade i Genève trots religiöst förbud",
-      "description": "Under renoveringen av ett historiskt hus i Genèves gamla stadsdel har experter stött på två gamla takmålningar med mycket olika motiv från en tid då invånarna sov med händerna på täcket.",
-      "link": "https://varldenshistoria.se/kultur/konst/forbjudna-amoriner-gomdes-under-golvet-sallsynta-takdelar-fran-1600-talet-hittade-i-geneve-trots-religiost-forbud/",
-      "guid": "9abb4945-266a-45c0-a447-20f888617521",
-      "image": "https://static.bonniernews.se/ba/d1258e4c-609a-458f-9e7c-ccf74a91c955.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1797622200000
-    },
-    {
       "title": "Scientists reveal the hidden cost of losing weight too quickly",
       "description": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet compared with a more moderate diet. This loss could affect skeletal muscle and vital organs, potentially compromising strength and physical function.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
@@ -2612,16 +2612,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797568079000
-    },
-    {
-      "title": "Det tog honom 54 år att skriva sin doktorsavhandling: Nu avslöjar 76-åringens livsverk hemligheten bakom den grekiska stormakten",
-      "description": "En karriär inom den brittiska centrala förvaltningen och FN satte en historikers doktorandprojekt på paus. Men under covidpandemin återupptog han arbetet med sitt livsverk, som ger nya insikter om en av antikens stormakter.",
-      "link": "https://varldenshistoria.se/vetenskap/det-tog-honom-54-ar-att-skriva-sin-doktorsavhandling-nu-avslojar-76-aringens-livsverk-hemligheten-bakom-den-grekiska-stormakten/",
-      "guid": "1b840f9f-4d49-4be0-b105-c6e385094d74",
-      "image": "https://static.bonniernews.se/ba/3b6dd810-de19-432f-b41f-8e2843a582e2.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1797566400000
     },
     {
       "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
