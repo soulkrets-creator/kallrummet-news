@@ -1,8 +1,238 @@
 {
-  "updatedAt": "2026-12-26T17:05:36.083Z",
+  "updatedAt": "2026-12-26T21:12:09.284Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Robotnedslaget i Finland: Detta har hänt",
+      "description": "En förmodad rysk robot sköts ned över Finland dagen före jul. Två dagar senare misstänks finländskt luftrum ha kränkts av ett ryskt militärplan. Det här är vad vi vet om händelserna.",
+      "link": "https://www.expressen.se/nyheter/varlden/robotnedslaget-i-finland-detta-har-hant/",
+      "guid": "https://www.expressen.se/nyheter/varlden/robotnedslaget-i-finland-detta-har-hant/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798318143000
+    },
+    {
+      "title": "Polskt luftrum kränkt",
+      "description": "Rysk drönare, enligt Reuters",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=1f3607bc-37f2-478f-8cd7-2878bef5b213",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=1f3607bc-37f2-478f-8cd7-2878bef5b213",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798317674000
+    },
+    {
+      "title": "Quiz: Vad minns du av nyhetsåret i västerort 2026?",
+      "description": "Ett nytt, fräscht år är på ingång! Men innan vi tar oss an 2027 blickar vi bakåt. Vad minns du av nyhetsåret som gått? Rätt rad längst ner – tjuvkika inte!",
+      "link": "https://www.mitti.se/stockholm/vasterort/quiz-vad-minns-du-av-nyhetsaret-i-vasterort-2026/",
+      "guid": "1a24c99c-3ff0-48b8-89e5-63bc8f009685",
+      "image": "https://static.bonniernews.se/ba/412fb5e8-4aef-4ba9-8cb5-b44fd9cd53dd.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1798316628000
+    },
+    {
+      "title": "Så kan ”Godzilla”-El Niño bli en vändpunkt i USA",
+      "description": "Årets ”Godzilla”-El Niño kan bli en vändpunkt i USA. När väderfenomenet slår mot landets västkust kan folk ändra uppfattning om klimatförändringarna, enligt forskare. – Det ligger i luften nu, säger miljöekonomen Tamma Carleton till The Guardian.",
+      "link": "https://www.expressen.se/nyheter/varlden/sa-kan-godzilla-el-nino-bli-en-vandpunkt-i-usa/",
+      "guid": "https://www.expressen.se/nyheter/varlden/sa-kan-godzilla-el-nino-bli-en-vandpunkt-i-usa/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798315839000
+    },
+    {
+      "title": "Dallas Stars gav klarhet i Rantanens skada: har fraktur i fingret",
+      "description": "Ishockeyspelaren Mikko Rantanen har genomgått en operation och kommer inte att stå på isen under de kommande veckorna.",
+      "link": "https://yle.fi/a/7-10111039?origin=rss",
+      "guid": "https://yle.fi/a/7-10111039",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798315209000
+    },
+    {
+      "title": "Polska armén: rysk drönare kränkte Polens luftrum",
+      "description": "Polska armén uppger på X att ett ryskt obemannat luftfartyg har kränkt Polens luftrum på lördagskvällen.",
+      "link": "https://yle.fi/a/7-10111040?origin=rss",
+      "guid": "https://yle.fi/a/7-10111040",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798314352000
+    },
+    {
+      "title": "Genombrott: Ny teknik kan bli Nasas största framgång på flera årtionden",
+      "description": "Tekniken har aldrig tidigare testats i rymden i denna skala. Den kan både reducera restiderna mellan planeterna drastisk – och rädda oss här på jorden från överhängande fara.",
+      "link": "https://illvet.se/universum/genombrott-ny-teknik-kan-bli-nasas-storsta-framgang-pa-flera-artionden",
+      "guid": "https://illvet.se/universum/genombrott-ny-teknik-kan-bli-nasas-storsta-framgang-pa-flera-artionden",
+      "image": "",
+      "source": "Illustrerad Vetenskap",
+      "sourceKey": "https://illvet.se/feed/rss",
+      "timestamp": 1798313417000
+    },
+    {
+      "title": "Brutala offentliga avrättningar var vardagsmat under medeltiden – men var folk tvungna att bevittna dem?",
+      "description": "Människorna under medeltiden njöt med glädje av offentliga avrättningar. Så lyder den allmänna uppfattningen. Men den stämmer inte, säger Gordon McKelvie, medeltidshistoriker vid universitetet i Winchester.",
+      "link": "https://varldenshistoria.se/samhalle/medeltiden/brutala-offentliga-avrattningar-var-vardagsmat-under-medeltiden-men-var-folk-tvungna-att-bevittna-dem/",
+      "guid": "e17c4429-fa13-453d-882f-43db555dd8ed",
+      "image": "https://static.bonniernews.se/ba/200ecfee-89e7-47a5-b432-d54a06d1d476.jpeg?width=600",
+      "source": "Världens Historia",
+      "sourceKey": "https://varldenshistoria.se/feed/rss",
+      "timestamp": 1798313400000
+    },
+    {
+      "title": "Vilma Anderssons lider inte av psykisk störning",
+      "description": "Vilma Andersson, 27, lider inte av en allvarlig psykisk störning i lagens mening. Det slår även den andra rättspsykiatriska undersökningen av mördaren fast, enligt uppgifter till Expressen. Han kommer därmed dömas till fängelse.",
+      "link": "https://www.expressen.se/nyheter/sverige/vilma-anderssons-lider--inte-av-psykisk-storning/",
+      "guid": "https://www.expressen.se/nyheter/sverige/vilma-anderssons-lider--inte-av-psykisk-storning/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798312197000
+    },
+    {
+      "title": "Övningskörning slutade i busskrock – 20-tal drabbade",
+      "description": "Kolliderade med buss – 20-tal drabbade",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=723506ef-e599-4623-946a-12b3d7202284",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=723506ef-e599-4623-946a-12b3d7202284",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798311548000
+    },
+    {
+      "title": "Håkan, 84, blev nersprungen av vildsvin: ”Öga mot öga”",
+      "description": "Håkan Skånman, 84, blev nersprungen av ett vildsvin i svampskogen. När han låg på rygg tittade djuret honom rätt i ögonen. – I försvar bankade jag grisen med svampkorgen och sen spelade jag död, säger han.",
+      "link": "https://www.expressen.se/nyheter/sverige/hakan-84-blev-nersprungen-av-vildsvin-oga-mot-oga/",
+      "guid": "https://www.expressen.se/nyheter/sverige/hakan-84-blev-nersprungen-av-vildsvin-oga-mot-oga/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798309776000
+    },
+    {
+      "title": "Brand i bilverkstad i Helsingborg",
+      "description": "Brand i bilverkstad – trafiken dirigeras om",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=030ccef5-5e13-40d0-a69c-e839c3dcb046",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=030ccef5-5e13-40d0-a69c-e839c3dcb046",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798309238000
+    },
+    {
+      "title": "Vändningen: Eva, 64, har skickat julkort till fel person – i 12 år",
+      "description": "Familjen Windrot brukar skicka ett traditionsenligt julkort till en barndomsvän. Men kortet har i stället hamnat hos en förvirrad främling år efter år. – Det är jätteroligt, det är helt otroligt roligt alltihop, säger Eva Windrot.",
+      "link": "https://www.expressen.se/nyheter/sverige/vandningen-eva-64-har-skickat-julkort-till-fel-person-i-12-ar/",
+      "guid": "https://www.expressen.se/nyheter/sverige/vandningen-eva-64-har-skickat-julkort-till-fel-person-i-12-ar/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798308029000
+    },
+    {
+      "title": "Beskedet: Då tar mörkret i t-banan slut",
+      "description": "Den 21 december var det vintersolstånd - nu är ljuset på väg tillbaka. I Bagarmossen har man dock börjat tvivla på när det länge förmörkade konstverket längs med stationens väggar ska kasta ljus över tillvaron igen.",
+      "link": "https://www.mitti.se/stockholm/hammarby-skarpnack/beskedet-da-tar-morkret-i-t-banan-slut/",
+      "guid": "83601e13-7b9c-4afb-a812-c12d2653bcd2",
+      "image": "https://static.bonniernews.se/ba/caf2f923-34b8-46c0-a78c-677ce2644896.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1798308000000
+    },
+    {
+      "title": "15-årig flicka kämpade för att överleva hungersnöden: 20 000 nederländare svalt ihjäl",
+      "description": "Vintern 1944–45 blev den sista under andra världskriget – och den värsta för nederländarna. Tiotusentals människor dog av svält, och ännu fler var nära döden. Bland dem fanns en ung flicka som kom att bli en av efterkrigstidens största Hollywoodstjärnor.",
+      "link": "https://varldenshistoria.se/krig/andra-varldskriget/15-arig-pige-kampede-for-at-overleve-hungersnod-20-000-hollandere-sultede-ihjel/",
+      "guid": "60f6af4d-b404-5338-9914-0c15675c8107",
+      "image": "https://static.bonniernews.se/ba/7259204b-e333-5eea-82a0-801c361339d1.jpeg?width=600",
+      "source": "Världens Historia",
+      "sourceKey": "https://varldenshistoria.se/feed/rss",
+      "timestamp": 1798308000000
+    },
+    {
+      "title": "Udda nyårstipset: ”Servera kaviar på handen”",
+      "description": "Stjärnkocken Henric Herbertsson brinner för smaker. Här är hans bästa tips för ett lyxigt nyår utan för mycket krångel.",
+      "link": "https://alltommat.expressen.se/artiklar/udda-nyarstipset-servera-kaviar-pa-handen/",
+      "guid": "https://alltommat.expressen.se/artiklar/udda-nyarstipset-servera-kaviar-pa-handen/",
+      "image": "",
+      "source": "Allt om Mat",
+      "sourceKey": "https://feeds.expressen.se/alltommat/",
+      "timestamp": 1798308000000
+    },
+    {
+      "title": "Så här kan Europa peka ut Ryssland utan att trappa upp",
+      "description": "Kryssningsroboten som kom in i Finland var knappast en olycka, tror Hanna Smith. Hon säger att Europa måste kunna peka ut Ryssland.",
+      "link": "https://yle.fi/a/7-10111038?origin=rss",
+      "guid": "https://yle.fi/a/7-10111038",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798307938000
+    },
+    {
+      "title": "Svenska tennisskandalen: Game, set – fängelse",
+      "description": "Det blev åklagaren som slog in matchbollen. En entreprenör inom tennis och hans konsult döms nu till ett års fängelse var av Malmö tingsrätt. Svaneholm Open i Skurup 2019 var en typ av startskott för Mårten Hedlunds satsningar på tennis för ex-proffs. Det var ett namnkunnigt gäng som spelade där – åtta tennislegendarer fördelade på […]",
+      "link": "https://www.dagensps.se/foretag/svenska-tennisskandalen-game-set-fangelse/",
+      "guid": "https://www.dagensps.se/?p=1705743",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/sdli9co4otnkts-nh-300x300.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798307663000
+    },
+    {
+      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+      "description": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1798307274000
+    },
+    {
+      "title": "Hemvändare festar loss: ”Älskar dig”",
+      "description": "Svaren om gamla ragg • ”Då blir det en pissig kväll”",
+      "link": "https://www.expressen.se/tv/seenthis/hemslap-eller-stelt-festkvall-pa-hemmaplan",
+      "guid": "https://www.expressen.se/tv/seenthis/hemslap-eller-stelt-festkvall-pa-hemmaplan",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798307134000
+    },
+    {
+      "title": "Vasa Sport sopade mattan med tabellettan – vann med 5–1 på hemmaplan",
+      "description": "Sport har inkasserat full pott mot Raumolaget Lukko den här säsongen. Sport har vunnit två av två möjliga duster.",
+      "link": "https://yle.fi/a/7-10111033?origin=rss",
+      "guid": "https://yle.fi/a/7-10111033",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798306595000
+    },
+    {
+      "title": "Grushögar blockerar flygplats",
+      "description": "Stoppas av grushögar och eld",
+      "link": "https://www.expressen.se/tv/nyheter/varlden/blockerar-vagen-till-flygplatsen",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/blockerar-vagen-till-flygplatsen",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798305696000
+    },
+    {
+      "title": "Inbrott i bostad på Lidingö",
+      "description": "Inbrottstjuvar lyckades fly",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=29cddcf0-b60c-4b1e-a13a-82c3b94836d6",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=29cddcf0-b60c-4b1e-a13a-82c3b94836d6",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798305005000
+    },
     {
       "title": "Ida Opas skrev en av världens bästa kandidatavhandlingar: ”Jag visste ganska lite om ämnet när jag började”",
       "description": "Ida Opas från Helsingfors universitet har vunnit sin kategori i den internationella tävlingen Global Undergraduate Awards.",
@@ -32,16 +262,6 @@
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
       "timestamp": 1798301959000
-    },
-    {
-      "title": "Grushögar blockerar flygplats",
-      "description": "Stoppas av grushögar och eld",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/blockerar-vagen-till-flygplatsen",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/blockerar-vagen-till-flygplatsen",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798301783000
     },
     {
       "title": "Rimmade du på julklapparna i år?",
@@ -244,6 +464,16 @@
       "timestamp": 1798293420000
     },
     {
+      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+      "description": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1798293293000
+    },
+    {
       "title": "Kims drag: Har slutat skicka vapen till Putin",
       "description": "2025 kom över 111 leveranser – i år har bara fem kommit. Nordkoreas vapenleveranser till Ryssland har i princip helt upphört. – Detta är en betydande minskning jämfört med tidigare år, säger försvarsexperten Alessio Armenzoni till Bloomberg .",
       "link": "https://www.expressen.se/nyheter/varlden/kims-drag-har-slutat-skicka-vapen-till-putin/",
@@ -272,26 +502,6 @@
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
       "timestamp": 1798292112000
-    },
-    {
-      "title": "Zelenskyj: 3 000 lägenhetshus strömlösa",
-      "description": "Massiv robotattack mot Kiev",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=3f687662-9231-4c59-841f-169b678a3d47",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3f687662-9231-4c59-841f-169b678a3d47",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798291580000
-    },
-    {
-      "title": "Försvunnen kvinna i Göteborg",
-      "description": "Polisens uppmaning",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=846e24e6-0135-47f6-930a-580cc4195d40",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=846e24e6-0135-47f6-930a-580cc4195d40",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798291383000
     },
     {
       "title": "Ny studie: På väg till chefsjobbet redan som barn",
@@ -364,16 +574,6 @@
       "timestamp": 1798287720000
     },
     {
-      "title": "Oroande synen vid kusten",
-      "description": "USA:s flotta kvar i vattnen",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/har-syns-usas-militarfartyg-bara-en-mil-fran-kuba",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/har-syns-usas-militarfartyg-bara-en-mil-fran-kuba",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798287587000
-    },
-    {
       "title": "Ryske längdåkaren Denis Spitsov har förlorat sin neutrala status",
       "description": "Det ryska skidförbundet kräver en förklaring av Fis efter att ännu en rysk åkare drabbas av samma beslut.",
       "link": "https://yle.fi/a/7-10111032?origin=rss",
@@ -404,26 +604,6 @@
       "timestamp": 1798286400000
     },
     {
-      "title": "Här jagar polisen välfärdsfuskarna",
-      "description": "På Arlanda pågår jakten på välfärdsfuskarna – de sjukskrivna som inte är sjuka, garantipensionärerna som bara bor i Sverige på papperet och de som går på a-kassa fastän de jobbar utomlands. – Det är mycket mer utbrett än man kan föreställa sig, säger Arlandas kommunpolis Fredrik Wernerson.",
-      "link": "https://www.expressen.se/nyheter/krim/har-jagar-polisen-valfardsfuskarna/",
-      "guid": "https://www.expressen.se/nyheter/krim/har-jagar-polisen-valfardsfuskarna/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798285977000
-    },
-    {
-      "title": "Se arvtagerskans stil – Kimponerar på pappa",
-      "description": "Diktatorns dotter intog backen i skinnrock",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/har-njuter-diktatorn-av-dotterns-skidakande",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/har-njuter-diktatorn-av-dotterns-skidakande",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798285818000
-    },
-    {
       "title": "13 träd ryker för 150 hyresrätter",
       "description": "Dags att tycka till om nytt förtätningsprojekt i Huvudsta.",
       "link": "https://www.mitti.se/stockholm/solna/13-trad-ryker-for-150-hyresratter/",
@@ -432,16 +612,6 @@
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1798285320000
-    },
-    {
-      "title": "Lurviga hälsningar från hovets jultomte Rio",
-      "description": "I går höll kungen sitt sedvanliga jultal. Nu passar en lurvig kunglighet på att önska god fortsättning.",
-      "link": "https://www.expressen.se/nyheter/kungligt/lurviga-halsningar-fran-hovets-jultomte/",
-      "guid": "https://www.expressen.se/nyheter/kungligt/lurviga-halsningar-fran-hovets-jultomte/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798285300000
     },
     {
       "title": "Ostron med krispig topping",
@@ -484,26 +654,6 @@
       "timestamp": 1798283536000
     },
     {
-      "title": "Två extra arbetsdagar lyfter BNP 2027 – men inte din lön",
-      "description": "Första maj och juldagen hamnar på en lördag 2027. Året får 256 arbetsdagar, två fler än 2026, och räknat per arbetsdag blir en snittlön 16 kronor mindre värd. Utöver alla söndagar har Sverige 13 namngivna helgdagar enligt lagen om allmänna helgdagar. Fyra av dem ligger alltid på en lördag eller söndag: Påskdagen, pingstdagen, midsommardagen och […]",
-      "link": "https://www.dagensps.se/privatekonomi/tva-extra-arbetsdagar-lyfter-bnp-2027-men-inte-din-lon/",
-      "guid": "https://www.dagensps.se/?p=1705677",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/foto-ruud-vidartt-7a163b5a.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798283411000
-    },
-    {
-      "title": "Ex-pastor tog kontroll över flicka – döms för 30 våldtäkter mot barn",
-      "description": "”Följ mig jag är en ledare från Gud”, skrev den tidigare pingstpastorn till en LVU-placerad tonårsflicka. Och hon följde honom. De förlovade sig, han tog kontroll över hela hennes hennes liv – och gjorde henne gravid. Nu döms han till sex års fängelse för 30 fall av våldtäkt mot barn.",
-      "link": "https://www.expressen.se/nyheter/sverige/ex-pastor-tog-kontroll--over-flicka-doms-for--30-valdtakter-mot-barn/",
-      "guid": "https://www.expressen.se/nyheter/sverige/ex-pastor-tog-kontroll--over-flicka-doms-for--30-valdtakter-mot-barn/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798282873000
-    },
-    {
       "title": "Två miljoner BMW-bilar återkallas",
       "description": "Startmotorn kan börja brinna BMW har bestämt sig för att återkalla två miljoner bilar världen över på grund av defekta startmotorer som kan börja brinna. I värsta fall kan branden uppstå även när bilen är parkerad. Problemet beror tydligen på slitage i startreläet. I Tyskland hotas ägare som inte åtgärdar felet med körförbud efter den 15 januari. Enligt BMW är det dock mycket ovanligt med bränder, och inga personskador har rapporterats. För att se om ens bil kan börja brinna ska man kolla sitt chassinummer på BMW:s svenska hemsida, och om ens bil är berörd åtgärdas felet kostnadsfritt på en auktoriserad verkstad. Läs vidare och kommentera: https://feber.se/bil/tva-miljoner-bmw-bilar-aterkallas/501190/ Läs mer om återkallelse , BMW startmotor , brandrisk , EU , besiktning",
       "link": "https://feber.se/bil/tva-miljoner-bmw-bilar-aterkallas/501190/?utm_source=rss&utm_medium=feed",
@@ -544,16 +694,6 @@
       "timestamp": 1798281180000
     },
     {
-      "title": "Finska gränsbevakningen har inlett utredning – misstänkt intrång",
-      "description": "Ryskt plan kränkte luftrum",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=0f3dbea5-fa42-42b8-8e30-8b14fcf6fb7d",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=0f3dbea5-fa42-42b8-8e30-8b14fcf6fb7d",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798280693000
-    },
-    {
       "title": "Digital Foundry besöker Embracers arkiv",
       "description": "Mycket spelhistoria på en gång Här har vi ett klipp där Digital Foundry besöker Embracer Games Archive utanför Karlstad, som är en av världens mest omfattande spelsamlingar. Med över 90.000 titlar och unik hårdvara fungerar arkivet som ett levande bibliotek för både forskning och spelutveckling. Läs vidare och kommentera: https://feber.se/spel/digital-foundry-besoker-embracers-arkiv/501194/ Läs mer om Digital Foundry , Embracer Games Archive , spelhistoria , Embracer , spelarkiv , Karlstad",
       "link": "https://feber.se/spel/digital-foundry-besoker-embracers-arkiv/501194/?utm_source=rss&utm_medium=feed",
@@ -564,16 +704,6 @@
       "timestamp": 1798279200000
     },
     {
-      "title": "Därför måste du jobba mer nästa år",
-      "description": "Nästa år är inte optimalt för den som älskar långhelger och ledighet. Flera av helgdagarna har nämligen hamnat på en lördag eller söndag. Men stå ut, 2028 blir desto bättre.",
-      "link": "https://www.expressen.se/ekonomi/privatekonomi/darfor-maste-du-jobba-mer-nasta-ar/",
-      "guid": "https://www.expressen.se/ekonomi/privatekonomi/darfor-maste-du-jobba-mer-nasta-ar/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798279086000
-    },
-    {
       "title": "Turebergs FK vann SM-pokalen – i överlägsen stil",
       "description": "Efter ett friidrottsår fyllt av framgångar står det klart att Turebergs FK vinner SM-pokalen 2026, och man gör det med massiv marginal.",
       "link": "https://www.mitti.se/stockholm/sollentuna/turebergs-fk-vann-sm-pokalen-i-overlagsen-stil/",
@@ -582,16 +712,6 @@
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1798277520000
-    },
-    {
-      "title": "Då återvänder dödsdömde Sheikh Hasina till Bangladesh",
-      "description": "Bangladeshs dödsdömde tidigare ledare Sheikh Hasina återvänder till landet på måndag, enligt ett uttalande från hennes parti.",
-      "link": "https://www.expressen.se/nyheter/varlden/da-atervander-dodsdomde-sheikh-hasina-till-bangladesh-/",
-      "guid": "https://www.expressen.se/nyheter/varlden/da-atervander-dodsdomde-sheikh-hasina-till-bangladesh-/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798277178000
     },
     {
       "title": "Föd fyra barn och gift dig svenskt – så försökte man rädda Svenskfinland",
@@ -704,6 +824,16 @@
       "timestamp": 1798266614000
     },
     {
+      "title": "Arctic sea ice is hiding far more life than scientists expected",
+      "description": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding ground, and nursery, revealing its previously underestimated importance to ocean life.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1798266557000
+    },
+    {
       "title": "Regnigt och dimmigt på vägarna när julfirarna kör hemåt",
       "description": "Väglaget är inte det bästa i dag eller i morgon när returtrafiken efter julfirandet är som livligast.",
       "link": "https://yle.fi/a/7-10111026?origin=rss",
@@ -754,26 +884,6 @@
       "timestamp": 1798263667000
     },
     {
-      "title": "Ryssland anföll genast efter att vapenvilan upphört",
-      "description": "En timme efter att vapenvilan mellan Ryssland och Ukraina upphört skedde en rysk robotattack mot Kyjiv.",
-      "link": "https://yle.fi/a/7-10111025?origin=rss",
-      "guid": "https://yle.fi/a/7-10111025",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798262825000
-    },
-    {
-      "title": "Bevare oss från överpresterare, ogina svärmödrar och nissebus",
-      "description": "Julen är härlig, men också ganska påfrestande. Relationspoddens publik avreagerar sig.",
-      "link": "https://yle.fi/a/7-10110588?origin=rss",
-      "guid": "https://yle.fi/a/7-10110588",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798262701000
-    },
-    {
       "title": "För första gången på 88 år: Djupt inne i bergen har forskare upptäckt något ingen har sett tidigare",
       "description": "Den har funnits i 100 000 år utan att vi har vetat om det.",
       "link": "https://illvet.se/naturen/for-forsta-gangen-pa-88-ar-djupt-inne-i-bergen-har-forskare-upptackt-nagot-ingen-har-sett-tidigare",
@@ -782,6 +892,16 @@
       "source": "Illustrerad Vetenskap",
       "sourceKey": "https://illvet.se/feed/rss",
       "timestamp": 1798261237000
+    },
+    {
+      "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+      "description": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named Tomlinsoniella pedicellata.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1798259316000
     },
     {
       "title": "Vilken är er julfilmsfavorit?",
@@ -794,16 +914,6 @@
       "timestamp": 1798233600000
     },
     {
-      "title": "Ryskt transportflygplan misstänks ha kränkt finskt luftrum i Finska viken",
-      "description": "Kränkningen misstänks ha skett på fredagskvällen. Hornetflygningar i Åbo- och Tammerforsområdet hade samband med kränkningen.",
-      "link": "https://yle.fi/a/7-10111024?origin=rss",
-      "guid": "https://yle.fi/a/7-10111024",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798230550000
-    },
-    {
       "title": "Ny studie: Speciell neandertalargen skyddar oss mot schizofreni",
       "description": "Våra förfäder fick barn med neandertalare för tiotusentals år sedan. Nu har forskare hittat ett genetiskt arv som kan ha en oväntad fördel.",
       "link": "https://varldenshistoria.se/stenalder/ny-studie-speciell-neandertalargen-skyddar-oss-mot-schizofreni/",
@@ -812,16 +922,6 @@
       "source": "Världens Historia",
       "sourceKey": "https://varldenshistoria.se/feed/rss",
       "timestamp": 1798227000000
-    },
-    {
-      "title": "17-åriga talanger får stor roll i Finlands trupp i junior-VM i Kanada: ”Vi siktar på att bli världsmästare”",
-      "description": "Finland går in i U20-VM utan stora förväntningar på sig. Landslagstränaren Ville Mäntymaa ser ett lag med sammanhållning, motivation och vilja att överraska.",
-      "link": "https://yle.fi/a/7-10110573?origin=rss",
-      "guid": "https://yle.fi/a/7-10110573",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798221532000
     },
     {
       "title": "Kolla in knasiga djur på Disney+",
@@ -1072,16 +1172,6 @@
       "source": "Världens Historia",
       "sourceKey": "https://varldenshistoria.se/feed/rss",
       "timestamp": 1798171200000
-    },
-    {
-      "title": "A common dietary fat may be fueling chronic itching",
-      "description": "A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itching in mice.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1798169246000
     },
     {
       "title": "Renytterfilé med enbärssmör",
@@ -1644,16 +1734,6 @@
       "timestamp": 1798038290000
     },
     {
-      "title": "Förvånande fynd: En viss sak kan göra barn gladare än att få julklappar",
-      "description": "Om man vill göra ett barn lyckligt på julafton är ett stort paket under granen förmodligen ett bra bud. Men enligt forskare finns det något ännu bättre.",
-      "link": "https://illvet.se/manniskan/forvanande-fynd-en-viss-sak-kan-gora-barn-gladare-an-att-fa-julklappar",
-      "guid": "https://illvet.se/manniskan/forvanande-fynd-en-viss-sak-kan-gora-barn-gladare-an-att-fa-julklappar",
-      "image": "",
-      "source": "Illustrerad Vetenskap",
-      "sourceKey": "https://illvet.se/feed/rss",
-      "timestamp": 1798038020000
-    },
-    {
       "title": "One-of-a-Kind Riverfront Watchtower Retreat",
       "description": "",
       "link": "https://uncrate.com/one-of-a-kind-riverfront-watchtower-retreat/",
@@ -1832,56 +1912,6 @@
       "source": "Hammarby Fotboll",
       "sourceKey": "https://www.hammarbyfotboll.se/feed/herrarrss.xml",
       "timestamp": 1798021806000
-    },
-    {
-      "title": "Torghandeln är livsnerven i Skärholmen!",
-      "description": "",
-      "link": "https://www.mitti.se/asikter/torghandeln-ar-livsnerven-i-skarholmen/",
-      "guid": "f02f532f-10f9-46e4-8ce8-9d4c33cfa360",
-      "image": "",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1798021440000
-    },
-    {
-      "title": "Jens app ska hjälpa dig att undvika p-böter",
-      "description": "Har du svårt att veta vad som gäller för datumparkering? Nu finns hjälpen nära till hands. Med en nylanserad app ska Lidingöborna kunna slippa p-böter.",
-      "link": "https://www.mitti.se/stockholm/lidingo/jens-app-ska-hjalpa-dig-att-undvika-p-boter/",
-      "guid": "8fd9e17b-3898-4a66-bed2-1f93801197db",
-      "image": "https://static.bonniernews.se/ba/dbb86dba-dfc7-487c-803b-17907d743956.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1798021440000
-    },
-    {
-      "title": "Julvila för Almgren?: ”Nej, nej, nej, herregud”",
-      "description": "Löparstjärnan Andreas Almgren har ett galet starkt år bakom sig. Men tro inte att han ligger på latsidan i julhelgen för det.",
-      "link": "https://www.mitti.se/stockholm/sollentuna/julvila-for-almgren-nej-nej-nej-herregud/",
-      "guid": "740da239-20b1-4cca-ac7a-0b73d883a6d2",
-      "image": "https://static.bonniernews.se/ba/5043cbda-ddd9-4c11-9143-05e3a5121532.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1798020000000
-    },
-    {
-      "title": "Vem lyfter vi när vi själva har makten?",
-      "description": "",
-      "link": "https://www.mitti.se/asikter/vem-lyfter-vi-nar-vi-sjalva-har-makten/",
-      "guid": "c64d72c7-b73a-4bf1-8701-66b28564f38e",
-      "image": "",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1798015140000
-    },
-    {
-      "title": "Här kan du fira jul tillsammans med andra",
-      "description": "För många förknippas julen med gemenskap och mys med de närmaste. Men för den som har det knapert, saknar ett socialt nätverk eller bara vill hjälpa till finns flera gemensamma julfiranden i Stockholm.",
-      "link": "https://www.mitti.se/stockholm/lanet/har-kan-du-fira-jul-tillsammans-med-andra/",
-      "guid": "97518618-129c-4c23-a71c-c9e615a9eed9",
-      "image": "https://static.bonniernews.se/ba/a7f9ef2a-c304-444e-8028-82cbc9758ac3.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1798012800000
     },
     {
       "title": "Ugnsbakad pepparkaksgröt med äpple",
@@ -2534,26 +2564,6 @@
       "timestamp": 1797678197000
     },
     {
-      "title": "Romerskt byggfusk kostade tusentals människor livet",
-      "description": "År 27 e Kr hade 50 000 romare samlats för att bevittna gladiatorstrider i staden Fidenae. Plötsligt började amfiteatern ge vika under dem – och nu var det den skrikande publiken som fick lida för en mans girighet under historiens värsta stadionkatastrof.",
-      "link": "https://varldenshistoria.se/civilisationer/romarriket/romerskt-byggfusk-kostade-tusentals-manniskor-livet/",
-      "guid": "bee28519-d256-54ce-98a6-61069d0748aa",
-      "image": "https://static.bonniernews.se/ba/b5d5d187-2ccb-508b-a798-0de9880ffbb7.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1797678000000
-    },
-    {
-      "title": "Var bad vikingarna till Oden och Tor?",
-      "description": "Vikingarnas tempel har i hundratals år varit som uppslukade av jorden. Men sensationella arkeologiska fynd avslöjar var nordborna dyrkade sina gudar.",
-      "link": "https://varldenshistoria.se/civilisationer/vikingar/var-bad-vikingarna-till-oden-och-tor/",
-      "guid": "29ed105b-2c4a-4e6a-89a6-f28be9b30438",
-      "image": "https://static.bonniernews.se/ba/d609be73-1eaf-4066-b7e5-d3aa93d5f785.png?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1797667200000
-    },
-    {
       "title": "Honeybee semen contains a secret weapon against a deadly parasite",
       "description": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
@@ -2562,16 +2572,6 @@
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797653500000
-    },
-    {
-      "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
-      "description": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1797647719000
     },
     {
       "title": "Scientists reveal the hidden cost of losing weight too quickly",
@@ -2684,26 +2684,6 @@
       "timestamp": 1797562457000
     },
     {
-      "title": "Krustader med parmesankräm och soltorkad tomat",
-      "description": "Parmesankrämen kan förberedas men krustaderna ska läggas ihop nära servering.",
-      "link": "https://alltommat.expressen.se/recept/krustader-med-parmesankram-och-soltorkad-tomat/",
-      "guid": "https://alltommat.expressen.se/recept/krustader-med-parmesankram-och-soltorkad-tomat/",
-      "image": "",
-      "source": "Allt om Mat",
-      "sourceKey": "https://feeds.expressen.se/alltommat/",
-      "timestamp": 1797518783000
-    },
-    {
-      "title": "Fluctuating blood pressure may be more dangerous than previously thought",
-      "description": "Scientists have linked fluctuating blood pressure to a higher risk of stroke and death, even after accounting for average blood pressure levels. People with type 2 diabetes and large blood pressure fluctuations faced nearly three times the risk of death compared with those with normal blood sugar and low variability.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1797512849000
-    },
-    {
       "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
       "description": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
@@ -2792,16 +2772,6 @@
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797421265000
-    },
-    {
-      "title": "The secret to a longer life may involve less protein, not fewer calories",
-      "description": "Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response involving the brain, hormones, metabolism, and even food preferences. Central to this process is a hormone called FGF21, which signals the brain when protein is scarce and helps orchestrate changes throughout the body.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1797417732000
     },
     {
       "title": "Nu kommer Matchprogrammets årskrönika – så fixar du den före jul",
