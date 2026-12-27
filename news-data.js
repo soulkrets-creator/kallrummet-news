@@ -1,8 +1,128 @@
 window.KALLRUMMET_NEWS_CACHE = {
-  "updatedAt": "2026-12-26T21:12:09.284Z",
+  "updatedAt": "2026-12-27T03:19:12.480Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Kubas svar: Vi är redo",
+      "description": "Efter hoten från USA: ”Kommer inte bli kapitulation”",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=c881d38c-5480-4959-92bc-0f93fa6933d5",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=c881d38c-5480-4959-92bc-0f93fa6933d5",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798340460000
+    },
+    {
+      "title": "Splittringen i partiet: ”Populistiskt uppror”",
+      "description": "Kampen om presidentvalet 2028 har börjat. Men Republikanerna är splittrade om vilken väg man ska gå. – Det pågår ett populistiskt uppror, säger strategen Brendan Steinhauser till NYT.",
+      "link": "https://www.expressen.se/nyheter/varlden/splittringen-i-partiet-populistiskt-uppror/",
+      "guid": "https://www.expressen.se/nyheter/varlden/splittringen-i-partiet-populistiskt-uppror/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798338999000
+    },
+    {
+      "title": "USA beslagtar diesel",
+      "description": "Nya draget mot Kuba",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=60a048a4-d5ab-4251-ab4b-6642cc4d83ff",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=60a048a4-d5ab-4251-ab4b-6642cc4d83ff",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798332461000
+    },
+    {
+      "title": "Mördades för 56 år sedan – nu har en man gripits",
+      "description": "1970 försvann 15-åriga Marilee Burt i Colorado på väg hem från skolan. Nu har en 75-årig man gripits – misstänkt för att ha mördat henne, skriver CNN .",
+      "link": "https://www.expressen.se/nyheter/varlden/mordades-for-56-ar-sedan-nu-har-en-man-gripits/",
+      "guid": "https://www.expressen.se/nyheter/varlden/mordades-for-56-ar-sedan-nu-har-en-man-gripits/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798331024000
+    },
+    {
+      "title": "Våldsam högerprotest i Israel: ”Stöd av terrorister”",
+      "description": "Benjamin Netanyahu pressar Israels nya regering med en ny högerprotest i centrala Tel Aviv. Polisen sköt chockgranater och med vattenkanon mot maskerade demonstranter, som kastade flaskor och bengaler. – Regeringen tar stöd av arabiska terrorister, säger Leah Punak som kommit från Västbanken för att protestera.",
+      "link": "https://www.expressen.se/nyheter/varlden/valdsam-hogerprotest-i-israel-stod-av-terrorister/",
+      "guid": "https://www.expressen.se/nyheter/varlden/valdsam-hogerprotest-i-israel-stod-av-terrorister/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798330217000
+    },
+    {
+      "title": "Firande går snett – gata exploderar",
+      "description": "Dramatiska scener i Mexiko",
+      "link": "https://www.expressen.se/tv/nyheter/varlden/firandet-gar-snett-hela-gatan-i-exploderar",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/firandet-gar-snett-hela-gatan-i-exploderar",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798323712000
+    },
+    {
+      "title": "Norska underrättelsechefen varnar för ”farligare” Ryssland",
+      "description": "Ryssland blir farligare. Det säger den norska underrättelsechefen Lars S. Lervik till NRK: – Ett pressat Ryssland är mer benäget att använda olika metoder för att skapa splittring.",
+      "link": "https://www.expressen.se/nyheter/varlden/norska-underrattelsechefen--varnar-for-farligare-ryssland/",
+      "guid": "https://www.expressen.se/nyheter/varlden/norska-underrattelsechefen--varnar-for-farligare-ryssland/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798322061000
+    },
+    {
+      "title": "Pentagon pressas av Irankriget och Hegseths rekryteringsboom",
+      "description": "Efter försvarsminister Pete Hegseths rekryteringsboom: Nu kan Pentagon få svårt att betala den växande personalstyrkan, rapporterar Washington Post. En orsak är att Irankriget slukar pengar.",
+      "link": "https://www.expressen.se/nyheter/varlden/pentagon-pressas-av-irankriget--och-hegseths-rekryteringsboom/",
+      "guid": "https://www.expressen.se/nyheter/varlden/pentagon-pressas-av-irankriget--och-hegseths-rekryteringsboom/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798321951000
+    },
+    {
+      "title": "Varnar republikanerna: Dumpa Trump",
+      "description": "För att republikanernas nästa presidentkandidat ska ha en chans att vinna krävs en sak: Att Trump får dissen. Det förutspår Maga-avhopparen Marjorie Taylor Greene i en poddintervju. – Han har varit ett totalt misslyckande, säger hon.",
+      "link": "https://www.expressen.se/nyheter/varlden/varnar-republikanerna-dumpa-trump/",
+      "guid": "https://www.expressen.se/nyheter/varlden/varnar-republikanerna-dumpa-trump/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798321769000
+    },
+    {
+      "title": "Svenska Jessica, 49, kan bli första kvinnan på månen",
+      "description": "Snart ska det avgöras vilka astronauter som får följa med på nästa bemannade månuppdrag. En av kandidaterna är svenska Jessica Meir, 49. – Det är verkligen en fantastisk plats att vara på, säger hon.",
+      "link": "https://www.expressen.se/nyheter/sverige/svenska-jessica-49-kan-bli-forsta-kvinnan-pa-manen/",
+      "guid": "https://www.expressen.se/nyheter/sverige/svenska-jessica-49-kan-bli-forsta-kvinnan-pa-manen/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798320291000
+    },
+    {
+      "title": "USA flyttar militärflyg nära Kuba",
+      "description": "USA:s drag – närmar sig Kuba",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=86a95d8b-40c0-4897-a375-dec920e23b0c",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=86a95d8b-40c0-4897-a375-dec920e23b0c",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798319640000
+    },
+    {
+      "title": "Hizbollah-ledare dödad i Libanon",
+      "description": "Israelisk attack: ”Omedelbart hot”",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=820a94bf-a550-4966-a7c3-f1b6b8085c52",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=820a94bf-a550-4966-a7c3-f1b6b8085c52",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798319605000
+    },
     {
       "title": "Robotnedslaget i Finland: Detta har hänt",
       "description": "En förmodad rysk robot sköts ned över Finland dagen före jul. Två dagar senare misstänks finländskt luftrum ha kränkts av ett ryskt militärplan. Det här är vad vi vet om händelserna.",
@@ -22,6 +142,16 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
       "timestamp": 1798317674000
+    },
+    {
+      "title": "Ny tarmupptäckt förvånar: Nu går forskare ut med en uppmaning till dig som vill förbättra din tarmhälsa och säkra så många friska levnadsår som möjligt",
+      "description": "En grupp kaliforniska forskare trodde att de skulle hitta sjuka och dåliga bakterier i tarmarna hos 100-åringarna, men hittade något helt annat. Nu delar tarmforskaren Amir Zarrinpar med sig av ett par mycket specifika råd om du vill bibehålla en god tarmhälsa, vilket kan förlänga dina friska år.",
+      "link": "https://illvet.se/halsa/upptackt-i-100-aringars-tarmar-var-inte-som-forvantat-nu-gar-forskare-ut-med-en-speciell-uppmaning-till-dig-som-vill-forbattra-din-tarmhalsa-och-forlanga-dina-friska-levnadsar",
+      "guid": "https://illvet.se/halsa/upptackt-i-100-aringars-tarmar-var-inte-som-forvantat-nu-gar-forskare-ut-med-en-speciell-uppmaning-till-dig-som-vill-forbattra-din-tarmhalsa-och-forlanga-dina-friska-levnadsar",
+      "image": "",
+      "source": "Illustrerad Vetenskap",
+      "sourceKey": "https://illvet.se/feed/rss",
+      "timestamp": 1798317035000
     },
     {
       "title": "Quiz: Vad minns du av nyhetsåret i västerort 2026?",
@@ -92,16 +222,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
       "timestamp": 1798312197000
-    },
-    {
-      "title": "Övningskörning slutade i busskrock – 20-tal drabbade",
-      "description": "Kolliderade med buss – 20-tal drabbade",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=723506ef-e599-4623-946a-12b3d7202284",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=723506ef-e599-4623-946a-12b3d7202284",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798311548000
     },
     {
       "title": "Håkan, 84, blev nersprungen av vildsvin: ”Öga mot öga”",
@@ -214,26 +334,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798306595000
     },
     {
-      "title": "Grushögar blockerar flygplats",
-      "description": "Stoppas av grushögar och eld",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/blockerar-vagen-till-flygplatsen",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/blockerar-vagen-till-flygplatsen",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798305696000
-    },
-    {
-      "title": "Inbrott i bostad på Lidingö",
-      "description": "Inbrottstjuvar lyckades fly",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=29cddcf0-b60c-4b1e-a13a-82c3b94836d6",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=29cddcf0-b60c-4b1e-a13a-82c3b94836d6",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798305005000
-    },
-    {
       "title": "Ida Opas skrev en av världens bästa kandidatavhandlingar: ”Jag visste ganska lite om ämnet när jag började”",
       "description": "Ida Opas från Helsingfors universitet har vunnit sin kategori i den internationella tävlingen Global Undergraduate Awards.",
       "link": "https://yle.fi/a/7-10110566?origin=rss",
@@ -242,26 +342,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1798304515000
-    },
-    {
-      "title": "Flera fordon i krock utanför Borås",
-      "description": "Fyra personer inblandade: ”Rörigt”",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=ab26a193-5490-40c3-89cb-3dcea25b1223",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=ab26a193-5490-40c3-89cb-3dcea25b1223",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798302249000
-    },
-    {
-      "title": "Minuspriser på el i söder – billigare än i norr",
-      "description": "Elpriset sjunker i södra Sverige. Under kvällen, natten och söndagsmorgonen är det minuspriser i SE3 och SE4 – och betydligt billigare än i norr. Nu vill Carl-Oskar Bohlin (M) att vi ska ”bygga oss ur” nya perioder med höga priser.",
-      "link": "https://www.expressen.se/nyheter/sverige/minuspriser-pa-el-i-soder-billigare-an-i-norr/",
-      "guid": "https://www.expressen.se/nyheter/sverige/minuspriser-pa-el-i-soder-billigare-an-i-norr/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798301959000
     },
     {
       "title": "Rimmade du på julklapparna i år?",
@@ -284,26 +364,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798300034000
     },
     {
-      "title": "Finland och Ryssland möts – vill ha svar om roboten",
-      "description": "Finland vill veta varför den ryska drönaren hamnade på finsk mark dagen före julafton. Nu kommer finska och ryska gränsmyndigheter att mötas för att utbyta information, enligt uppgifter till Yle .",
-      "link": "https://www.expressen.se/nyheter/varlden/finland-och-ryssland-mots-vill-ha-svar-om-roboten/",
-      "guid": "https://www.expressen.se/nyheter/varlden/finland-och-ryssland-mots-vill-ha-svar-om-roboten/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798300008000
-    },
-    {
-      "title": "Rose-Marie Carlsson (S) är död",
-      "description": "Riksdagsledamoten Rose-Marie Carlsson (S) har avlidit, rapporterar Sydsvenskan. – Det är en stor förlust för oss socialdemokrater i Malmö, säger riksdagskollegan Joakim Sandell (S) till tidningen. ”Rossi” blev 72 år gammal.",
-      "link": "https://www.expressen.se/nyheter/sverige/rose-marie-carlsson-s-ar-dod/",
-      "guid": "https://www.expressen.se/nyheter/sverige/rose-marie-carlsson-s-ar-dod/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798299195000
-    },
-    {
       "title": "Hyran sänktes med 56 000 kronor – så går striden i Sverige",
       "description": "Två hyresgäster i London protesterade mot en hyreshöjning. De fick en sänkning på 4 200 pund om året. En hyresgäst på Östermalm fick 4 200 kronor, i månaden. De två Londonlägenheterna ligger i Hackney och Tower Hamlets. Hyresgästerna var beredda att fortsätta betala 2 600 pund i månaden. Domarna satte hyran till 2 250 pund, […]",
       "link": "https://www.dagensps.se/privatekonomi/hyran-sanktes-med-56-000-kronor-sa-gar-striden-i-sverige/",
@@ -324,16 +384,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798298402000
     },
     {
-      "title": "Riksdagsledamot har avlidit",
-      "description": "Rose-Marie Carlsson blev 72 år gammal",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=1352bdae-ef17-40f8-a641-2bee9befdbca",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=1352bdae-ef17-40f8-a641-2bee9befdbca",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798298277000
-    },
-    {
       "title": "Miljonsmäll efter bristerna i skolskjutsen",
       "description": "Skolskjutsen i Stockholms stad har kritiserats hårt från flera håll under hösten. Nu avslöjas den summa som strulet kostat staden, enligt en granskning av P4 Stockholm.",
       "link": "https://www.mitti.se/stockholm/miljonsmall-efter-bristerna-i-skolskjutsen/",
@@ -342,16 +392,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1798297320000
-    },
-    {
-      "title": "Joachim strandades på Island",
-      "description": "Julresan till New York fick en tråkig start för Joachim, 52, och de andra passagerarna på planet. De tvingades mellanlanda på Island – där de blev kvar i nästan ett dygn. – Noll info från SAS, säger han.",
-      "link": "https://www.expressen.se/nyheter/sverige/joachim-strandades-pa-island-/",
-      "guid": "https://www.expressen.se/nyheter/sverige/joachim-strandades-pa-island-/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798297281000
     },
     {
       "title": "Frukt och grönt innehåller allt mindre näring",
@@ -424,16 +464,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798295400000
     },
     {
-      "title": "Nytt kaos vid matutdelning i Nigeria – 20 döda",
-      "description": "Trängselkaos i Nigeria: ”Rusning”",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=4f97503f-0bd4-4271-9705-ed2110ba2f7b",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=4f97503f-0bd4-4271-9705-ed2110ba2f7b",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798295292000
-    },
-    {
       "title": "Utdöda blommor blir ny parfym med hjälp av DNA och bioteknik",
       "description": "Arvsmassa från bevarade växter i Harvards herbarier har blivit underlag till ny parfym. En av växterna har inte setts blomma sedan 1881. Schweiziska Givaudan är ett av världens största företag för tillverkning av dofter och smakämnen, enligt Fragrantica. Där tar man fram de doftämnen som parfymörer sedan blandar ihop till parfymer. Givaudan kan arbeta med […]",
       "link": "https://www.dagensps.se/foretag/utdoda-blommor-blir-ny-parfym-med-hjalp-av-dna-och-bioteknik/",
@@ -474,16 +504,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798293293000
     },
     {
-      "title": "Kims drag: Har slutat skicka vapen till Putin",
-      "description": "2025 kom över 111 leveranser – i år har bara fem kommit. Nordkoreas vapenleveranser till Ryssland har i princip helt upphört. – Detta är en betydande minskning jämfört med tidigare år, säger försvarsexperten Alessio Armenzoni till Bloomberg .",
-      "link": "https://www.expressen.se/nyheter/varlden/kims-drag-har-slutat-skicka-vapen-till-putin/",
-      "guid": "https://www.expressen.se/nyheter/varlden/kims-drag-har-slutat-skicka-vapen-till-putin/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798292364000
-    },
-    {
       "title": "Vill du använda telefonen mindre? Anta utmaningen!",
       "description": "Ta tillbaka makten och frigör tid för det som verkligen betyder något. Yle Offline ger dig konkreta verktyg för att bryta dig loss ur telefonens grepp.",
       "link": "https://yle.fi/a/7-10109291?origin=rss",
@@ -492,16 +512,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1798292251000
-    },
-    {
-      "title": "Trots våldet – Netanyahu fortsätter hetsa",
-      "description": "Högerdemonstrationerna i Israel har tidigare urartat i attacker mot landets arabiska medborgare och våldsamma sammandrabbningar med kravallpolis, rapporterar Times of Israel . Men trots det manar Israels tidigare premiärminister Benjamin Netanyahu i ett videomeddelande till fortsatta protester under lördagskvällen.",
-      "link": "https://www.expressen.se/nyheter/varlden/trots-valdet-netanyahu--fortsatter-hetsa/",
-      "guid": "https://www.expressen.se/nyheter/varlden/trots-valdet-netanyahu--fortsatter-hetsa/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798292112000
     },
     {
       "title": "Ny studie: På väg till chefsjobbet redan som barn",
@@ -1534,16 +1544,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798056000000
     },
     {
-      "title": "En hel familj hade mördats och den huvudmisstänkte såg ut att gå fri – tills biologer upptäckte ett avgörande bevis på hans bil",
-      "description": "När Vincent Brothers familj mördades stod polisen utan säkra bevis. Men när tillplattade insekter på en hyrbil undersöktes tog fallet en ny vändning.",
-      "link": "https://illvet.se/medicin/medicinsk-teknik/en-hel-familj-hade-mordats-och-den-huvudmisstankte-sag-ut-att-ga-fri-tills-biologer-upptackte-ett-avgorande-bevis-pa-hans-bil",
-      "guid": "https://illvet.se/medicin/medicinsk-teknik/en-hel-familj-hade-mordats-och-den-huvudmisstankte-sag-ut-att-ga-fri-tills-biologer-upptackte-ett-avgorande-bevis-pa-hans-bil",
-      "image": "",
-      "source": "Illustrerad Vetenskap",
-      "sourceKey": "https://illvet.se/feed/rss",
-      "timestamp": 1798054213000
-    },
-    {
       "title": "Chainsaw Man återvänder med Assassins Arc",
       "description": "Lönnmördarna börjar jaga Denji i sommar Denji och motorsågarna är på väg tillbaka och en ny teaser för nästa säsong dök upp på Jump Festa 2027. Bakom denna säsong, som kommer att täcka Assassins Arc, står animationsstudion MAPPA och tanken är att den ska ha premiär någon gång i sommar. Teasern visar inte alltför mycket konkret, men det lär bli blodigt och brutalt som vanligt. I säsongen har dock världen fått reda på att Chainsaw Man finns, vilket leder till att han nu jagas av massor av lönnmördare. Fler teasers från årets Jump Festa kan hittas via länken nedan. Läs vidare och kommentera: https://feber.se/film/chainsaw-man-atervander-med-assassins-arc/501171/ Läs mer om Chainsaw Man , MAPPA , Jump Festa , Assassins Arc , Denji",
       "link": "https://feber.se/film/chainsaw-man-atervander-med-assassins-arc/501171/?utm_source=rss&utm_medium=feed",
@@ -1794,36 +1794,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798032180000
     },
     {
-      "title": "Här är konsten att hålla koll på under jullovet",
-      "description": "Är du konstintresserad? Då är det läge att titta in på Tensta konsthall. En ny utställning bjuder på verk av både levande och bortgångna konstnärer.",
-      "link": "https://www.mitti.se/stockholm/jarva/har-ar-konsten-att-halla-koll-pa-under-jullovet/",
-      "guid": "05b97550-abcb-458f-b5ce-c23c0c70ce23",
-      "image": "https://static.bonniernews.se/ba/52de27e5-3622-4cdc-ae62-38155610b01d.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1798029900000
-    },
-    {
-      "title": "Visa intresse för oss vid Norra Bantorget, SL!",
-      "description": "",
-      "link": "https://www.mitti.se/asikter/visa-intresse-for-oss-vid-norra-bantorget-sl/",
-      "guid": "2cd9db5b-dfa9-42af-9824-d6faf428aecb",
-      "image": "",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1798027260000
-    },
-    {
-      "title": "Stomatolskylten i Slussen är till salu",
-      "description": "Jagar du julklapp till den som redan har allt? Då kan du sluta leta: Köp Sveriges äldsta rörliga ljusreklam.",
-      "link": "https://www.mitti.se/stockholm/sodermalm/stomatolskylten-i-slussen-ar-till-salu/",
-      "guid": "ffa3d95b-77f9-448b-b96f-c8adf54e0fa4",
-      "image": "https://static.bonniernews.se/ba/e65cf5d1-be29-4812-9a86-2c9a15847ce4.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1798027200000
-    },
-    {
       "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
       "description": "An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyle changes could help combat a growing global health crisis.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
@@ -1892,16 +1862,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Computer Sweden",
       "sourceKey": "https://computersweden.se/feed/",
       "timestamp": 1798026157000
-    },
-    {
-      "title": "Värmdös snöröjare redo för vintern",
-      "description": "Nu är den mest hektiska perioden för Värmdös snöröjare. Tre team jobbar i skift för att kunna rycka ut snabbt och i år skottas fler trappor för hand av kommunens egen personal.",
-      "link": "https://www.mitti.se/stockholm/varmdo/varmdos-snorojare-redo-for-vintern/",
-      "guid": "b7cd8bb4-a25f-4dcc-8886-71ce59ad533a",
-      "image": "https://static.bonniernews.se/ba/9e8cacf9-3015-445b-8fb6-f509358ae4c2.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1798023600000
     },
     {
       "title": "Tack Bajen Premium!",
@@ -2452,36 +2412,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797731132000
-    },
-    {
-      "title": "Hypnotiserades Hitler till att ta makten i Tyskland? Den galna myten som vägrar att dö",
-      "description": "I den nya säsongen av tv-serien ”Babylon Berlin” ska polisen utreda en rad mord kopplade till ett sjukhus, där Hitler enligt uppgift 1918 blev hypnotiserad till att ta makten. Och seriens handling är långt ifrån ren fantasi.",
-      "link": "https://varldenshistoria.se/krig/andra-varldskriget/nazism/hypnotiserades-hitler-till-att-ta-makten-i-tyskland-den-galna-myten-som-vagrar-att-do/",
-      "guid": "c2f47016-70e6-4e05-a0be-b1418a0aedb1",
-      "image": "https://static.bonniernews.se/ba/73e8b4d4-7adc-4ac3-9646-e491e2ef6578.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1797708600000
-    },
-    {
-      "title": "Gisslandrama slutar i kulregn",
-      "description": "En trött måndagsmorgon 1977 förvandlas till en mardröm för passagerarna på ett nederländskt intercitytåg när terrorister tar dem som gisslan. Kaparna är barn till före detta nederländska kolonialtrupper som känner sig förrådda.",
-      "link": "https://varldenshistoria.se/kriminalitet/terrorism/gisslandrama-slutar-i-kulregn/",
-      "guid": "96c9e52b-f590-5c21-b28e-f0790d278194",
-      "image": "https://static.bonniernews.se/ba/fcecd45a-19c5-5fc0-89de-b6fcfd4996af.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1797703200000
-    },
-    {
-      "title": "Arkeologer hittar orörd grav i Egypten – fylld med 3 500 år gamla möbler",
-      "description": "Nära drottning Hatschepsuts tempel har arkeologer hittat en grav som är mer än 3 500 år gammal. Gravens innehåll återskapar ett mönster som arkeologerna känner igen från många egyptiska gravar.",
-      "link": "https://varldenshistoria.se/civilisationer/egyptier/arkeologer-hittar-orord-grav-i-egypten-fylld-med-3-500-ar-gamla-mobler/",
-      "guid": "c7749e7e-786e-4f46-988d-260ab3a286a9",
-      "image": "https://static.bonniernews.se/ba/6bbff1a7-6047-41ca-aaf9-dd9d592f9e7e.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1797692400000
     },
     {
       "title": "Just three simple food swaps could make your meals healthier and up to 34% cheaper",
