@@ -1,8 +1,88 @@
 {
-  "updatedAt": "2026-12-27T19:17:02.109Z",
+  "updatedAt": "2026-12-28T00:24:10.584Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Mopedman körde in i polisbil",
+      "description": "Var berusad och utan hjälm",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=7170b52d-7051-4c28-b8b6-552b0fe78d9d",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=7170b52d-7051-4c28-b8b6-552b0fe78d9d",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798416798000
+    },
+    {
+      "title": "Flygplansfabrik i lågor",
+      "description": "Flera ambulanser på plats i ryska staden",
+      "link": "https://www.expressen.se/tv/nyheter/varlden/storbrand-vid-rysk-flygplansfabrik-efter-rapporter-om-attack",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/storbrand-vid-rysk-flygplansfabrik-efter-rapporter-om-attack",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798415847000
+    },
+    {
+      "title": "Galen biljakt i 200 km/h utanför Göteborg",
+      "description": "Kvinna prejad av polis, enligt Aftonbladet",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=21103cd0-e1a0-4431-abdc-cd71ec88d484",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=21103cd0-e1a0-4431-abdc-cd71ec88d484",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798415835000
+    },
+    {
+      "title": "Trump varnar: Det kan leda till tredje världskrig",
+      "description": "Donald Trump varnar kongressen för ett tredje världskrig. Han ser det som ”oundvikligt” om USA:s nya exportlag blir verklighet. ”Varför vill vi bråka med Kina, ett bråk som bokstavligt talat skulle kunna sluta med ett tredje världskrig?”, skriver Trump i ett meddelande, enligt Axios.",
+      "link": "https://www.expressen.se/nyheter/varlden/trump-varnar-det-kan-leda-till-tredje-varldskrig/",
+      "guid": "https://www.expressen.se/nyheter/varlden/trump-varnar-det-kan-leda-till-tredje-varldskrig/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798409667000
+    },
+    {
+      "title": "Studentlistan utropar seger i serbiska presidentvalet",
+      "description": "Kemiprofessorn Radomir Saičić har setts som förhandsfavorit att bli Serbiens president.",
+      "link": "https://yle.fi/a/7-10111057?origin=rss",
+      "guid": "https://yle.fi/a/7-10111057",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798406491000
+    },
+    {
+      "title": "Ovädret delar Norge i två",
+      "description": "Ovädret ställer till det rejält",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=f4711d0f-0f0a-4ab9-8011-1349a9481693",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=f4711d0f-0f0a-4ab9-8011-1349a9481693",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798401199000
+    },
+    {
+      "title": "E22 avstängd efter olycka",
+      "description": "Bil kraschade in i mitträcket",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=83aa7886-e074-4863-85a7-dd3b98c9e4d2",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=83aa7886-e074-4863-85a7-dd3b98c9e4d2",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798400824000
+    },
+    {
+      "title": "Ulf Kristersson kommenterar mordet i Tallkrogen",
+      "description": "”Har ingen plats i vårt land”",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=d279a5bd-dece-4b4b-804d-ab6bdc547a79",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d279a5bd-dece-4b4b-804d-ab6bdc547a79",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798398921000
+    },
     {
       "title": "Marcus Rashford svarade på expertens påstående: sköt upp Manchester United på säker mark",
       "description": "Manchester United som Premier League-jumbo är ett minne blott. Marcus Rashford och Youri Tielemans såg till att United knep sin andra seger under Mauricio Pochettino.",
@@ -15,23 +95,13 @@
     },
     {
       "title": "Bilist gick till attack mot Flixbus med järnrör",
-      "description": "Svenska Karin var på väg från Göteborg till Oslo när bussresan plötsligt förvandlades till en skräckupplevelse. En man i en bil stannade framför bussen – och gick till attack med järnrör. – Man blev chockad, det var läskigt, säger svenska Karin som var ombord.",
+      "description": "Svenska Karin var på väg från Göteborg till Oslo när bussresan plötsligt förvandlades till en skräckupplevelse. En man i en bil stannade framför bussen – och gick till attack med järnrör. – Man blev chockad, det var läskigt, säger Karin som var ombord.",
       "link": "https://www.expressen.se/nyheter/sverige/bilist-gick-till-attack-mot-flixbus-med-jarnror/",
       "guid": "https://www.expressen.se/nyheter/sverige/bilist-gick-till-attack-mot-flixbus-med-jarnror/",
       "image": "",
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
       "timestamp": 1798397756000
-    },
-    {
-      "title": "Ovädret delar Norge i två",
-      "description": "Ovädret ställer till det rejält",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=f4711d0f-0f0a-4ab9-8011-1349a9481693",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=f4711d0f-0f0a-4ab9-8011-1349a9481693",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798397562000
     },
     {
       "title": "Tryffelgratinerade ostron",
@@ -62,16 +132,6 @@
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1798395738000
-    },
-    {
-      "title": "Ulf Kristersson kommenterar mordet i Tallkrogen",
-      "description": "Efter morden: ”Har ingen plats i vårt land”",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=d279a5bd-dece-4b4b-804d-ab6bdc547a79",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d279a5bd-dece-4b4b-804d-ab6bdc547a79",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798395253000
     },
     {
       "title": "Intersport tvingas betala 1,5 miljoner – för farlig produkt: ”Svåra konsekvenser”",
@@ -394,8 +454,8 @@
       "timestamp": 1798380000000
     },
     {
-      "title": "En av de döda i villaskjutningen var polisanställd",
-      "description": "En mamma och hennes son sköts till döds vid en villa i södra Stockholm, enligt Expressens uppgifter. Kvinnan var anställd hos polisen. – Vi tror inte att anställningen är en del av anledningen, säger Ola Österling, polisens presstalesperson.",
+      "title": "Uppgifter: Polisen orolig för hämndaktioner efter dubbelmordet",
+      "description": "En mamma och hennes son sköts till döds vid en villa i södra Stockholm, enligt Expressens uppgifter. Två personer är anhållna, på sannolika skäl misstänkta för mord. En av dem är minderårig.",
       "link": "https://www.expressen.se/nyheter/sverige/en-av-de-doda-i-villaskjutningen-var-polisanstalld/",
       "guid": "https://www.expressen.se/nyheter/sverige/en-av-de-doda-i-villaskjutningen-var-polisanstalld/",
       "image": "",
@@ -432,26 +492,6 @@
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
       "timestamp": 1798376601000
-    },
-    {
-      "title": "Masskrock på E4",
-      "description": "Bilar och lastbil i kökrock – vägen avstängd",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=a8862b63-613c-477d-a6e1-af35977994ad",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=a8862b63-613c-477d-a6e1-af35977994ad",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798376537000
-    },
-    {
-      "title": "Volvo Cars vd: ”Det blir ju bara värre och värre”",
-      "description": "Läget är kärvare än vad han insåg när han klev in som vd igen våren 2025, tycker Volvo Cars vd Håkan Samuelsson. Och han är självkritisk: – Vi skulle ha varit tydligare och gått ut och förklarat – och startat det här tidigare, självklart. För det blir ju bara värre och värre just nu. Det tar jag på mig. Det skulle vi ha gjort bättre.",
-      "link": "https://www.expressen.se/ekonomi/volvo-cars-vd-det-blir-ju-bara-varre-och-varre/",
-      "guid": "https://www.expressen.se/ekonomi/volvo-cars-vd-det-blir-ju-bara-varre-och-varre/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798376522000
     },
     {
       "title": "Indien inför skräpmatsfri zon runt skolor",
@@ -542,16 +582,6 @@
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1798372176000
-    },
-    {
-      "title": "Ryska soldater undviker drönare – i kvinnokläder",
-      "description": "Längs frontlinjen klär ryska soldater ut sig till kvinnor för att undvika ukrainska drönare. Det uppger Nadija Nehra, 76, som nyligen evakuerats från ockuperade Olesjky. – Soldaterna var naturligtvis rädda i sina militäruniformer. Så de bytte om, säger hon till The Guardian .",
-      "link": "https://www.expressen.se/nyheter/varlden/ryska-soldater-undviker-dronare-i-kvinnoklader/",
-      "guid": "https://www.expressen.se/nyheter/varlden/ryska-soldater-undviker-dronare-i-kvinnoklader/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798371544000
     },
     {
       "title": "Johanna Holmström skrev årets bästa deckare: ”Jag trodde att jag hade hört fel”",
@@ -652,26 +682,6 @@
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1798365364000
-    },
-    {
-      "title": "Strömmer om dubbelmordet: \"En påminnelse\"",
-      "description": "Justitieministern om skjutningen",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=58ad716f-969e-4e68-a3fe-39fb5650134e",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=58ad716f-969e-4e68-a3fe-39fb5650134e",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798364492000
-    },
-    {
-      "title": "Hanna, 22, leder flyg: ”Det känns väldigt coolt”",
-      "description": "Två och ett halvt år i skolbänken och 45 000 kronor i ingångslön. Flygledaryrket lockar många – men få kommer in på utbildningen. – Det känns väldigt coolt att vara en av dem, säger flygledareleven Hanna, 22.",
-      "link": "https://www.expressen.se/nyheter/sverige/hanna-22-leder-flyg-det-kanns-valdigt-coolt/",
-      "guid": "https://www.expressen.se/nyheter/sverige/hanna-22-leder-flyg-det-kanns-valdigt-coolt/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798363336000
     },
     {
       "title": "\"Helt extraordinärt\": Ovanligt gorillabeteende får forskare att tappa hakan – se videon här",
@@ -842,16 +852,6 @@
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1798354118000
-    },
-    {
-      "title": "Utsattes för övergrepp under bikten – ändå blev Marie-Augustin själv katolsk präst",
-      "description": "Marie-Augustin är ett av tusentals offer för övergrepp inom katolska kyrkan. I hans fall var förövaren en präst på en skola i hans hemland Frankrike.",
-      "link": "https://yle.fi/a/7-10107791?origin=rss",
-      "guid": "https://yle.fi/a/7-10107791",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798354104000
     },
     {
       "title": "Champagnetryfflar",
@@ -2442,16 +2442,6 @@
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797816264000
-    },
-    {
-      "title": "Ett stycke våldsam historia låg gömt under golvet i tusentals år: Kan ändra vår förståelse av dåtidens människor",
-      "description": "En grupp arkeologer har undersökt kvarlevorna av nästan 200 människor från järnåldern och gjort en häpnadsväckande upptäckt om hur döda människor hanterades. Särskilt en av berättelserna väcker uppmärksamhet.",
-      "link": "https://varldenshistoria.se/kultur/arkeologi/ett-stycke-valdsam-historia-lag-gomt-under-golvet-i-tusentals-ar-kan-andra-var-forstaelse-av-datidens-manniskor/",
-      "guid": "4497c7eb-7294-4c8c-9339-330c64b6f55b",
-      "image": "https://static.bonniernews.se/ba/658de6cc-e4b5-4633-8675-9b8467883c4d.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1797778800000
     },
     {
       "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
