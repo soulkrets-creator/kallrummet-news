@@ -1,8 +1,198 @@
 window.KALLRUMMET_NEWS_CACHE = {
-  "updatedAt": "2026-12-28T21:47:18.783Z",
+  "updatedAt": "2026-12-29T05:14:04.242Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Inget julkaos på akuten – men problemet kvarstår",
+      "description": "Den överbelastning på Sös-akuten som skyddsombud varnade för inför julhelgen undveks med hjälp av extra personal. Men långsiktigt är problemet inte löst, enligt skyddsombudet Fredrik Hjärne.",
+      "link": "https://www.mitti.se/stockholm/lanet/inget-julkaos-pa-akuten-men-problemet-kvarstar/",
+      "guid": "00c74c24-2a0f-4901-8c38-09d91ac79787",
+      "image": "https://static.bonniernews.se/ba/aebc06f4-e4df-4437-bc32-7ce0c4831347.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1798520940000
+    },
+    {
+      "title": "Paulina Åkerholm: ”Jag tycker inte om mig själv i dokumentären”",
+      "description": "I dokumentären Paulina + Misha för alltid kliver man som tittare ganska ofiltrerat in i verkligheten hemma hos Misha och Paulina Åkerholm.",
+      "link": "https://yle.fi/a/7-10110776?origin=rss",
+      "guid": "https://yle.fi/a/7-10110776",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798520422000
+    },
+    {
+      "title": "Bubbel till nyår 2026 – 25 flaskor från budget till lyx",
+      "description": "Nyårsafton närmar sig och det är dags att planera vilka bubblor som ska hällas i glasen. Vinexperten Gunilla Hultgren Karell har provat samtliga mousserande viner i Systembolagets fasta sortimentet och tipsar här om 25 flaskor som har det där lilla extra. Den ultimata bubbelguiden – från budget till riktig lyxchampagne. Gott nytt år!",
+      "link": "https://alltommat.expressen.se/dryck/vin/bubbel-till-nyar-2026-25-flaskor-fran-budget-till-lyx/",
+      "guid": "https://alltommat.expressen.se/dryck/vin/bubbel-till-nyar-2026-25-flaskor-fran-budget-till-lyx/",
+      "image": "",
+      "source": "Allt om Mat",
+      "sourceKey": "https://feeds.expressen.se/alltommat/",
+      "timestamp": 1798520400000
+    },
+    {
+      "title": "Vill du säga upp dig? Bli lite jobbigare på jobbet först",
+      "description": "Säg emot chefen, byt bort en uppgift och välj själv när du gör det svåraste. Den tyska psykologen Nico Rose vill att fler bygger om sitt jobb i stället för att lämna det. Den som ändå säger upp sig riskerar att gå miste om upp till 55 600 kronor i a-kassa. Drygt var femte anställd […]",
+      "link": "https://www.dagensps.se/karriar/vill-du-saga-upp-dig-bli-lite-jobbigare-pa-jobbet-forst/",
+      "guid": "https://www.dagensps.se/?p=1706211",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/saga-upp-sig-jobb-foto-unsplash.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798519980000
+    },
+    {
+      "title": "Tjäna 60 000 kronor nästan skattefritt – och få mer i pension än i lön",
+      "description": "En svensk pensionär kan nästa år tjäna 60 000 kronor på ett extrajobb och betala bara 1 128 kronor i skatt. En civilingenjör med 65 000 kronor i månadslön kan i sin tur få uppemot 86 000 kronor i pension. PS sammanfattar veckans privatekonomiska nyheter. December har blivit en dyr månad för många svenska villaägare. […]",
+      "link": "https://www.dagensps.se/privatekonomi/tjana-60-000-kronor-nastan-skattefritt-och-fa-mer-i-pension-an-i-lon/",
+      "guid": "https://www.dagensps.se/?p=1706125",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/sdl3f8adjgqv0w-normalhires-300x300.jpg",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798518600000
+    },
+    {
+      "title": "Flera döda i rysk attack",
+      "description": "Fast under rasmassorna",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=d557176f-413e-43ac-81c0-c9db4dc45ef7",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d557176f-413e-43ac-81c0-c9db4dc45ef7",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798518405000
+    },
+    {
+      "title": "Drunkningslarm",
+      "description": "Dykare på plats",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=7e04308b-b129-4bb9-b949-38bb1b72afdf",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=7e04308b-b129-4bb9-b949-38bb1b72afdf",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798518289000
+    },
+    {
+      "title": "Vann pengar på attackerna",
+      "description": "Nya konton satsade på USA:s anfall",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=7e1116c8-83b7-4ea2-b313-b04dcbd32315",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=7e1116c8-83b7-4ea2-b313-b04dcbd32315",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798518288000
+    },
+    {
+      "title": "Därför dras FN:s fredsbevarare bort från Libanon mitt under Israels ockupation",
+      "description": "Hundratusentals civila har tvingats fly under Israels ockupation av södra Libanon. Vid årsskiftet lämnar också FN-styrkan Unifil där Finland har deltagit sedan 1982.",
+      "link": "https://yle.fi/a/7-10110170?origin=rss",
+      "guid": "https://yle.fi/a/7-10110170",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798517173000
+    },
+    {
+      "title": "Antalet fångade råttor har ökat markant i Borgå",
+      "description": "På några år har antalet dödade råttor i Borgås kloaker nästan tredubblats. Antalet rapporter om råttor till miljöhälsovården i Borgå har också ökat.",
+      "link": "https://yle.fi/a/7-10110773?origin=rss",
+      "guid": "https://yle.fi/a/7-10110773",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798516814000
+    },
+    {
+      "title": "Rädslan efter Stefan Perssons köp av byn",
+      "description": "H&M-ägaren Stefan Persson köpte en hel by i England för nästan 300 miljoner kronor. Nu berättar byborna om svenskens okända löfte. Och besöken från Abba-Frida. – De äldre var livrädda för att Persson skulle kasta ut dem ur deras hus, säger bybon Suzie Masser-King.",
+      "link": "https://www.expressen.se/nyheter/varlden/radslan-efter-stefan-perssons-kop-av-byn/",
+      "guid": "https://www.expressen.se/nyheter/varlden/radslan-efter-stefan-perssons-kop-av-byn/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798516800000
+    },
+    {
+      "title": "Raseborg vill samla sina depåer i Ekenäs på Ekåsen",
+      "description": "I dag är verksamheten utspridd på flera ställen runtom i Ekenäs. En gemensam depå kan göra arbetet med gator, parker och idrott mer effektivt.",
+      "link": "https://yle.fi/a/7-10109715?origin=rss",
+      "guid": "https://yle.fi/a/7-10109715",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798516268000
+    },
+    {
+      "title": "USA attackerar i Iran",
+      "description": "Slog till i Hormuzsundet",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=40c69d2f-9278-4a00-aa18-d40e79d71f0d",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=40c69d2f-9278-4a00-aa18-d40e79d71f0d",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798513943000
+    },
+    {
+      "title": "Uppmanar till lugn",
+      "description": "Ländernas svar efter USA:s attack",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=27f8a846-349e-417e-a77c-726e8701ffa1",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=27f8a846-349e-417e-a77c-726e8701ffa1",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798508897000
+    },
+    {
+      "title": "Interna ilskan mot Trump: Han ljög för oss",
+      "description": "Donald Trumps attack mot Kuba väcker intern ilska. Inom Maga-rörelsen höjs flera kritiker rösten. ”Han ljög för oss”, skriver republikanen Marjorie Taylor Green.",
+      "link": "https://www.expressen.se/nyheter/varlden/interna-ilskan-mot-trump-han-ljog-for-oss/",
+      "guid": "https://www.expressen.se/nyheter/varlden/interna-ilskan-mot-trump-han-ljog-for-oss/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798501577000
+    },
+    {
+      "title": "Påven har fått en hund: ”Nunnorna tar hand om den”",
+      "description": "Påve Leo XIV har fått en fyrbent, fluffig och vit vän i Vatikanen. Nu gör den honom sällskap i den påvliga våningen. ”Nunnorna tar hand om den”, skriver Heliga stolens presskontor.",
+      "link": "https://www.expressen.se/nyheter/varlden/paven-har-fatt-en-hund-nunnorna-tar-hand-om-den/",
+      "guid": "https://www.expressen.se/nyheter/varlden/paven-har-fatt-en-hund-nunnorna-tar-hand-om-den/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798498996000
+    },
+    {
+      "title": "Friend AI Pendant Necklace Subscription",
+      "description": "",
+      "link": "https://uncrate.com/friend-ai-pendant-necklace-subscription/",
+      "guid": "https://uncrate.com/friend-ai-pendant-necklace-subscription/",
+      "image": "https://uncrate.com/assets_c/2026/12/friend-pendant-plain-thumb-960xauto-194825.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1798498800000
+    },
+    {
+      "title": "ISH Non-Alcoholic Gin & Tonic",
+      "description": "",
+      "link": "https://uncrate.com/-ish-non-alcoholic-gin-tonic/",
+      "guid": "https://uncrate.com/-ish-non-alcoholic-gin-tonic/",
+      "image": "https://uncrate.com/assets_c/2026/05/ish-non-alcoholic-gin-tonic-1-thumb-960xauto-191181.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1798497000000
+    },
+    {
+      "title": "Vans x Lil Uzi Vert Authentic 44 LX Shoe",
+      "description": "",
+      "link": "https://uncrate.com/vans-x-lil-uzi-vert-authentic-44-lx-shoe/",
+      "guid": "https://uncrate.com/vans-x-lil-uzi-vert-authentic-44-lx-shoe/",
+      "image": "https://uncrate.com/assets_c/2026/12/vans-x-lil-uzi-vert-authentic-44-lx-shoe-1-thumb-960xauto-194824.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1798495200000
+    },
     {
       "title": "Bildt sågar Trumps motiv: ”Löjeväckande”",
       "description": "Trump attackerade Kuba för att de var ett militärt hot mot USA – påstår han. Argumentationen imponerar inte på Carl Bildt. – Det tangerar det löjeväckande, säger han i ”Aktuellt ”.",
@@ -35,7 +225,7 @@ window.KALLRUMMET_NEWS_CACHE = {
     },
     {
       "title": "Kubas president: Kommer aldrig attackera USA",
-      "description": "Kuba kommer aldrig att attackera USA – eller någon annan. Det sade landets president Miguel Díaz-Canel på måndagen.",
+      "description": "Kuba kommer aldrig att attackera USA – eller någon annan. Det sade landets president Miguel Díaz-Canel på måndagen. Under kvällen ledde han även en protestmarsch till USA:s ambassad i huvudstaden Havanna.",
       "link": "https://www.expressen.se/nyheter/varlden/kubas-president-kommer-aldrig-attackera-usa/",
       "guid": "https://www.expressen.se/nyheter/varlden/kubas-president-kommer-aldrig-attackera-usa/",
       "image": "",
@@ -384,16 +574,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798478981000
     },
     {
-      "title": "Extraveckan skapar kaos hos barnfamiljer",
-      "description": "Just nu är det vecka 53. Fyra dagar som leder till ökade konflikter hos separerade familjer. – Varje gång det blir en sådan här extra vecka, påminns vi om det här problemet, säger juristen Sanne Andersson.",
-      "link": "https://amelia.expressen.se/extraveckan-skapar-kaos-hos-barnfamiljer/",
-      "guid": "https://amelia.expressen.se/extraveckan-skapar-kaos-hos-barnfamiljer/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798478960000
-    },
-    {
       "title": "Miljardorder för svensk AI-leverantör",
       "description": "Det handlar om utrustning för att kyla ned datacenter. Ordrarna ska levereras till en kund i USA och kommer att ingå i Munters orderingång för fjärde kvartalet 2026. Svenska Munters har fått stora ordrar värda sammanlagt 4,7 miljarder kronor på utrustning till datacenter, skriver bolaget i ett pressmeddelande. Det handlar om utrustning för att kyla […]",
       "link": "https://www.dagensps.se/foretag/miljardorder-for-svensk-ai-leverantor/",
@@ -464,16 +644,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798477200000
     },
     {
-      "title": "FN-chefen fördömer USA:s attack mot Kuba",
-      "description": "FN:s chef: ”Strider mot internationell rätt”",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=a8e17f6e-b77a-4f4f-b777-1101a6e5841b",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=a8e17f6e-b77a-4f4f-b777-1101a6e5841b",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798477190000
-    },
-    {
       "title": "Finlands förstakedja för tankarna till 2016 – mot USA behöver också andra kliva fram",
       "description": "Juniorlejonens förstakedja har stått för 19 poäng på de två första matcherna i junior-VM. För att kunna gå hela vägen behövs ändå poäng också från andra kedjor.",
       "link": "https://yle.fi/a/7-10111094?origin=rss",
@@ -514,16 +684,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798476279000
     },
     {
-      "title": "Polisens varning före dubbelmordet",
-      "description": "Stockholmspolisen varnade för en ny skjutning mot en okänd måltavla före dubbelmordet i Tallkrogen, enligt Expressens uppgifter. En avbruten vapenleverans skapade en akut oro under julen. Samtidigt står det klart att socialtjänsten varit orolig för sonen som sköts ihjäl tillsammans med sin mamma.",
-      "link": "https://www.expressen.se/nyheter/sverige/polisens-varning-fore-dubbelmordet/",
-      "guid": "https://www.expressen.se/nyheter/sverige/polisens-varning-fore-dubbelmordet/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798476046000
-    },
-    {
       "title": "Snubbe vajbade app för musikvideor",
       "description": "För att få gamla MTV, fast i webbläsaren All the Music är en gratis webbapp som spelar musikvideor enligt en tablå, precis som förr i tiden. Vajbbygget ger användaren möjlighet att välja mellan kanaler för olika genrer, och man slängs in mitt i det som råkar spelas. Musikvideorna hämtas från YouTube och om man vill finns det också sex AI-skapade programledare att lyssna på. All the Music kräver varken abonnemang eller avgift och körs direkt i webbläsaren. Du hittar den via länken nedan. Läs vidare och kommentera: https://feber.se/internet/snubbe-vajbade-app-for-musikvideor/501243/ Läs mer om All the Music , YouTube , AI , musikvideo , webbapp",
       "link": "https://feber.se/internet/snubbe-vajbade-app-for-musikvideor/501243/?utm_source=rss&utm_medium=feed",
@@ -532,26 +692,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1798475400000
-    },
-    {
-      "title": "Region Norrbotten: Ansträngt läge på akuten",
-      "description": "Regionens uppmaning",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=e4acca31-3a1d-431d-997d-a1201155c7bc",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e4acca31-3a1d-431d-997d-a1201155c7bc",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798475209000
-    },
-    {
-      "title": "Putin: Roboten i Finland var rysk",
-      "description": "Bekräftar efter robotkaoset i Finland",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=32635029-2c42-4493-9156-d907aeb50ab9",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=32635029-2c42-4493-9156-d907aeb50ab9",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798475200000
     },
     {
       "title": "Rabbit släpper OS3",
@@ -624,16 +764,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798472282000
     },
     {
-      "title": "Trumps budskap till Kuba: Hämnas inte",
-      "description": "Donald Trump hotar Kuba med ännu kraftigare attacker om landet slår tillbaka efter USA:s flyganfall mot Havanna. Presidenten menar också att Kuba har ”snackat för mycket”. – Det dummaste de kan göra är att försöka hämnas, sade presidenten på en pressträff.",
-      "link": "https://www.expressen.se/nyheter/varlden/trumps-budskap-till-kuba-hamnas-inte/",
-      "guid": "https://www.expressen.se/nyheter/varlden/trumps-budskap-till-kuba-hamnas-inte/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798472225000
-    },
-    {
       "title": "Ensam hemma mest populära julfilmen bland pirater",
       "description": "Die Hard kniper tredjeplatsen Häromdagen frågade vi er läsare vilken som var er favorit bland alla julfilmer som släppts genom åren och Ensam hemma ( Home Alone ) var då en film som nämndes. Det är även den film som laddats ner mest via torrentnätverken den här julen enligt en sammanställning som TorrentFreak gjort. Ensam hemma från 1990 toppar sammanställningen följd av uppföljaren Ensam hemma 2 - Vilse i New York från 1992. På tredje plats kommer julklassikern Die Hard från 1988, medan de två Grinchen-filmerna som släpptes 2018 och 2000 tar fjärde- och femteplatsen på listan. Sammanställningen är baserad på nedladdningar via torrents från den 1 till den 20 december i år. Det ska nämnas att julfilmer inte verkar vara det som laddats ner mest frekvent bland pirater och det var bara Ensam hemma som tog sig in på topp-100-listan över de mest nedladdade filmerna 1–20 december. Läs vidare och kommentera: https://feber.se/film/ensam-hemma-mest-populara-julfilmen-bland-pirater/501241/ Läs mer om Ensam hemma , Die Hard , Grinchen , piratkopiering , torrent , julfilm , TorrentFreak , Home Alone",
       "link": "https://feber.se/film/ensam-hemma-mest-populara-julfilmen-bland-pirater/501241/?utm_source=rss&utm_medium=feed",
@@ -682,26 +812,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1798470909000
-    },
-    {
-      "title": "Trump och Kuba: Ett hot mot Ukraina, Taiwan – och oss",
-      "description": "KRÖNIKA. Nu ska nästa regim Donald Trump inte gillar avsättas med våld. Det har stöd av många på Kuba, men agerandet är ett hot mot oss alla. Det kan naturligtvis finnas någon som tror att Kuba utgör ett militärt hot mot USA. Personen i fråga lär i så fall vara övertygad även om tomtens existens, […]",
-      "link": "https://www.dagensps.se/varlden/trump-och-kuba-ett-hot-mot-ukraina-taiwan-och-oss/",
-      "guid": "https://www.dagensps.se/?p=1706205",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/sdlqayg1wrxu8k-nh-300x300.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798470676000
-    },
-    {
-      "title": "Amazontoppen: Gör dig inte oumbärlig på jobbet",
-      "description": "Den som ingen klarar sig utan borde sitta säkert. Men när AI ritar om arbetsmarknaden kan det bli en fälla, varnar en av Amazons toppingenjörer. Marc Brooker är vice president och ingenjör på AWS, Amazons molnbolag, där han arbetar med AI-agenter. Han menar att de oumbärliga ofta har nischat sig så hårt på en produkt […]",
-      "link": "https://www.dagensps.se/karriar/amazontoppen-gor-dig-inte-oumbarlig-pa-jobbet/",
-      "guid": "https://www.dagensps.se/?p=1706196",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/aws-amazon-molnbolag.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798470475000
     },
     {
       "title": "Aldrig tidigare skådat: Mystisk upptäckt i urgammal stjärna får astronomerna att häpna",
@@ -802,26 +912,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1798468096000
-    },
-    {
-      "title": "Tredje gripne mannen i Tallkrogen släppt",
-      "description": "Misstänktes för inblandning i dubbelmordet",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=962d3fd7-094f-4205-ab81-529ca22302dd",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=962d3fd7-094f-4205-ab81-529ca22302dd",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798467756000
-    },
-    {
-      "title": "Höghus rasar över motorled",
-      "description": "Kollapsar i Istanbul • Fångas på film",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/har-kollapsar-hoghuset-precis-vid-motorvagen",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/har-kollapsar-hoghuset-precis-vid-motorvagen",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798467310000
     },
     {
       "title": "Kolla in Sam Altmans husbygge",
@@ -1064,16 +1154,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798455240000
     },
     {
-      "title": "Peter Östman lämnar ordförandeskapet för KD:s riksdagsgrupp",
-      "description": "Peter Östman meddelade tidigare i december att han lämnar riksdagen efter fyra mandatperioder.",
-      "link": "https://yle.fi/a/7-10111076?origin=rss",
-      "guid": "https://yle.fi/a/7-10111076",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798455034000
-    },
-    {
       "title": "A common eye health supplement could supercharge cancer treatments",
       "description": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
@@ -1134,16 +1214,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798452514000
     },
     {
-      "title": "Ilkka Paananen och Timo Ahopelto kryper till korset: ”Ordningsföljden var fel, och det bär jag ansvar för”",
-      "description": "TPS-ägaren Ilkka Paananen och Kiekko-Espoo-ägaren Timo Ahopelto ber om ursäkt för den bristfälliga kommunikationen kring utbrytarplanerna.",
-      "link": "https://yle.fi/a/7-10111073?origin=rss",
-      "guid": "https://yle.fi/a/7-10111073",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798452077000
-    },
-    {
       "title": "Linux och DOOM ryms i bildfil",
       "description": "Byt filändelse och starta datorn i datorn Dope OS ser ut som en helt vanlig bild, men skenet bedrar då det bakom bilden döljer sig ett litet Linux-system. För om du byter filändelsen till .html och öppnar filen i webbläsaren drar Linux igång direkt i fliken. Tekniskt handlar det om en virtuell maskin som körs i webbläsaren, så du behöver inte installera något. Väl inne i systemet kan du bland annat spela lite DOOM, redigera lite text eller leka lite med ett virtuellt piano. Kul grej helt klart, och vill du se hela grejen på riktigt hittar du den via länken nedan. Läs vidare och kommentera: https://feber.se/pc/linux-och-doom-ryms-i-bildfil/501223/ Läs mer om Linux , DOOM , Dope OS , virtuell maskin , webbläsare",
       "link": "https://feber.se/pc/linux-och-doom-ryms-i-bildfil/501223/?utm_source=rss&utm_medium=feed",
@@ -1194,16 +1264,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798450723000
     },
     {
-      "title": "USA och Kuba: över sextio år av konfrontation",
-      "description": "Relationen mellan Kuba och USA har präglats av geografisk närhet och motsättning. Vi går igenom de centrala skedena i ländernas förhållande.",
-      "link": "https://yle.fi/a/7-10111068?origin=rss",
-      "guid": "https://yle.fi/a/7-10111068",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798450336000
-    },
-    {
       "title": "EZTV hackat",
       "description": "Malware sprids via torrents TorrentFreak rapporterar att EZTV, en torrenttjänst för tv-serier, har hackats och det ser ut som om majoriteten av deras torrentlänkar nu pekar på skadlig mjukvara istället för tv-serier. TorrentFreak har testat 500 torrentlänkar på EZTV och 498 av dem pekade på ett zip-arkiv som innehöll malware för Windows. De skriver vidare: \"The .zip file contains a Windows program and a readme file. The program itself is digitally signed and first appeared on VirusTotal in early December, weeks before the EZTV hack. According to an automated analysis by VirusTotal, hidden code in the .zip downloads a second file from a remote server and runs it. It’s not clear what the second file does.\" Det ser ut som om flera av torrentlänkarna som listas på EZTV har spridit sig till speglar för tjänsten och de har även börjat dyka upp på The Pirate Bay (se skärmdump nedan). Skulle ni ladda hem något som ser ut att vara en tv-serie, men i själva verket är ett zip-arkiv bör ni med andra ord inte försöka packa upp eller köra filerna i zip-arkivet. Läs vidare och kommentera: https://feber.se/internet/eztv-hackat/501233/ Läs mer om EZTV , The Pirate Bay , malware , TorrentFreak , Windows , torrent",
       "link": "https://feber.se/internet/eztv-hackat/501233/?utm_source=rss&utm_medium=feed",
@@ -1212,16 +1272,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1798450200000
-    },
-    {
-      "title": "Egenföretagaren Tua Backman lämnade Samlingspartiet för Sannfinländarna: ”Orpo saknar ryggrad”",
-      "description": "Tua Backman och Johan Ekman kandiderar i riksdagsvalet efter att ha bytt parti åt varsitt håll på den politiska skalan. Vi frågade varför.",
-      "link": "https://yle.fi/a/7-10108939?origin=rss",
-      "guid": "https://yle.fi/a/7-10108939",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798449610000
     },
     {
       "title": "Hotade döda kvinna – greps vid skola",
@@ -1734,16 +1784,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798317035000
     },
     {
-      "title": "Quiz: Vad minns du av nyhetsåret i västerort 2026?",
-      "description": "Ett nytt, fräscht år är på ingång! Men innan vi tar oss an 2027 blickar vi bakåt. Vad minns du av nyhetsåret som gått? Rätt rad längst ner – tjuvkika inte!",
-      "link": "https://www.mitti.se/stockholm/vasterort/quiz-vad-minns-du-av-nyhetsaret-i-vasterort-2026/",
-      "guid": "1a24c99c-3ff0-48b8-89e5-63bc8f009685",
-      "image": "https://static.bonniernews.se/ba/412fb5e8-4aef-4ba9-8cb5-b44fd9cd53dd.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1798316628000
-    },
-    {
       "title": "Genombrott: Ny teknik kan bli Nasas största framgång på flera årtionden",
       "description": "Tekniken har aldrig tidigare testats i rymden i denna skala. Den kan både reducera restiderna mellan planeterna drastisk – och rädda oss här på jorden från överhängande fara.",
       "link": "https://illvet.se/universum/genombrott-ny-teknik-kan-bli-nasas-storsta-framgang-pa-flera-artionden",
@@ -2052,36 +2092,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Uncrate",
       "sourceKey": "https://feeds.feedburner.com/uncrate",
       "timestamp": 1798065647000
-    },
-    {
-      "title": "Everyday Carry: Snow Day",
-      "description": "",
-      "link": "https://uncrate.com/everyday-carry-snow-day/",
-      "guid": "https://uncrate.com/everyday-carry-snow-day/",
-      "image": "https://uncrate.com/assets_c/2026/12/edc-snow-day-1-darkened-thumb-960xauto-194807.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1798065000000
-    },
-    {
-      "title": "Sean Connery as Bond in Dr No Framed Print",
-      "description": "",
-      "link": "https://uncrate.com/sean-connery-as-bond-in-dr-no-framed-print/",
-      "guid": "https://uncrate.com/sean-connery-as-bond-in-dr-no-framed-print/",
-      "image": "https://uncrate.com/assets_c/2026/12/sean-connery-bond-dr-no-framed-print-1-darkened-thumb-960xauto-194808.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1798063200000
-    },
-    {
-      "title": "Nissan Fairlady Z Special Custom Sports Car",
-      "description": "",
-      "link": "https://uncrate.com/nissan-fairlady-z-special-custom-sports-car/",
-      "guid": "https://uncrate.com/nissan-fairlady-z-special-custom-sports-car/",
-      "image": "https://uncrate.com/assets_c/2026/12/nissan-fairlady-z-special-custom-sports-car-5-darkened-thumb-960xauto-194809.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1798059600000
     },
     {
       "title": "Engelsk stad revolterade mot Frälsningsarmén: ”Vi vill få lov att dricka oss fulla!”",
@@ -2394,16 +2404,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797941413000
     },
     {
-      "title": "Mörk chokladmousse med dulce de leche",
-      "description": "En elegant och god dessert som kan förberedas dagen före. Här garneras chokladmoussen med ätbart guldpulver. Det ser festligt ut men är inget måste.",
-      "link": "https://alltommat.expressen.se/recept/mork-chokladmousse-med-dulce-de-leche/",
-      "guid": "https://alltommat.expressen.se/recept/mork-chokladmousse-med-dulce-de-leche/",
-      "image": "",
-      "source": "Allt om Mat",
-      "sourceKey": "https://feeds.expressen.se/alltommat/",
-      "timestamp": 1797937380000
-    },
-    {
       "title": "This bacteria-powered computer gets more powerful as it grows",
       "description": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
@@ -2412,36 +2412,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797911243000
-    },
-    {
-      "title": "”Alla historieböcker måste skrivas om på alla språk”: Det sensationella fyndet av Egyptens försvunna fjärde pyramid visade sig vara ren bluff",
-      "description": "Nyheten om upptäckten av Gizas försvunna fjärde pyramid spreds 2008 över hela världen. Men bakom de stora rubrikerna gömde sig en rad sakfel.",
-      "link": "https://varldenshistoria.se/civilisationer/egyptier/alla-historiebocker-maste-skrivas-om-pa-alla-sprak-det-sensationella-fyndet-av-egyptens-forsvunna-fjarde-pyramid-visade-sig-vara-ren-bluff/",
-      "guid": "21eedac2-24a3-4fda-82b0-7d47f864bf8c",
-      "image": "https://static.bonniernews.se/ba/74a79a04-0fe4-4afd-b62c-2cd239233597.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1797881400000
-    },
-    {
-      "title": "1600-talets Elon Musk: Han samlade berg av guld",
-      "description": "Kaspar Stockalper från Schweiz såg en affärsmöjlighet där andra bara förväntade sig besvär. År 1633 säkrade han sig ensamrätten till resor över Alperna och under trettioåriga kriget blev hans bergsväg rena pengamaskinen. Stockalper blev multimiljonär, långt innan begreppet ens hade myntats.",
-      "link": "https://varldenshistoria.se/samhalle/handel/1600-talets-elon-musk-hittade-vagen-till-framgang/",
-      "guid": "1bd867fe-f387-51a6-8552-265e15dfdecc",
-      "image": "https://static.bonniernews.se/ba/dbadaa0a-7bec-5c8d-82aa-737f92fd86a9.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1797876000000
-    },
-    {
-      "title": "Våt tidskapsel: Arkeologer hittar massvis med gamla kinesiska militära dokument från Qin- och Handynastin",
-      "description": "På en gammal begravningsplats i Kina har 622 träremsor och bambutavlor hittats i ovanligt gott skick efter 2 200 år tack vare den våta terrängen, som också bjöd på ett antal andra unika föremål.",
-      "link": "https://varldenshistoria.se/civilisationer/det-gamla-kina/vat-tidskapsel-arkeologer-hittar-massvis-med-gamla-kinesiska-militara-dokument-fran-qin-och-handynastin/",
-      "guid": "8a510cee-0a3e-420d-a9ef-79dbf4e90b2d",
-      "image": "https://static.bonniernews.se/ba/53257f80-461b-45a3-b015-fdfcfad938b4.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1797865200000
     },
     {
       "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
