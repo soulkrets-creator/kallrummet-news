@@ -1,8 +1,198 @@
 window.KALLRUMMET_NEWS_CACHE = {
-  "updatedAt": "2026-12-29T21:39:03.325Z",
+  "updatedAt": "2026-12-30T04:03:11.183Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Stort test av brieost – en ensam vinnare",
+      "description": "Brieosten är en riktig klassiker på ostbrickan eller som dessert vid festligare tillfällen, som exempelvis nyårsafton. Vi har testat tio vanliga sorter från landets matbutiker och hittat en vinnare, men också mindre goda ostar som man inte vill äta mer än en tugga av.",
+      "link": "https://alltommat.expressen.se/artiklar/test/stort-test-av-brieost-en-ensam-vinnare/",
+      "guid": "https://alltommat.expressen.se/artiklar/test/stort-test-av-brieost-en-ensam-vinnare/",
+      "image": "",
+      "source": "Allt om Mat",
+      "sourceKey": "https://feeds.expressen.se/alltommat/",
+      "timestamp": 1798603200000
+    },
+    {
+      "title": "Ukraina och Ryssland utväxlar 1 400 krigsfångar före nyåret",
+      "description": "Utväxlingen sker i Belarus och blir den sista i den största serien av utbyten sedan kriget började.",
+      "link": "https://yle.fi/a/7-10111149?origin=rss",
+      "guid": "https://yle.fi/a/7-10111149",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798602134000
+    },
+    {
+      "title": "Attacker mot Kiev",
+      "description": "Flera explosioner hörs • Zelenskyjs varning",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=8c312afc-8b5b-4e45-b9cf-7486941a3f98",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=8c312afc-8b5b-4e45-b9cf-7486941a3f98",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798601587000
+    },
+    {
+      "title": "Nya utspelet om Kuba",
+      "description": "Trump: Vi kommer fortsätta",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=7a0cae85-1f01-4ac9-ada6-098799c695cb",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=7a0cae85-1f01-4ac9-ada6-098799c695cb",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798601575000
+    },
+    {
+      "title": "Forskare: Världen måste minska klyftan mellan rika och fattiga för klimatets och demokratins skull",
+      "description": "Enligt Hållbarhetspanelen går det inte att lösa den ekologiska och sociala krisen utan att vi förändrar ekonomin i grunden. Stor ojämlikhet skapar oro.",
+      "link": "https://yle.fi/a/7-10109449?origin=rss",
+      "guid": "https://yle.fi/a/7-10109449",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798601443000
+    },
+    {
+      "title": "Rubio i samtal med Kuba",
+      "description": "Trump: ”Extremt bra”",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=017b15b5-7e75-4028-953a-81e16d15a452",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=017b15b5-7e75-4028-953a-81e16d15a452",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798595293000
+    },
+    {
+      "title": "Adriana, 14, tog sitt liv – pekar ut Tiktoks ansvar",
+      "description": "I maj hittades 14-åriga Adriana Retyte död i sitt hem i Storbritannien. Hon hade tagit sitt liv efter att ha blivit uppmuntrad av klipp på Tiktok. Nu krävs krafttag mot sociala mediejätten, rapporterar The Guardian .",
+      "link": "https://www.expressen.se/nyheter/varlden/adriana-14-tog-sitt-liv-pekar-ut-tiktoks-ansvar/",
+      "guid": "https://www.expressen.se/nyheter/varlden/adriana-14-tog-sitt-liv-pekar-ut-tiktoks-ansvar/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798593527000
+    },
+    {
+      "title": "Metas AI topp: ”Människor är efterblivna”",
+      "description": "Metas AI-chef handplockades av Mark Zuckerberg. På en konferens i Silicon Valley beskrev han människan som ”efterbliven” – Vi är så efterblivna. Människor är så dumma, säger han i en ljudinspelning som New York Times tagit del av.",
+      "link": "https://www.expressen.se/nyheter/varlden/metas-ai-topp-manniskor-ar-efterblivna/",
+      "guid": "https://www.expressen.se/nyheter/varlden/metas-ai-topp-manniskor-ar-efterblivna/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798591491000
+    },
+    {
+      "title": "Storbrand i turistparadis",
+      "description": "Boende flyttas till skyddsrum på Hawaii",
+      "link": "https://www.expressen.se/tv/nyheter/varlden/turistparadiset-i-lagor",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/turistparadiset-i-lagor",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798588439000
+    },
+    {
+      "title": "34 halshuggna i Moçambique",
+      "description": "34 personer har hittats halshuggna i norra Moçambique. De hade kidnappats från sin katolska kyrka, rapporterar CBS News .",
+      "link": "https://www.expressen.se/nyheter/varlden/34-halshuggna-i-mocambique-/",
+      "guid": "https://www.expressen.se/nyheter/varlden/34-halshuggna-i-mocambique-/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798588297000
+    },
+    {
+      "title": "Nytt blipp-trick tömmer kontot",
+      "description": "Kriminella lurar dig att blippa mobilen och tömmer kontot vid en bankomat. Nu varnar säkerhetsrapporter för en ny typ av banktrojaner. Banktrojaner i mobilen är det snabbast växande hotet mot din plånbok. Enligt en konsumentrapport från Testing Ground Labs utgjorde de hela 52,96 procent av alla upptäckta skadliga Android-paket under första kvartalet 2026. Android står […]",
+      "link": "https://www.dagensps.se/teknik/nytt-blipp-trick-tommer-kontot/",
+      "guid": "https://www.dagensps.se/?p=1706587",
+      "image": "https://images.dagensps.se/app/uploads/2026/12/sumup-unsplash.png",
+      "source": "Dagens PS",
+      "sourceKey": "https://www.dagensps.se/feed",
+      "timestamp": 1798586315000
+    },
+    {
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "description": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1798586290000
+    },
+    {
+      "title": "The “impossible” LED breakthrough that could change everything",
+      "description": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-speed data transmission.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1798585649000
+    },
+    {
+      "title": "Schumacher Bugatti EB110 Supercar",
+      "description": "",
+      "link": "https://uncrate.com/schumacher-bugatti-eb110-supercar/",
+      "guid": "https://uncrate.com/schumacher-bugatti-eb110-supercar/",
+      "image": "https://uncrate.com/assets_c/2026/12/schumacher-bugatti-eb110-supercar-4-thumb-960xauto-194856.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1798585200000
+    },
+    {
+      "title": "Nya strategin för att stoppa Trump",
+      "description": "Demokraterna hade en plan. Sen attackerade Donald Trump Kuba. Nu har en ny strategi tagits fram för hur han ska stoppas, rapporterar WSJ . – Vi avser att använda den, säger tillträdande majoritetsledaren Chuck Schumer.",
+      "link": "https://www.expressen.se/nyheter/varlden/nya-strategin-for--att-stoppa-trump/",
+      "guid": "https://www.expressen.se/nyheter/varlden/nya-strategin-for--att-stoppa-trump/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798584619000
+    },
+    {
+      "title": "Man öppnade brev – flera till sjukhus",
+      "description": "Flera personer har förts till sjukhus – efter att ha öppnat brev. Polisen utreder försök till grov misshandel.",
+      "link": "https://www.expressen.se/nyheter/sverige/man-oppnade-brev-flera-till-sjukhus/",
+      "guid": "https://www.expressen.se/nyheter/sverige/man-oppnade-brev-flera-till-sjukhus/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798584567000
+    },
+    {
+      "title": "Lapo's Non-Alcoholic Citrus Spritz",
+      "description": "",
+      "link": "https://uncrate.com/lapos-non-alcoholic-citrus-spritz/",
+      "guid": "https://uncrate.com/lapos-non-alcoholic-citrus-spritz/",
+      "image": "https://uncrate.com/assets_c/2026/04/lapos-citrus-spritz-11-darkened-thumb-960xauto-190434.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1798583400000
+    },
+    {
+      "title": "Man fick brev med pulver – fördes till sjukhus",
+      "description": "Bostaden avspärrad",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=65ea8098-58db-422e-bb0a-2551f26d4d4d",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=65ea8098-58db-422e-bb0a-2551f26d4d4d",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798583349000
+    },
+    {
+      "title": "Norton Manx R First Edition Motorcycle",
+      "description": "",
+      "link": "https://uncrate.com/norton-manx-r-first-edition-motorcycle/",
+      "guid": "https://uncrate.com/norton-manx-r-first-edition-motorcycle/",
+      "image": "https://uncrate.com/assets_c/2026/12/norton-manx-r-first-edition-motorcycle-7-thumb-960xauto-194853.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1798581600000
+    },
     {
       "title": "Dubbla trafikolyckor på E20",
       "description": "”Är ett stålskelett kvar” • Stor påverkan",
@@ -24,16 +214,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798579737000
     },
     {
-      "title": "Man fick brev med pulver – fördes till sjukhus",
-      "description": "Bostaden avspärrad",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=65ea8098-58db-422e-bb0a-2551f26d4d4d",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=65ea8098-58db-422e-bb0a-2551f26d4d4d",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798579220000
-    },
-    {
       "title": "Stubb till SVT: Allierade borde ha informerats tidigare om första Putin-samtalet",
       "description": "Trots detta vidhåller Stubb att det var ett viktigt samtal. Stubb menar att Putins budskap i det andra samtalet var att undvika eskalering.",
       "link": "https://yle.fi/a/7-10111147?origin=rss",
@@ -52,6 +232,16 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
       "timestamp": 1798578525000
+    },
+    {
+      "title": "Garb: Lights Out",
+      "description": "",
+      "link": "https://uncrate.com/garb-lights-out/",
+      "guid": "https://uncrate.com/garb-lights-out/",
+      "image": "https://uncrate.com/assets_c/2026/12/garb-lights-out-darkened-thumb-960xauto-194863.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1798578000000
     },
     {
       "title": "Jätteaffär i NBA: Superstjärnan Anthony Davis trejdad till Golden State i utbyte mot Draymond Green",
@@ -204,16 +394,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798572499000
     },
     {
-      "title": "Ebba Busch (KD): ”Djupt bekymmersamt”",
-      "description": "Fördömer USA:s attack",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=47f4a648-5c7c-47f9-a65c-f8ae305a0f11",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=47f4a648-5c7c-47f9-a65c-f8ae305a0f11",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798571912000
-    },
-    {
       "title": "Polis och gripen man åtalas – för samma händelse",
       "description": "En berusad man ska ha stretat emot och spottat en polis i ansiktet vid ett omhändertagande. Då uppges polisen ha använt elchockvapen, en stor mängd pepparsprej och dunkat mannens huvud. Nu åtalas både mannen och polisen.",
       "link": "https://www.expressen.se/nyheter/krim/polis-och-gripen-man-atalas-for-samma-handelse/",
@@ -294,16 +474,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798569000000
     },
     {
-      "title": "Pappa utnyttjade sin dotter sexuellt – döms till fängelse",
-      "description": "En man i 60-årsåldern har sexuellt utnyttjat sin dotter sexuellt vid minst 100 tillfällen. Pappan påstår att allt är påhittat – men döms mot sitt nekande till fängelse, skriver Kristianstadsbladet.",
-      "link": "https://www.expressen.se/nyheter/sverige/pappa-utnyttjade-sin-dotter-sexuellt-doms-till-fangelse/",
-      "guid": "https://www.expressen.se/nyheter/sverige/pappa-utnyttjade-sin-dotter-sexuellt-doms-till-fangelse/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798567755000
-    },
-    {
       "title": "OLW lanserar krispiga Triple Crunch",
       "description": "Knaprigt i två smaker OLW verkar vara på väg att släppa lite knaprigare snacks som heter Triple Crunch. Det är Instagram-kontot Matsiktet som har fått syn på påsarna och OLW har själva inte sagt något om nyheten ännu. Snackset ser ut som små gyllene kuddar som verkar vara ihåliga, och det kommer i två varianter. Salt & Umami har gul påse och passar folk som gillar saltade chips men vill ha lite mer smak, medan Hot Chipotle har orange påse samt bjuder på rökig chilismak. Triple Crunch väntas nå butikerna kring vecka 4 nästa år. Påsen ska väga 100 gram och priset är för tillfället inte känt. Läs vidare och kommentera: https://tjock.se/strupen/olw-lanserar-krispiga-triple-crunch/501279/ Läs mer om OLW , Triple Crunch , snack , Matsiktet , Salt & Umami , Hot Chipotle , chips",
       "link": "https://tjock.se/strupen/olw-lanserar-krispiga-triple-crunch/501279/?utm_source=rss&utm_medium=feed",
@@ -342,16 +512,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Dagens PS",
       "sourceKey": "https://www.dagensps.se/feed",
       "timestamp": 1798567150000
-    },
-    {
-      "title": "Risk för regn eller blötsnö årets sista dag",
-      "description": "Snart är det dags att fira in det nya året. Men det blir inget riktigt kalasväder – snarare molnigt, regn, blötsnö eller snö. Först nästa vecka väntas ett högtryck över i stort sett hela landet.",
-      "link": "https://www.expressen.se/nyheter/vader/risk-for-regn-eller-blotsno-arets-sista-dag/",
-      "guid": "https://www.expressen.se/nyheter/vader/risk-for-regn-eller-blotsno-arets-sista-dag/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798565642000
     },
     {
       "title": "Hot Chillys Ski Apparel",
@@ -394,16 +554,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798565230000
     },
     {
-      "title": "Utgav sig för att vara polis – ringt flera samtal till äldre",
-      "description": "Försöker lura äldre • ”Mördare går lös”",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=d6cfa12c-8f26-4826-a971-31ea25940177",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d6cfa12c-8f26-4826-a971-31ea25940177",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798565228000
-    },
-    {
       "title": "Hallon vill inte folk ska ringa – slipper berätta telefonnumret",
       "description": "Mobiloperatören som inte vill att folk ska ringa, behöver inte berätta sitt telefonnummer. Nu har högsta instans slagit fast det. Det kan, naturligtvis, tyckas udda med en mobiloperatör som inte vill att folk ska ringa. Men det är inte samtal i allmänhet som Hallon ogillar. Det är samtal till bolagets kundtjänst man vill undvika. Konsumentombudsmannen, […]",
       "link": "https://www.dagensps.se/foretag/hallon-vill-inte-folk-ska-ringa-slipper-beratta-telefonnumret/",
@@ -412,26 +562,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Dagens PS",
       "sourceKey": "https://www.dagensps.se/feed",
       "timestamp": 1798564222000
-    },
-    {
-      "title": "Kvinnans misstänkta terror mot grannarna",
-      "description": "En kvinna i 50-årsåldern besökte under ett års tid en grannfamilj med både yxa och motorsåg. Hon var ibland utklädd till ett troll och ibland till Hulken – och dottern i familjen beskriver det som en ”skräckfilm”.",
-      "link": "https://www.expressen.se/nyheter/sverige/kvinnans-misstankta--terror-mot-grannarna/",
-      "guid": "https://www.expressen.se/nyheter/sverige/kvinnans-misstankta--terror-mot-grannarna/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798563980000
-    },
-    {
-      "title": "Hårda ord om USA:s Kubaattack i FN:s säkerhetsråd",
-      "description": "USA får hård kritik i FN:s säkerhetsråds extrainkallade möte för attackerna mot Kuba. – Jag fördömer attackerna som ett brott mot internationell lag, säger FN-chefen António Guterres.",
-      "link": "https://www.expressen.se/nyheter/varlden/harda-ord-om-usas-kubaattack-i-fns-sakerhetsrad/",
-      "guid": "https://www.expressen.se/nyheter/varlden/harda-ord-om-usas-kubaattack-i-fns-sakerhetsrad/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798563876000
     },
     {
       "title": "Paulos lämnar för Frosinone",
@@ -484,16 +614,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798563369000
     },
     {
-      "title": "Man gripen – antastade flicka",
-      "description": "Man misstänks ha antastat tonåring",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=10d57402-45ff-4938-b4af-5305bee4da73",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=10d57402-45ff-4938-b4af-5305bee4da73",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798562484000
-    },
-    {
       "title": "Sköt 18 skott mot bostad – döms till 16 års fängelse",
       "description": "Hela familjen var hemma när skotten mot bostaden avlossades. En tidigare ostraffad 18-åring har nu dömts för sex fall av mordförsök och flera andra brott.",
       "link": "https://www.mitti.se/stockholm/upplands-vasby/skot-18-skott-mot-bostad-doms-till-16-ars-fangelse/",
@@ -542,16 +662,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1798561278000
-    },
-    {
-      "title": "Sjukhus i stabsläge på grund av ansträngt läge",
-      "description": "Ansträngt läge – influensa och covid-19",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=99b423fc-aef4-4df6-838e-b5bf04fdbaf7",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=99b423fc-aef4-4df6-838e-b5bf04fdbaf7",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798560270000
     },
     {
       "title": "AI-hotet mot dina pengar: ”Vi får inte vara naiva”",
@@ -642,16 +752,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1798557431000
-    },
-    {
-      "title": "Viktigaste frågan efter brutala dubbelmordet",
-      "description": "Den viktigaste frågan återstår efter dubbelmordet i Tallkrogen. Svaret på den är inte två tonåringar som bara varit i Sverige under kort tid och nu häktats. De ser ut som ytterligare ett par i raden av förbrukningsvaror som inte ens hann få betalt i den cyniska gängvärlden.",
-      "link": "https://www.expressen.se/kronikorer/fredrik-sjoshult/viktigaste-fragan-efter-brutala-dubbelmordet/",
-      "guid": "https://www.expressen.se/kronikorer/fredrik-sjoshult/viktigaste-fragan-efter-brutala-dubbelmordet/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798557281000
     },
     {
       "title": "17-åringen begärdes häktad en vecka före skjutningen",
@@ -844,16 +944,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798553002000
     },
     {
-      "title": "Höstvesborna fick delvis gehör om bullret från Microsofts datacenterbygge",
-      "description": "Nu är allt klart för att börja med sprängning, pålning och bergborrning på tomten där Microsoft bygger ett datacenter i Vasa och Korsholm.",
-      "link": "https://yle.fi/a/7-10111123?origin=rss",
-      "guid": "https://yle.fi/a/7-10111123",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798552994000
-    },
-    {
       "title": "Forskarna: Så kan ditt bankkonto minska risken för skilsmässa",
       "description": "När amerikanska forskare rekryterade 230 förlovade och nygifta par till ett tvåårigt experiment ville de undersöka vilken betydelse bankkontot har för äktenskapet. Resultaten talar till fördel för makar som delar på pengarna. Redan 2022 konstaterade forskning att par med gemensam ekonomi tenderar att vara mer nöjda med sina relationer. Bakom studien stod forskarna Joe Gladstone, […]",
       "link": "https://www.dagensps.se/privatekonomi/forskarna-sa-kan-ditt-bankkonto-minska-risken-for-skilsmassa/",
@@ -874,16 +964,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798552800000
     },
     {
-      "title": "AI:s baksida: Elräkningen kan bli 1 000 kronor dyrare",
-      "description": "Ett enda stort datacenter kan höja hushållens elräkning med 100–1 000 kronor om året. Nu varnar Svenska kraftnät för högre elpriser och pausar beskeden till de största elkunderna. 2027 blir AI-motståndets år. Det spår AI-forskaren Stefan Larsson vid Lunds universitet i en färsk krönika i Affärsvärlden. ”För AI-motståndet är här”, skriver han och uppmanar politikerna […]",
-      "link": "https://www.dagensps.se/bors-finans/ais-baksida-elrakningen-kan-bli-1-000-kronor-dyrare/",
-      "guid": "https://www.dagensps.se/?p=1706506",
-      "image": "https://images.dagensps.se/app/uploads/2026/12/ai-datacenter-dyrare-elrakning.jpg",
-      "source": "Dagens PS",
-      "sourceKey": "https://www.dagensps.se/feed",
-      "timestamp": 1798551870000
-    },
-    {
       "title": "Pinsa med parmaskinka och burrata",
       "description": "En lyxpinsa. Elegant, salt-söt och alltid populär, och extremt enkel eftersom allt toppas efter gräddning. Örtoljan används även till varmrätten, alternativt fungerar färdig pesto utmärkt.",
       "link": "https://alltommat.expressen.se/recept/pinsa-med-parmaskinka-och-burrata/",
@@ -902,16 +982,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1798551520000
-    },
-    {
-      "title": "Borde Anaheim trejda Mikael Granlund? NHL-podden tar tempen på finländska spelarmarknaden",
-      "description": "Mikael Granlund gör sitt livs säsong i Anaheim – borde han få chansen att vinna Stanley Cup ännu i vår?",
-      "link": "https://yle.fi/a/7-10111002?origin=rss",
-      "guid": "https://yle.fi/a/7-10111002",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798551018000
     },
     {
       "title": "Köp ett garage till dina leksaksbilar",
@@ -1145,7 +1215,7 @@ window.KALLRUMMET_NEWS_CACHE = {
     },
     {
       "title": "Nu har SpaceX börjat dela ut aktier till amerikanska barn",
-      "description": "Ska fungera som en startplåt till aktiesparande Några dagar före julafton började SpaceX och Elon Musk dela ut SpaceX-aktier till amerikanska barn, något som Musk tidigare i år uppgav att man skulle göra. Två aktier per barn Aktierna från SpaceX delas ut via så kallade Trump-konton (Trump Accounts), sparkonton som är tänkta att fungera som starten på ett aktiesparande för många av landets yngre. Varje konto får två SpaceX-aktier var, aktier som i skrivande stund värderas till cirka 3200 kronor. Aktierna går inte att sälja direkt utan får som tidigast säljas efter 5 år eller från den 31 december det år barnet fyller 17 år, beroende på vad som inträffar först. Vilka fler skänker pengar? Den amerikanska staten har öppnat cirka 70 miljoner Trump-konton till amerikanska barn och av dessa har än så länge cirka 12 miljoner aktiverats. Bland andra personer och företag somdonerat har eller sagt att man ska donera aktier till Trump-kontona finns Michael och Susan Dell (Dell Technologies), Tom Brown (medgrundare av Anthropic) och Michelle Valentine, Micron Technology, Brad Gerstner (Altimeter Capital), Ray och Barbara Dalio (Dalio Philanthropies) samt Brenda och Frank Slootman. Nicki Minaj är också med Det finns även flera företag som sagt att de kommer att donera aktier eller pengar till sina anställdas barns Trump-konton. Dessutom finns det flera personer som ska donera till Trump-konton på lokal nivå, till exempel till barn födda i särskilt postnummerområde eller som växer upp med fosterföräldrar. Artisten Nicki Minaj ska till exempel ha donerat hundratusentals dollar till Trump-konton som tillhör barn till hennes fans. Läs vidare och kommentera: https://feber.se/samhalle/nu-har-spacex-borjat-dela-ut-aktier-till-amerikanska-barn/501259/ Läs mer om SpaceX , Elon Musk , Trump-konton , aktiesparande , aktie",
+      "description": "Ska fungera som en startplåt till aktiesparande Några dagar före julafton började SpaceX och Elon Musk dela ut SpaceX-aktier till amerikanska barn, något som Musk tidigare i år uppgav att man skulle göra. Två aktier per barn Aktierna från SpaceX delas ut via så kallade Trump-konton (Trump Accounts), sparkonton som är tänkta att fungera som starten på ett aktiesparande för många av landets yngre. Varje konto får två SpaceX-aktier var, aktier som i skrivande stund värderas till cirka 3200 kronor. Aktierna går inte att sälja direkt utan får som tidigast säljas efter 5 år eller från den 31 december det år barnet fyller 17 år, beroende på vad som inträffar först. Vilka fler skänker pengar? Den amerikanska staten har öppnat cirka 70 miljoner Trump-konton till amerikanska barn och av dessa har än så länge cirka 12 miljoner aktiverats. Bland andra personer och företag som har donerat eller sagt att man ska donera aktier till Trump-kontona finns Michael och Susan Dell (Dell Technologies), Tom Brown (medgrundare av Anthropic) och Michelle Valentine, Micron Technology, Brad Gerstner (Altimeter Capital), Ray och Barbara Dalio (Dalio Philanthropies) samt Brenda och Frank Slootman. Nicki Minaj är också med Det finns även flera företag som sagt att de kommer att donera aktier eller pengar till sina anställdas barns Trump-konton. Dessutom finns det flera personer som ska donera till Trump-konton på lokal nivå, till exempel till barn födda i särskilt postnummerområde eller som växer upp med fosterföräldrar. Artisten Nicki Minaj ska till exempel ha donerat hundratusentals dollar till Trump-konton som tillhör barn till hennes fans. Läs vidare och kommentera: https://feber.se/samhalle/nu-har-spacex-borjat-dela-ut-aktier-till-amerikanska-barn/501259/ Läs mer om SpaceX , Elon Musk , Trump-konton , aktiesparande , aktie",
       "link": "https://feber.se/samhalle/nu-har-spacex-borjat-dela-ut-aktier-till-amerikanska-barn/501259/?utm_source=rss&utm_medium=feed",
       "guid": "https://feber.se/samhalle/nu-har-spacex-borjat-dela-ut-aktier-till-amerikanska-barn/501259/?utm_source=rss&utm_medium=feed",
       "image": "",
@@ -1364,16 +1434,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798495200000
     },
     {
-      "title": "Garb: Cool Blue",
-      "description": "",
-      "link": "https://uncrate.com/garb-cool-blue/",
-      "guid": "https://uncrate.com/garb-cool-blue/",
-      "image": "https://uncrate.com/assets_c/2026/12/garb-cool-blue-darkened-thumb-960xauto-194832.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1798491600000
-    },
-    {
       "title": "Dolt tillstånd kan skada dina blodkärl utan att du märker det: Nu visar ny studie att en lätt liten förändring i vardagen kan hjälpa",
       "description": "Forskare vid universitetet i Colorado lät 30 vuxna personer motionera dagligen på två olika sätt. Ett av dem visade sig bibehålla hälsosamma blodsockernivåer.",
       "link": "https://illvet.se/halsa/hogt-blodsocker-kan-skada-dina-blodkarl-utan-att-du-marker-det-nu-visar-ny-studie-att-en-enkel-liten-forandring-i-din-vardag-kan-hjalpa",
@@ -1391,16 +1451,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "image": "",
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1798488000000
-    },
-    {
-      "title": "Crystal Head Vodka Set",
-      "description": "",
-      "link": "https://uncrate.com/crystal-head-vodka-set/",
-      "guid": "https://uncrate.com/crystal-head-vodka-set/",
-      "image": "https://uncrate.com/assets_c/2025/09/crystalhead-3-darkened-thumb-960xauto-185679.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
       "timestamp": 1798488000000
     },
     {
@@ -1442,26 +1492,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Världens Historia",
       "sourceKey": "https://varldenshistoria.se/feed/rss",
       "timestamp": 1798486200000
-    },
-    {
-      "title": "BISSELL FlexClean 2-in-1 Vac and Mop Robot",
-      "description": "",
-      "link": "https://uncrate.com/bissell-flexclean-2-in-1-vac-and-mop-robot/",
-      "guid": "https://uncrate.com/bissell-flexclean-2-in-1-vac-and-mop-robot/",
-      "image": "https://uncrate.com/assets_c/2026/12/bissell-flexclean-1-thumb-960xauto-194501.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1798486189000
-    },
-    {
-      "title": "Amazon x Marvel Echo Dot Doctor Doom Bundle",
-      "description": "",
-      "link": "https://uncrate.com/amazon-x-marvel-echo-dot-doctor-doom-bundle/",
-      "guid": "https://uncrate.com/amazon-x-marvel-echo-dot-doctor-doom-bundle/",
-      "image": "https://uncrate.com/assets_c/2026/12/amazon-x-marvel-echo-dot-doctor-doom-bundle-1-thumb-960xauto-194821.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1798484400000
     },
     {
       "title": "Klassiska krogen bommar igen efter 43 år: ”Man förstår dem”",
@@ -2324,16 +2354,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798045797000
     },
     {
-      "title": "Chokladbakelse – enkelt recept med två ingredienser",
-      "description": "Färdigköpt chokladglass fylls i hålen i en muffinsplåt. När bakelserna ska serveras vänds muffinsformen upp och ned så att kexet blir botten på chokladbakelsen.",
-      "link": "https://alltommat.expressen.se/recept/chokladbakelse-enkelt-recept-med-tva-ingredienser/",
-      "guid": "https://alltommat.expressen.se/recept/chokladbakelse-enkelt-recept-med-tva-ingredienser/",
-      "image": "",
-      "source": "Allt om Mat",
-      "sourceKey": "https://feeds.expressen.se/alltommat/",
-      "timestamp": 1798038290000
-    },
-    {
       "title": "Ljudbok: Hitlers liv och död",
       "description": "Ljudboken ”Hitlers liv och död” ger en djup inblick i Adolf Hitler som människa: allt från hans familjeliv och dagliga vanor till hans skoningslösa och brutala strävan under nazismens storhetstid.",
       "link": "https://varldenshistoria.se/krig/andra-varldskriget/hitler/ljudbok-hitlers-liv-och-dod/",
@@ -2434,26 +2454,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1797998459000
     },
     {
-      "title": "Forskare analyserar Beatles med hjälp av en matematisk formel – och motbevisar en populär myt om världens största band",
-      "description": "Tre forskare har med hjälp av matematik analyserat 90 låtar från The Beatles första år. Resultatet ifrågasätter en utbredd uppfattning om bandets två huvudsakliga låtskrivare.",
-      "link": "https://varldenshistoria.se/kultur/kulturpersonligheter/forskare-analyserar-beatles-med-hjalp-av-en-matematisk-formel-och-motbevisar-en-popular-myt-om-varldens-storsta-band/",
-      "guid": "31c5bd88-d5f7-49d4-b4ca-735546bf4d7b",
-      "image": "https://static.bonniernews.se/ba/76090a06-c63d-438a-91e6-40f80d50c11c.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1797967800000
-    },
-    {
-      "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
-      "description": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1797966531000
-    },
-    {
       "title": "Eating less sugar early in life may protect your mental health for decades",
       "description": "A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting protection against anxiety and depression. People exposed to sugar restrictions throughout their first 1,000 days had substantially lower risks of both conditions and received their first recorded diagnoses years later.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
@@ -2482,16 +2482,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797953832000
-    },
-    {
-      "title": "Överraskande fynd: 1 000 år gammalt evangelium rymde speciellt virus",
-      "description": "En gammal text från Storbritannien visade sig vara mer än bara en kristen klenod. Forskarna, som utvann dna ur det porösa pergamentet, gjorde ett uppseendeväckande fynd.",
-      "link": "https://varldenshistoria.se/vetenskap/overraskande-fynd-1-000-ar-gammalt-evangelium-rymde-speciellt-virus/",
-      "guid": "a3569737-f890-40af-a7bc-2798964c5e9b",
-      "image": "https://static.bonniernews.se/ba/34217f56-cb31-4337-978b-770ed053261c.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1797951600000
     },
     {
       "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
@@ -2702,16 +2692,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797653500000
-    },
-    {
-      "title": "Scientists reveal the hidden cost of losing weight too quickly",
-      "description": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet compared with a more moderate diet. This loss could affect skeletal muscle and vital organs, potentially compromising strength and physical function.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1797599377000
     },
     {
       "title": "HTV: Tack, Nahir! | Om avslutet, karriären och framtiden",
