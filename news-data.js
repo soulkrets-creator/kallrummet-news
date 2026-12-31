@@ -1,8 +1,38 @@
 window.KALLRUMMET_NEWS_CACHE = {
-  "updatedAt": "2026-12-30T23:38:11.607Z",
+  "updatedAt": "2026-12-31T01:29:15.128Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Danielle försvann på julafton – har hittats",
+      "description": "Danielle Weightman försvann på julafton. Nu har 25-åringen hittats vid liv, skriver New York Post som beskriver det som ett ”julmirakel”.",
+      "link": "https://www.expressen.se/nyheter/varlden/danielle-forsvann-pa-julafton-har-hittats/",
+      "guid": "https://www.expressen.se/nyheter/varlden/danielle-forsvann-pa-julafton-har-hittats/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798678507000
+    },
+    {
+      "title": "Bakslag för Trump: ”Fanns aldrig”",
+      "description": "Efter attackerna har Trump försökt övertyga amerikanerna om att Kuba utgör ett hot mot den nationella säkerheten. Men hans egna myndigheter har i över ett år bedömt att önationen inte utgör något sånt hot, uppger en tjänsteman i Trump-administrationen för Politico . – Det fanns aldrig ett samtal om det, säger tjänstemannen.",
+      "link": "https://www.expressen.se/nyheter/varlden/bakslag-for-trump-fanns-aldrig/",
+      "guid": "https://www.expressen.se/nyheter/varlden/bakslag-for-trump-fanns-aldrig/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798674111000
+    },
+    {
+      "title": "Frågade ChatGPT – sen föll han nio meter",
+      "description": "Scott DeCordova ställde en fråga till ChatGPT. Sen föll 41-åringen nio meter och skadade sig allvarligt, skriver Fox News . – Det var mitt fel, säger DeCordova.",
+      "link": "https://www.expressen.se/nyheter/varlden/fragade-chatgpt-sen-foll-han-nio-meter/",
+      "guid": "https://www.expressen.se/nyheter/varlden/fragade-chatgpt-sen-foll-han-nio-meter/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798673983000
+    },
     {
       "title": "Årets som gått med PS Weekend – Takåsar, tryffeltrakter och en Porsche",
       "description": "Mitt 2026 ryms i ordet utsikt. Jag har flyttat till en ny stadsdel och ser numera ut över Stockholms takåsar. Resten av året har till stor del utspelat sig i stallet, där min häst och jag har tränat och utvecklats, med tävling som framtidsutsikt. Utsikter har det också bjudits på vid dukade bord. Det blev […]",
@@ -14,14 +44,14 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798671906000
     },
     {
-      "title": "Danielle försvann på julafton – har hittats",
-      "description": "Danielle Weightman försvann på julafton. Nu har 25-åringen hittats vid liv, skriver New York Post som beskriver det som ett ”julmirakel”.",
-      "link": "https://www.expressen.se/nyheter/varlden/danielle-forsvann-pa-julafton-har-hittats/",
-      "guid": "https://www.expressen.se/nyheter/varlden/danielle-forsvann-pa-julafton-har-hittats/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798671466000
+      "title": "Rimowa Hybrid Peppermint Luggage Collection",
+      "description": "",
+      "link": "https://uncrate.com/rimowa-hybrid-peppermint-luggage-collection/",
+      "guid": "https://uncrate.com/rimowa-hybrid-peppermint-luggage-collection/",
+      "image": "https://uncrate.com/assets_c/2026/12/rimowa-hybrid-peppermint-luggage-collection-3-thumb-960xauto-194880.jpg",
+      "source": "Uncrate",
+      "sourceKey": "https://feeds.feedburner.com/uncrate",
+      "timestamp": 1798671600000
     },
     {
       "title": "Fembarnsmamman dog i julolyckan",
@@ -374,16 +404,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798653600000
     },
     {
-      "title": "Fem män våldtog 14-årig flicka – döms till fängelse",
-      "description": "Fem män döms till långa fängelsestraff för flera våldtäkter mot en 14-årig flicka. De piskade henne, slog henne med en padel, satte på henne ett koppel och filmade sina övergrepp. En av männen, som döms till sju års fängelse, slipper utvisning till Syrien.",
-      "link": "https://www.expressen.se/nyheter/sverige/fem-man-valdtog-14-arig-flicka-doms-till-fangelse/",
-      "guid": "https://www.expressen.se/nyheter/sverige/fem-man-valdtog-14-arig-flicka-doms-till-fangelse/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798653123000
-    },
-    {
       "title": "Camera Coach försvinner från Googles Pixel-telefoner",
       "description": "För få som använde funktionen Google kommer snart att plocka bort funktionen Camera Coach som man introducerade i samband med att Pixel 10 släpptes förra året. Camera Coach är en hjälpfunktion som ger användaren olika kameratips för att fotografierna ska bli så bra som möjligt. Det finns även en AI-funktion som med hjälp av Gemini kan generera olika kreativa idéer och referensbilder baserade på det motiv användaren har framför sig. Väljer användaren en av förslagsbilderna ges steg-för-steg-instruktioner för att ta en liknande bild. Camera Coach finns på Pixel 10- och Pixel 11-telefoner och kommer att försvinna från telefonernas kamerapp den 31 januari 2027. Att funktionen plockas bort beror enligt Google på att den inte användes särskilt mycket. Google har även skickat ut mail till alla berörda Pixel-användare vilket du hittar här nedanför. Läs vidare och kommentera: https://feber.se/mobil/camera-coach-forsvinner-fran-googles-pixel-telefoner/501308/ Läs mer om Google Pixel 10 , Google Pixel 11 , Camera Coach , AI , Gemini , Google Pixel , kamera",
       "link": "https://feber.se/mobil/camera-coach-forsvinner-fran-googles-pixel-telefoner/501308/?utm_source=rss&utm_medium=feed",
@@ -582,16 +602,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1798645224000
-    },
-    {
-      "title": "Tjuvens pinsamma miss – avslöjas av klockan",
-      "description": "Försöker stjäla bankomat – avslöjar sig själva",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/tjuvens-pinsamma-miss-avslojas-av-klockan",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/tjuvens-pinsamma-miss-avslojas-av-klockan",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798645162000
     },
     {
       "title": "Iltalehti: Böter mot krögare som bröt mot coronarestriktioner upphävdes av HD",
@@ -1322,16 +1332,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Uncrate",
       "sourceKey": "https://feeds.feedburner.com/uncrate",
       "timestamp": 1798583400000
-    },
-    {
-      "title": "Garb: Lights Out",
-      "description": "",
-      "link": "https://uncrate.com/garb-lights-out/",
-      "guid": "https://uncrate.com/garb-lights-out/",
-      "image": "https://uncrate.com/assets_c/2026/12/garb-lights-out-darkened-thumb-960xauto-194863.jpg",
-      "source": "Uncrate",
-      "sourceKey": "https://feeds.feedburner.com/uncrate",
-      "timestamp": 1798582500000
     },
     {
       "title": "HTV: Årskrönika 2026 - herrlaget",
