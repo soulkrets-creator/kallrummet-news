@@ -1,8 +1,168 @@
 window.KALLRUMMET_NEWS_CACHE = {
-  "updatedAt": "2026-12-31T19:13:37.574Z",
+  "updatedAt": "2027-01-01T01:44:03.325Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "Vilda utspelet inför året: ”Trump avgår”",
+      "description": "Trump avgår som president under 2027. Så lyder en ”vild förutsägelse” av Saxo Bank. – Han har faktiskt antytt det, säger ekonomen Jan Ludvig Andreassen till norska Dagbladet .",
+      "link": "https://www.expressen.se/nyheter/varlden/vilda-utspelet-infor-aret-trump-avgar/",
+      "guid": "https://www.expressen.se/nyheter/varlden/vilda-utspelet-infor-aret-trump-avgar/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798763453000
+    },
+    {
+      "title": "Bråk på nyårsfest – polis utreder misshandel",
+      "description": "”Verkar som att folk har kommit oinbjudna”",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=25d2e93c-b7e4-4599-8852-7e216266393b",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=25d2e93c-b7e4-4599-8852-7e216266393b",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798760994000
+    },
+    {
+      "title": "Attacken mot Trump: ”Lögner”",
+      "description": "Jämförs med Putin – efter anfallet mot Kuba",
+      "link": "https://www.expressen.se/tv/nyheter/varlden/harda-kritiken-mot-trump-logner",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/harda-kritiken-mot-trump-logner",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798760207000
+    },
+    {
+      "title": "Flera brott med raketer: ”Synnerligen allvarligt”",
+      "description": "Polisen har under nyårsaftonen hanterat flera misstänkta brott med fyrverkerier. Raketer har riktats mot både människor, byggnader – och en polisbil. – Det är synnerligen allvarligt eftersom det i värsta fall kan skada människor riktigt illa, säger polisens presstalesperson Filip Annas.",
+      "link": "https://www.expressen.se/nyheter/sverige/flera-brott-med-raketer-synnerligen-allvarligt/",
+      "guid": "https://www.expressen.se/nyheter/sverige/flera-brott-med-raketer-synnerligen-allvarligt/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798759770000
+    },
+    {
+      "title": "Putin rustar med 4 000 soldater 30 mil från Sverige",
+      "description": "Putin ska skicka 4 000 soldater till Kaliningrad. Det uppger chefen för Natos internationella militärstab. Detta skulle ”avsevärt öka den ryska militära närvaron” i Östersjöområdet, enligt tyska Bild .",
+      "link": "https://www.expressen.se/nyheter/varlden/putin-rustar-med-4-000-soldater-30-mil-fran-sverige/",
+      "guid": "https://www.expressen.se/nyheter/varlden/putin-rustar-med-4-000-soldater-30-mil-fran-sverige/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798759613000
+    },
+    {
+      "title": "Svindlande summan prins William fick ut under året",
+      "description": "Prins Williams inkomst för 2026 har avslöjats. Den uppgick till 293 miljoner kronor, skriver People .",
+      "link": "https://www.expressen.se/nyheter/kungligt/svindlande-summan-prins-william-fick-ut-under-aret/",
+      "guid": "https://www.expressen.se/nyheter/kungligt/svindlande-summan-prins-william-fick-ut-under-aret/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798756734000
+    },
+    {
+      "title": "Skidortens turistlarm: Spara vatten till backarna",
+      "description": "Vattenbrist på sommaren och snöbrist på vintern. Nu uppmanas turister i den kända skidorten att spara vatten. – Bättre att åka skidor och lukta lite än att inte åka skidor alls, säger borgmästaren Karl Näpflin.",
+      "link": "https://www.expressen.se/nyheter/varlden/skidortens-turistlarm-spara-vatten-till-backarna/",
+      "guid": "https://www.expressen.se/nyheter/varlden/skidortens-turistlarm-spara-vatten-till-backarna/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798754852000
+    },
+    {
+      "title": "Kvinna huggen i ryggen",
+      "description": "Misstänkt jagas norr om Stockholm",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=9bbc20a0-824d-40a3-857a-10dbc9d16df4",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=9bbc20a0-824d-40a3-857a-10dbc9d16df4",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798753415000
+    },
+    {
+      "title": "Julie Barnyock försvann – nu är gåtan löst efter 33 år",
+      "description": "18-åriga Julie Barnyock ringde sin pappa. Sedan försvann hon. 33 år senare har mordgåtan lösts, skriver CBS News .",
+      "link": "https://www.expressen.se/nyheter/varlden/julie-barnyock-forsvann-nu-ar-gatan-lost-efter-33-ar/",
+      "guid": "https://www.expressen.se/nyheter/varlden/julie-barnyock-forsvann-nu-ar-gatan-lost-efter-33-ar/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798752013000
+    },
+    {
+      "title": "SMHI varnar för kraftigt snöfall och ishalka",
+      "description": "Ishalka och kraftigt snöfall. Nu varnar SMHI för väder som kan ställa till det ordentligt i nyårstrafiken.",
+      "link": "https://www.expressen.se/nyheter/vader/smhi-varnar-kraftigt-snofall-och-ishalka-/",
+      "guid": "https://www.expressen.se/nyheter/vader/smhi-varnar-kraftigt-snofall-och-ishalka-/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798751584000
+    },
+    {
+      "title": "Polisbil beskjuten med raketer",
+      "description": "Stökigt i Lund • ”Börjar hagla”",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=b4a9846d-0dfa-416c-bb78-930e1e9ac83b",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b4a9846d-0dfa-416c-bb78-930e1e9ac83b",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798749660000
+    },
+    {
+      "title": "”Putins hjärna”: Nästa år blir dödligt",
+      "description": "Han har kallats för ”Putins hjärna”. Nu spår den ryske filosofen Alexander Dugin ett ”helvetesår”. ”Nästa år kommer att bli dödligt”, skriver han på Telegram .",
+      "link": "https://www.expressen.se/nyheter/varlden/-putins-hjarna-nasta-ar-blir-dodligt/",
+      "guid": "https://www.expressen.se/nyheter/varlden/-putins-hjarna-nasta-ar-blir-dodligt/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798749448000
+    },
+    {
+      "title": "SMHI utfärdar gul varning för snöfall",
+      "description": "SMHI utfärdar gul varning",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=f9847f32-9c73-4502-bf93-4f1bf61a2a19",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=f9847f32-9c73-4502-bf93-4f1bf61a2a19",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798747176000
+    },
+    {
+      "title": "Polisen stoppade raketkaos i Helsingfors",
+      "description": "Ungdomar har skjutit raketer bland höghusen i Hertonäs i Helsingfors under veckan. På nyårsaftonen var också finlandssvenska ungdomar där.",
+      "link": "https://yle.fi/a/7-10111218?origin=rss",
+      "guid": "https://yle.fi/a/7-10111218",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798746046000
+    },
+    {
+      "title": "En 10-kilos järnrustning kastar nytt ljus över kinesisk kejsares berömda terrakottaarmé",
+      "description": "Ett team av arkeologer har gjort en ovanlig upptäckt vid kejsar Qin Shi Huangdis mausoleum som ger nya detaljer om den militära utrustningen i Kina för 2 200 år sedan.",
+      "link": "https://varldenshistoria.se/civilisationer/det-gamla-kina/en-10-kilos-jarnrustning-kastar-nytt-ljus-over-kinesisk-kejsares-beromda-terrakottaarme/",
+      "guid": "33e59da7-b5b5-4ec2-bf12-ec5a6f36d2e1",
+      "image": "https://static.bonniernews.se/ba/90942445-9894-43c4-8252-bc28afb0fc61.jpeg?width=600",
+      "source": "Världens Historia",
+      "sourceKey": "https://varldenshistoria.se/feed/rss",
+      "timestamp": 1798745400000
+    },
+    {
+      "title": "Pilotens skräcksekunder – allting går snett",
+      "description": "Passagerarna höll andan • Dramatiska landningen i Kina",
+      "link": "https://www.expressen.se/tv/nyheter/varlden/pilotens-skracksekunder-allting-gar-snett",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/pilotens-skracksekunder-allting-gar-snett",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798744658000
+    },
     {
       "title": "Par på bedrägeriturné – åtalas för springnotor från 13 hotell",
       "description": "I flera månader bodde paret på olika hotell längs Norrlandskusten. Men när notan skulle betalas flydde de fältet – ibland i ambulans. Det enligt åklagaren som nu har åtalat mannen och kvinnan för flera grova bedrägerier. Notan? Över 200 000 kronor.",
@@ -22,26 +182,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
       "timestamp": 1798743808000
-    },
-    {
-      "title": "SMHI utfärdar gul varning för snöfall",
-      "description": "SMHI utfärdar gul varning",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=f9847f32-9c73-4502-bf93-4f1bf61a2a19",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=f9847f32-9c73-4502-bf93-4f1bf61a2a19",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798743559000
-    },
-    {
-      "title": "Kvinna huggen i ryggen",
-      "description": "Misstänkt jagas norr om Stockholm",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=9bbc20a0-824d-40a3-857a-10dbc9d16df4",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=9bbc20a0-824d-40a3-857a-10dbc9d16df4",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798742386000
     },
     {
       "title": "Brand efter fyrverkeri",
@@ -114,16 +254,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798734492000
     },
     {
-      "title": "Turister varnas",
-      "description": "Resebolag drabbat av dataintrång",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=89d48200-a077-45f0-8da0-0aa5fa1e1e9d",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=89d48200-a077-45f0-8da0-0aa5fa1e1e9d",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798733059000
-    },
-    {
       "title": "Nyårslöften delar stockholmarna: ”Har gett upp”",
       "description": "Från heliga löften till gudarna i forntidens Babylonien till förhoppningar om bättre ekonomi, världsfred och att sluta snooza. I dag är traditionen mer personlig än helig – och långt i från självklar för alla.",
       "link": "https://www.mitti.se/stockholm/nyarsloften-delar-stockholmarna-har-gett-upp/",
@@ -164,16 +294,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798732530000
     },
     {
-      "title": "Ica-handlaren beställde 350 julgranar – hamnade i sjön",
-      "description": "Ica-handlaren Andreas Hedberg slog på stort med julgranar. Sen hamnade de med fiskarna i sjön. – Jag kommer absolut inte få vara den som beställer granar nästa år, säger han med ett skratt.",
-      "link": "https://www.expressen.se/nyheter/sverige/ica-handlaren-bestallde-350-julgranar-hamnade-i-sjon/",
-      "guid": "https://www.expressen.se/nyheter/sverige/ica-handlaren-bestallde-350-julgranar-hamnade-i-sjon/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798732223000
-    },
-    {
       "title": "Dataintrång mot FPA:s personal",
       "description": "Dataintrånget berör flera tusen anställda vid Folkpensionsanstalten.",
       "link": "https://yle.fi/a/7-10111217?origin=rss",
@@ -184,36 +304,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798731788000
     },
     {
-      "title": "Sex år efter “Lilla hjärtats” död – vid tolvslaget träder ny lag i kraft",
-      "description": "Treåriga Esmeralda, känd som ”Lilla hjärtat”, hittades död i sitt hem i Norrköping tio månader efter att hon flyttat tillbaka till sina biologiska föräldrar. Fallet väckte starka känslor och hennes mamma dömdes senare för dråp till åtta års fängelse. I veckans avsnitt av Krimrummet berättar Expressens Fredrik Sjöshult, som skrivit boken ”Lilla hjärtat, mamman och pappan”, om sveken från både föräldrarna och samhället och vad de nya lagreglerna innebär.",
-      "link": "https://www.expressen.se/podcast/krimrummet/sex-ar-efter-lilla-hjartats-dod-vid-tolvslaget-trader-ny-lag-i-kraft/",
-      "guid": "https://www.expressen.se/podcast/krimrummet/sex-ar-efter-lilla-hjartats-dod-vid-tolvslaget-trader-ny-lag-i-kraft/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798731313000
-    },
-    {
-      "title": "Vill väcka åtal före 20-årsdagen av ”Maddies” försvinnande",
-      "description": "Nästan 20 år efter Madeleine McCanns försvinnande uppges utredningen vara på väg in i ett avgörande skede, skriver Daily Mail . Brittisk och tysk polis arbetar nu för att kunna väcka åtal mot huvudmisstänkte Christian Brückner före årsdagen den 3 maj.",
-      "link": "https://www.expressen.se/nyheter/varlden/vill-vacka-atal-fore-20-arsdagen-av-maddies-forsvinnande/",
-      "guid": "https://www.expressen.se/nyheter/varlden/vill-vacka-atal-fore-20-arsdagen-av-maddies-forsvinnande/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798730908000
-    },
-    {
-      "title": "Kristersson avslöjar hemliga mötet med C",
-      "description": "Efter många om och men blev det till slut Ulf Kristersson som tillträdde som statsminister. Nu avslöjar han själv delar av det hemliga spelet bakom kulisserna. ”Inga av våra samtal med Centerpartiet läckte ut”, skriver han.",
-      "link": "https://www.expressen.se/nyheter/politik/kristersson-avslojar-hemliga-motet-med-c/",
-      "guid": "https://www.expressen.se/nyheter/politik/kristersson-avslojar-hemliga-motet-med-c/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798729621000
-    },
-    {
       "title": "Grok uppges ha tjuvkikat på Claude",
       "description": "Privata konton ska ha rundat spärrarna Enligt en granskning från The New York Times, som bygger på uppgifter från ett dussintal nuvarande och tidigare anställda, har SpaceX under mer än ett år använt AI-modeller från konkurrenten Anthropic för att förbättra sin egen chattbot, Grok. Man har matat Grok med svar och data från Anthropics Claude för att snabbare förbättra chattbotens förmåga. Metoden kallas destillering och innebär att man tränar en AI-modell på en annan modells utdata för att snappa upp dess kunskaper, något som bryter mot Anthropics användarvillkor. Rapporten beskriver en långvarig konflikt där Anthropic upprepade gånger upptäckt missbruket och spärrat SpaceX tillgång till Claude. SpaceX ingenjörer ska då ha hittat kryphål genom att använda privata konton eller tredjepartstjänster för att dölja sin inte så kosher användning av tjänsten. När Anthropics ledning klagade internt till SpaceX i november ska åtkomsten ha stängts av och flera träningsprojekt för Grok lagts ner. Enligt artikeln har Anthropic nu också säkrat rätten att granska hur SpaceX använder deras modeller framöver. Varken SpaceX eller Anthropic har gett några officiella kommentarer till de specifika anklagelserna. Däremot verkade SpaceX-bossen Elon Musk inte vara helt nöjd med rapporten och i ett inlägg på X kallade han tidningen för en skräppublikation. Läs vidare och kommentera: https://feber.se/internet/grok-uppges-ha-tjuvkikat-pa-claude/501320/ Läs mer om SpaceX , Anthropic , Grok , Claude , Elon Musk , AI",
       "link": "https://feber.se/internet/grok-uppges-ha-tjuvkikat-pa-claude/501320/?utm_source=rss&utm_medium=feed",
@@ -222,16 +312,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1798729200000
-    },
-    {
-      "title": "Putin nyårstalar",
-      "description": "”Vi kommer vinna”",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=d80ca652-00c7-420f-92df-e09c8e86996a",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d80ca652-00c7-420f-92df-e09c8e86996a",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798729160000
     },
     {
       "title": "Östra Södermalm kan få nytt utegym",
@@ -284,16 +364,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798725600000
     },
     {
-      "title": "Gott nytt! De är först ut att fira nytt år",
-      "description": "Än är 2027 inte riktigt här för oss svenskar. Men i andra delar av världen har det nya året redan gjort sitt intåg.",
-      "link": "https://www.expressen.se/nyheter/varlden/gott-nytt-de-ar-forst-ut-att-fira-nytt-ar/",
-      "guid": "https://www.expressen.se/nyheter/varlden/gott-nytt-de-ar-forst-ut-att-fira-nytt-ar/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798724689000
-    },
-    {
       "title": "Polisen ber ögonvittnen höra av sig om misstänkt dråp i Havukoski i Vanda",
       "description": "Östra Nylands polis fick den 31.12 en anmälan om ett grovt våldsbrott i Havukoski i Vanda.",
       "link": "https://yle.fi/a/7-10111214?origin=rss",
@@ -324,26 +394,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798721880000
     },
     {
-      "title": "Misstänkt mord i Övertorneå",
-      "description": "En äldre man har hittats död i Övertorneå i Norrbottens län. En man i 35-årsåldern är gripen misstänkt för mord.",
-      "link": "https://www.expressen.se/nyheter/sverige/misstankt-mord-i-overtornea/",
-      "guid": "https://www.expressen.se/nyheter/sverige/misstankt-mord-i-overtornea/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798721796000
-    },
-    {
-      "title": "Krigshotet mot Trump: ”Är redo”",
-      "description": "Svaret till USA efter nya attackplanerna",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/krigshotar-trump-efter-nya-attackuppgifterna-",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/krigshotar-trump-efter-nya-attackuppgifterna-",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798721771000
-    },
-    {
       "title": "Så olika är fyrverkerireglerna i Norden – stopp för raket med styrpinne i Sverige och Norge",
       "description": "Finland är tillåtande när det gäller större fyrverkerier",
       "link": "https://yle.fi/a/7-10111196?origin=rss",
@@ -354,26 +404,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798721432000
     },
     {
-      "title": "Här är Sveriges nya spionchef – och hans första ord om uppdraget",
-      "description": "Han lämnar diplomatins öppna värld för underrättelsetjänstens skuggor. Toppdiplomaten Andreas von Beckerath, 55, blir nu chef för Sveriges nya spionmyndighet Und, en roll som i filmens värld liknats vid ”M” i James Bond. Han får därmed det formella ansvaret för hemliga medarbetare som arbetar under falsk identitet utomlands. Deras uppdrag: Värva spioner. – Jag är hedrad, men också ödmjuk inför ansvaret, säger han om nya jobbet.",
-      "link": "https://www.expressen.se/nyheter/sverige/har-ar-sveriges-nya-spionchef-och-hans-forsta-ord-om-uppdraget/",
-      "guid": "https://www.expressen.se/nyheter/sverige/har-ar-sveriges-nya-spionchef-och-hans-forsta-ord-om-uppdraget/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798721206000
-    },
-    {
-      "title": "Kusliga fyndet förbryllar i Norge",
-      "description": "Vandrarna larmade polisen direkt",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/kusliga-upptackten-i-norge",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/kusliga-upptackten-i-norge",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798720365000
-    },
-    {
       "title": "Quiz: Vad minns du av Sundbybergs nyhetsår 2026?",
       "description": "Vad fort det gick – och vad mycket som hanns med! Minns du allt? Testa dina kunskaper om Sundbybergsåret i Mitt i:s nyårsquiz. Tio frågor, rätt svar längst ner. Men passa dig för att tjuvkika, för då kommer inte tomten.",
       "link": "https://www.mitti.se/stockholm/sundbyberg/quiz-vad-minns-du-av-sundbybergs-nyhetsar-2026/",
@@ -382,16 +412,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1798719180000
-    },
-    {
-      "title": "JUST NU: Man död",
-      "description": "Misstänkt mord i Övertorneå • En gripen",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=00787183-1456-4f77-809c-6f7ab2907bce",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=00787183-1456-4f77-809c-6f7ab2907bce",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798718571000
     },
     {
       "title": "Svenska Teatern firar 200 år av teater med deltagande i Lux Helsinki",
@@ -682,16 +702,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1798708061000
-    },
-    {
-      "title": "Så sårbart är Finland om Östersjön blir en högriskzon",
-      "description": "Finlands livsviktiga sjöfart rullar på som vanligt. Men om säkerhetsläget på Östersjön förvärras dramatiskt kan ett möte i London avgöra om fartyg alls har råd att segla hit.",
-      "link": "https://yle.fi/a/7-10110309?origin=rss",
-      "guid": "https://yle.fi/a/7-10110309",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798707822000
     },
     {
       "title": "Falskt eller fakta: Går det att se fyrverkerier från rymden?",
