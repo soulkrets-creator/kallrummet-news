@@ -1,8 +1,208 @@
 window.KALLRUMMET_NEWS_CACHE = {
-  "updatedAt": "2027-01-01T19:12:47.581Z",
+  "updatedAt": "2027-01-02T01:45:34.239Z",
   "feedCount": 12,
   "sourceCount": 12,
   "items": [
+    {
+      "title": "A natural molecule could help you lose weight without losing the joy of eating",
+      "description": "Researchers have uncovered a previously unknown appetite-regulating system that could lead to weight-loss drugs with fewer side effects than Ozempic and Wegovy. A naturally occurring peptide called BRP3 helped obese mice lose 10% of their body weight in just two weeks without making food appear less rewarding.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
+      "guid": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
+      "image": "",
+      "source": "ScienceDaily",
+      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
+      "timestamp": 1798851777000
+    },
+    {
+      "title": "Skräcken i skyddsrummet i Israel: ”Jag är rädd”",
+      "description": "TEL AVIV. Robotlarmet går över hela Israel natten till lördagen. Kraftiga smällar hörs i Tel Aviv utanför skyddsrummet där Expressens utsände befinner sig. – Jag är rädd, det var fruktansvärt under kriget förra året, säger Danielle Naiberg, 28.",
+      "link": "https://www.expressen.se/nyheter/varlden/skracken-i-skyddsrummet-i-israel-jag-ar-radd/",
+      "guid": "https://www.expressen.se/nyheter/varlden/skracken-i-skyddsrummet-i-israel-jag-ar-radd/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798849822000
+    },
+    {
+      "title": "Iran utlovar ”förkrossande” svar på attackerna",
+      "description": "Irans militär utlovar ett ”förkrossande och beslutsamt” svar på attackerna. Man varnar USA och Israel för att ”inte ha lärt sig läxan av det förflutna”, skriver Telegraph .",
+      "link": "https://www.expressen.se/nyheter/varlden/iran-utlovar-forkrossande-svar-pa-attackerna/",
+      "guid": "https://www.expressen.se/nyheter/varlden/iran-utlovar-forkrossande-svar-pa-attackerna/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798849092000
+    },
+    {
+      "title": "USA och Israel anföll Iran",
+      "description": "Vi följer läget i Mellanöstern i den här uppdaterade artikeln.",
+      "link": "https://yle.fi/a/7-10111237?origin=rss",
+      "guid": "https://yle.fi/a/7-10111237",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798846384000
+    },
+    {
+      "title": "Flera skadade efter explosion i New York",
+      "description": "Lastbil exploderade på Manhattan",
+      "link": "https://www.expressen.se/tv/nyheter/varlden/flera-skadade-efter-explosion-i-new-york-",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/flera-skadade-efter-explosion-i-new-york-",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798844793000
+    },
+    {
+      "title": "USA och Israel har attackerat Iran",
+      "description": "USA och Israel attackerar Iran. Explosioner har hörts på flera platser i landet. Trump beskriver det som ”en attack av ett slag som sällan har skådats i modern tid”. Målet uppges vara att döda Irans högste ledare ayatolla Mojtaba Khamenei.",
+      "link": "https://www.expressen.se/nyheter/varlden/explosioner-i-iran/",
+      "guid": "https://www.expressen.se/nyheter/varlden/explosioner-i-iran/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798843928000
+    },
+    {
+      "title": "Malta chockhöjer turistskatten – upp till 567 procent",
+      "description": "Den som planerar en semester på Malta får vara beredd att gräva djupare i plånboken. Från och med i dag höjer semesterön turistskatten med upp till 567 procent.",
+      "link": "https://www.expressen.se/nyheter/varlden/malta-chockhojer-turistskatten-upp-till-567-procent/",
+      "guid": "https://www.expressen.se/nyheter/varlden/malta-chockhojer-turistskatten-upp-till-567-procent/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798843595000
+    },
+    {
+      "title": "”Making a Murderer”-mannen Brendan Dasseys straff minskas",
+      "description": "Brendan Dassey blev känd över hela världen via Netflix-dokumentären ”Making a murderer”. Nu minskas hans straff, skriver PBS .",
+      "link": "https://www.expressen.se/noje/making-a-murderer-mannen-brendan-dasseys-straff-minskas/",
+      "guid": "https://www.expressen.se/noje/making-a-murderer-mannen-brendan-dasseys-straff-minskas/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798843404000
+    },
+    {
+      "title": "Trump rasar efter ”porr”-anklagelsen",
+      "description": "”Porr”-bråk i Maga-lägret. Den tidigare Trumpallierade Tucker Carlson hävdar att presidenten regelbundet förses med vad han kallar ”grafisk krigspornografi”. Nu slår Donald Trump tillbaka.",
+      "link": "https://www.expressen.se/nyheter/varlden/trump-rasar-efter-porr-anklagelsen/",
+      "guid": "https://www.expressen.se/nyheter/varlden/trump-rasar-efter-porr-anklagelsen/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798840528000
+    },
+    {
+      "title": "Bisarra händelsen: Huset dyker upp vid landningsbanan",
+      "description": "Bisarra händelsen • Husbåten dyker upp vid flygplatsen",
+      "link": "https://www.expressen.se/tv/nyheter/varlden/bisarra-bilderna-husbat-pa-landningsbanan",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/bisarra-bilderna-husbat-pa-landningsbanan",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798839801000
+    },
+    {
+      "title": "Mary Bells brott chockade hela landet – hon är nu död",
+      "description": "Mary Bells brott ”chockade hela landet”, enligt The Standard . Nu har hon dött vid 69 års ålder. – Mary Bell var som min värsta mardröm i hela mitt liv, säger systern till ett av Bells offer.",
+      "link": "https://www.expressen.se/nyheter/varlden/mary-bells-brott-chockade-hela-landet-hon-ar-nu-dod/",
+      "guid": "https://www.expressen.se/nyheter/varlden/mary-bells-brott-chockade-hela-landet-hon-ar-nu-dod/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798839650000
+    },
+    {
+      "title": "Här är bilmärket som trendar",
+      "description": "Flera klassiska bilmärken backar i Sollentuna, samtidigt som nya tar plats i kommunens bilpark. Ett märke sticker ut.",
+      "link": "https://www.mitti.se/stockholm/sollentuna/har-ar-bilmarket-som-trendar-i-sollentuna/",
+      "guid": "1e076853-4e28-4d2e-9a1b-2e88c5d2c5d2",
+      "image": "https://static.bonniernews.se/ba/750a16c9-c2ed-411e-a231-798195e13ea0.jpeg?width=600",
+      "source": "Mitti",
+      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
+      "timestamp": 1798838927000
+    },
+    {
+      "title": "Mysteriet: Vem är kvinnan på bilden?",
+      "description": "För fyra år sedan hittades en död kvinna i Colorado. Än i dag vet polisen inte vem hon är. Nu offentliggörs flera bilder på hur kvinnan kan ha sett ut – i hopp om att lösa mysteriet.",
+      "link": "https://www.expressen.se/nyheter/varlden/mysteriet-vem-ar-kvinnan-pa-bilden/",
+      "guid": "https://www.expressen.se/nyheter/varlden/mysteriet-vem-ar-kvinnan-pa-bilden/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798836824000
+    },
+    {
+      "title": "Kvinna svårt skadad i brand",
+      "description": "Tre personer till sjukhus",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=3d3c4618-f444-4835-8ace-b5a1b2ecaf62",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3d3c4618-f444-4835-8ace-b5a1b2ecaf62",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798836136000
+    },
+    {
+      "title": "Kökrock på E20",
+      "description": "”Väldigt, väldigt halt”",
+      "link": "https://www.expressen.se/nyheter/sverige/kokrock-pa-e20/",
+      "guid": "https://www.expressen.se/nyheter/sverige/kokrock-pa-e20/",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798835991000
+    },
+    {
+      "title": "Vilken är den hetaste filmen eller serien 2026?",
+      "description": "Perfekt syssla för en nyårsdag i soffan God fortsättning! I kväll är det popkulturens tur i Hetast 2026. Det blev ett år med stora filmer. Christopher Nolan tog sig an The Odyssey, Spider-Man drog in över två miljarder dollar och Star Wars kom tillbaka till biograferna. Hemma i soffan fick vi samtidigt mer drakar från Westeros. Du får två filmer eller serier i taget och väljer din favorit. Vinnarna möts sedan i nästa omgång, tills bara en av de 16 är kvar. Efteråt ser du vad alla andra har röstat på. Spela här nedanför eller på vår lilla specialsida , där du också hittar de tidigare delarna. I morgon klockan 21 öppnar den sista delen: vetenskap och AI. Läs vidare och kommentera: https://feber.se/vilken-ar-den-hetaste-filmen-eller-serien-2026/501269/ Läs mer om årets bästa filmer , årets bästa serier , Feber , hetast2026 , hetast",
+      "link": "https://feber.se/vilken-ar-den-hetaste-filmen-eller-serien-2026/501269/?utm_source=rss&utm_medium=feed",
+      "guid": "https://feber.se/vilken-ar-den-hetaste-filmen-eller-serien-2026/501269/?utm_source=rss&utm_medium=feed",
+      "image": "",
+      "source": "Feber",
+      "sourceKey": "https://feber.se/rss/",
+      "timestamp": 1798833600000
+    },
+    {
+      "title": "Brasilianske fotbollspelaren Arthur Sales död efter olycka på träning",
+      "description": "Arthur Sales omkom efter att ha ådragit sig en huvudskada på träning. Mamelodi Sundowns-spelaren blev 24 år gammal.",
+      "link": "https://yle.fi/a/7-10111236?origin=rss",
+      "guid": "https://yle.fi/a/7-10111236",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798832622000
+    },
+    {
+      "title": "Hundar hjälper museum att reda ut fel i samlingen – hittade tidigare okända indianben",
+      "description": "Forskare lät två hundar undersöka lådor med hundratals benfragment från arkeologiska utgrävningar. Resultatet kan få stor betydelse för USA:s ursprungsbefolkning.",
+      "link": "https://varldenshistoria.se/samhalle/amerikas-historia/hundar-hjalper-museum-att-reda-ut-fel-i-samlingen-hittade-tidigare-okanda-indianben/",
+      "guid": "6e44c51f-0515-482e-a469-b2a818d4a021",
+      "image": "https://static.bonniernews.se/ba/7d79817c-6d23-49c0-9e73-3dbdcc068264.jpeg?width=600",
+      "source": "Världens Historia",
+      "sourceKey": "https://varldenshistoria.se/feed/rss",
+      "timestamp": 1798831800000
+    },
+    {
+      "title": "Oväntad dramatik för norska tränaren under backveckan: ”Trodde jag skulle dö”",
+      "description": "Vindförhållandena bjöd på extra utmaningar för backhopparna i Garmisch-Partenkirchen. För tränaren Rune Velta var det nära att sluta riktigt illa.",
+      "link": "https://yle.fi/a/7-10111235?origin=rss",
+      "guid": "https://yle.fi/a/7-10111235",
+      "image": "",
+      "source": "Svenska Yle",
+      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
+      "timestamp": 1798831397000
+    },
+    {
+      "title": "Frederiksen: Ryssland kommer angripa Europa igen",
+      "description": "Danska statsministerns varning om Putin",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=2d59e3cc-4119-4d71-b186-55f841435b44",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=2d59e3cc-4119-4d71-b186-55f841435b44",
+      "image": "",
+      "source": "Expressen Nyheter",
+      "sourceKey": "https://feeds.expressen.se/nyheter/",
+      "timestamp": 1798831084000
+    },
     {
       "title": "Laura Kangasniemi siktar på EM med ny häst",
       "description": "Pararyttaren Laura Kangasniemi har en ny häst som hon köpt i Tyskland.",
@@ -32,16 +232,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Expressen Nyheter",
       "sourceKey": "https://feeds.expressen.se/nyheter/",
       "timestamp": 1798829464000
-    },
-    {
-      "title": "Frederiksen: Ryssland kommer angripa Europa igen",
-      "description": "Danska statsministerns varning om Putin",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=2d59e3cc-4119-4d71-b186-55f841435b44",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=2d59e3cc-4119-4d71-b186-55f841435b44",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798827385000
     },
     {
       "title": "Längdåkarna fick offra nattsömnen efter snöovädret – Yles expert Krista Pärmäkoski har aldrig upplevt något liknande",
@@ -144,16 +334,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798822680000
     },
     {
-      "title": "Närmare 300 personer fast på färja",
-      "description": "”Försöker få loss fartyget”",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=6592d6ca-977a-4f5f-9422-7589e01b9062",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=6592d6ca-977a-4f5f-9422-7589e01b9062",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798822637000
-    },
-    {
       "title": "E4 avstängd efter olycka",
       "description": "Två drabbade",
       "link": "https://www.expressen.se/nyheter/vader/direktrapport-folj-laget-i-nyarstrafiken/?post=21031be7-16a0-4da7-97f7-e282fabe886f",
@@ -182,16 +362,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1798819200000
-    },
-    {
-      "title": "Person hittad död",
-      "description": "Misstänkt mord – man anhållen",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=f18b40df-4701-4218-aeee-21159a107a35",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=f18b40df-4701-4218-aeee-21159a107a35",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798817497000
     },
     {
       "title": "Invig året med skratt på Scalateatern",
@@ -234,16 +404,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798816140000
     },
     {
-      "title": "Hon jagas – efter frys- attackerna",
-      "description": "I november hackades kylar och frysar i Europa, bland annat i Sverige. Ica- och Coop-butiker fick slänga mat för miljoner efter att frysarnas temperaturer höjts till uppemot 80 grader. Nu jagas Olga Evstratova, 23, i hela Europa.",
-      "link": "https://www.expressen.se/nyheter/varlden/hon-jagas-efter-frys--attackerna/",
-      "guid": "https://www.expressen.se/nyheter/varlden/hon-jagas-efter-frys--attackerna/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798816006000
-    },
-    {
       "title": "A natural compound in green tea may help build muscle and fight fat",
       "description": "Scientists have discovered that a powerful compound in green tea may activate a hidden gut-brain signaling pathway that regulates metabolism, appetite, and muscle growth. Animal experiments suggest this mechanism could help control blood sugar, limit weight gain, and even mimic certain benefits of exercise.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261218221248.htm",
@@ -262,16 +422,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Feber",
       "sourceKey": "https://feber.se/rss/",
       "timestamp": 1798815600000
-    },
-    {
-      "title": "Vulkanen får utbrott – då sker det sanslösa",
-      "description": "Dubbla fenomenen – samtidigt",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/vulkanen-far-utbrott-da-sker-det-sanslosa",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/vulkanen-far-utbrott-da-sker-det-sanslosa",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798815449000
     },
     {
       "title": "Sex av tio klarar nyårslöftet – svensk studie: ”Oförtjänt dåligt rykte”",
@@ -324,16 +474,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798813581000
     },
     {
-      "title": "Första bebisarna 2027: ”Grattis”",
-      "description": "Vid tolvslaget ringdes det nya året in. Fyra minuter senare föddes Lan Phams och Torbjörn Karlssons son. Han blev en av de första att få 2027 som födelseår.",
-      "link": "https://www.expressen.se/nyheter/sverige/forsta-bebisarna-2027-grattis/",
-      "guid": "https://www.expressen.se/nyheter/sverige/forsta-bebisarna-2027-grattis/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798813362000
-    },
-    {
       "title": "Recension: I Play Rocky är en rungande knockout!",
       "description": "Filmen om hur Sylvester Stallone tog filmvärlden med storm 1976 är vinterns charmigaste biopaket. Och Anthony Ippolito är perfekt i huvudrollen. Punkt.",
       "link": "https://yle.fi/a/7-10109503?origin=rss",
@@ -384,16 +524,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798811906000
     },
     {
-      "title": "Ett år sen tragedin i Schweiz – ”rätt till rättvisa”",
-      "description": "Det har gått ett år sedan den katastrofala branden i Crans-Montana i Schweiz. 41 människor, majoriteten tonåringar och unga vuxna, miste livet och ett hundratal skadades – men ännu har ingen dömts för händelsen. – Ni har rätt till sanningen, ni har rätt till rättvisa, säger Schweiz president Ignazio Cassis.",
-      "link": "https://www.expressen.se/nyheter/varlden/ett-ar-sen-tragedin-i-schweiz-ratt-till-rattvisa/",
-      "guid": "https://www.expressen.se/nyheter/varlden/ett-ar-sen-tragedin-i-schweiz-ratt-till-rattvisa/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798810810000
-    },
-    {
       "title": "Alkohol hem till dörren och färre orter med körprov – här är tio saker som ändras år 2027",
       "description": "Det nya året för med sig flera förändringar. Du får byta vårdcentral oftare, begära uppgifter om medellöner på din arbetsplats och taxibilar får gröna skyltar.",
       "link": "https://yle.fi/a/7-10111231?origin=rss",
@@ -402,16 +532,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1798810483000
-    },
-    {
-      "title": "Man begärs häktad för attack mot politiker i Bollnäs",
-      "description": "Politiker angripen i Bollnäs",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=fae75155-17ff-4119-a613-90abc3b0b698",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=fae75155-17ff-4119-a613-90abc3b0b698",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798810292000
     },
     {
       "title": "Så energioptimerar du ditt hus",
@@ -444,16 +564,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798808021000
     },
     {
-      "title": "Direktrapport: Följ läget i nyårstrafiken",
-      "description": "SMHI snövarnar och det har skett flera olyckor. Här direktrapporterar Expressen om läget i nyårstrafiken.",
-      "link": "https://www.expressen.se/nyheter/vader/direktrapport-folj-laget-i-nyarstrafiken/",
-      "guid": "https://www.expressen.se/nyheter/vader/direktrapport-folj-laget-i-nyarstrafiken/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798807944000
-    },
-    {
       "title": "Porschen var polisbil i Nederländerna – säljs nu för 5,15 miljoner",
       "description": "En före detta nederländsk polisbil sticker ut på den europeiska samlarmarknaden. En Porsche 911 från 1990 säljs efter en omfattande restaurering för motsvarande drygt fem miljoner kronor. Då och då går gamla polisbilar ut på auktion – i september 2026 såldes en Volvo 244, fortfarande i polisens färger, för 110 000 kronor på Bilweb Auctions. […]",
       "link": "https://www.dagensps.se/motor/nederlandska-polisens-porsche-till-salu-kostar-515-miljoner-kronor/",
@@ -462,16 +572,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Dagens PS",
       "sourceKey": "https://www.dagensps.se/feed",
       "timestamp": 1798807800000
-    },
-    {
-      "title": "Caroline Thompson död – skrev ”Edward Scissorhands”",
-      "description": "Manusförfattaren och regissören Caroline Thompson är död, rapporterar The Hollywood Reporter .",
-      "link": "https://www.expressen.se/noje/film/caroline-thompson-dod-skrev-edward-scissorhands/",
-      "guid": "https://www.expressen.se/noje/film/caroline-thompson-dod-skrev-edward-scissorhands/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798807514000
     },
     {
       "title": "Google, Meta och TikTok får nej – autoplay stoppas för barn",
@@ -504,26 +604,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798804800000
     },
     {
-      "title": "Risk för snökaos i trafiken: ”Stålsätt dig”",
-      "description": "Ett kraftigt snöfall har dragit in över Mellansverige. SMHI och polisen varnar för dåligt väglag. – Stålsätt dig och ha mycket framförhållning om du ska ge dig ut i trafiken, säger meteorologen Erik Höjgård-Olsen.",
-      "link": "https://www.expressen.se/nyheter/vader/risk-for-snokaos-i-trafikenstalsatt-dig/",
-      "guid": "https://www.expressen.se/nyheter/vader/risk-for-snokaos-i-trafikenstalsatt-dig/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798803861000
-    },
-    {
-      "title": "Här är bilmärket som trendar",
-      "description": "Flera klassiska bilmärken backar i Sollentuna, samtidigt som nya tar plats i kommunens bilpark. Ett märke sticker ut.",
-      "link": "https://www.mitti.se/stockholm/sollentuna/har-ar-bilmarket-som-trendar-i-sollentuna/",
-      "guid": "1e076853-4e28-4d2e-9a1b-2e88c5d2c5d2",
-      "image": "https://static.bonniernews.se/ba/750a16c9-c2ed-411e-a231-798195e13ea0.jpeg?width=600",
-      "source": "Mitti",
-      "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
-      "timestamp": 1798803420000
-    },
-    {
       "title": "Tyresö får ett näringslivsråd",
       "description": "Tyresö ska få ett näringslivsråd. Politiker, tjänstepersoner och företag ska ingå.",
       "link": "https://www.mitti.se/stockholm/tyreso/tyreso-far-ett-naringslivsrad/",
@@ -532,16 +612,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Mitti",
       "sourceKey": "https://www.mitti.se/rss-6.8.0.0.e70d15cb3c",
       "timestamp": 1798802220000
-    },
-    {
-      "title": "Zelenskyjs raseri",
-      "description": "Ilskna utspelet: ”Fullständigt galna”",
-      "link": "https://www.expressen.se/tv/nyheter/varlden/dolda-kangan-mot-usa-och-musk--under-zelenskyjs-nyarstal",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/dolda-kangan-mot-usa-och-musk--under-zelenskyjs-nyarstal",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798802195000
     },
     {
       "title": "Unga britter blir nu utan cigg för alltid",
@@ -612,16 +682,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Svenska Yle",
       "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
       "timestamp": 1798798994000
-    },
-    {
-      "title": "Vilken pizza äter du i dag? Skicka in din bild!",
-      "description": "Pizza är ett populärt val under nyårsdagen. Vad äter du i dag? Dela med dig av din bakismat.",
-      "link": "https://www.expressen.se/nyheter/sverige/vilken-pizza-ater-du-i-dag-skicka-in-din-bild-/",
-      "guid": "https://www.expressen.se/nyheter/sverige/vilken-pizza-ater-du-i-dag-skicka-in-din-bild-/",
-      "image": "",
-      "source": "Expressen Nyheter",
-      "sourceKey": "https://feeds.expressen.se/nyheter/",
-      "timestamp": 1798798332000
     },
     {
       "title": "Payday 3 är nu gratis på Epic Games Store",
@@ -824,16 +884,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798784491000
     },
     {
-      "title": "Carolina gick ut ur succéåret med flaggan i topp – Sebastian Ahos mål blev ett för historieböckerna",
-      "description": "Carolina Hurricanes stängde ner 2026 med en 5–3-seger över Detroit Red Wings. Sebastian Aho punkterade matchen med en fullträff i tom bur.",
-      "link": "https://yle.fi/a/7-10111222?origin=rss",
-      "guid": "https://yle.fi/a/7-10111222",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798784406000
-    },
-    {
       "title": "Snickersdadlar",
       "description": "Fyllda dadlar. Så goda och enkla att göra. Passar perfekt att förvara i frysen och ta fram när man är riktigt sugen på något gott!",
       "link": "https://alltommat.expressen.se/recept/snickersdadlar/",
@@ -842,26 +892,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Allt om Mat",
       "sourceKey": "https://feeds.expressen.se/alltommat/",
       "timestamp": 1798783920000
-    },
-    {
-      "title": "Nyårsmusiktest: Med vilken låt blev Psy historisk och på vilket album sjöng Abba Happy New Year?",
-      "description": "För att fira det nya året 2027 – och framförallt årets första musiktest – är det musik med partystämning som gäller i veckans quiz!",
-      "link": "https://yle.fi/a/7-10111177?origin=rss",
-      "guid": "https://yle.fi/a/7-10111177",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798783216000
-    },
-    {
-      "title": "Nu byts telefonnumret du ska ringa för att få FPA-taxi i Österbotten",
-      "description": "Från 1 januari 2027 kan man välja mellan två serviceproducenter för FPA-taxi. Den som brukar åka med en bekant chaufför ska kolla att chauffören fortsätter.",
-      "link": "https://yle.fi/a/7-10110548?origin=rss",
-      "guid": "https://yle.fi/a/7-10110548",
-      "image": "",
-      "source": "Svenska Yle",
-      "sourceKey": "https://svenska.yle.fi/rss/senaste-nytt",
-      "timestamp": 1798783214000
     },
     {
       "title": "10 stockholmsklassiker som fyller jämnt 2027",
@@ -1432,16 +1462,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "Uncrate",
       "sourceKey": "https://feeds.feedburner.com/uncrate",
       "timestamp": 1798651700000
-    },
-    {
-      "title": "En liten titt på The Beekeeper 2",
-      "description": "Ny Jason Statham-rulle kommer nästa månad Snart är det dags för uppföljaren till The Beekeeper , filmen där Jason Statham slaktade pensionärsbedragare, och inför det har Amazon MGM Studios släppt ett klipp där man berättar lite mer om den. I The Beekeeper 2 kommer den före detta lönnmördaren Adam Clay (Jason Statham) att fortsätta sin jakt på människor som han anser har begått oförrätter mot honom, något som leder till en konflikt med organisationen som han tidigare arbetade för. The Beekeeper 2 går upp på svenska biografer den 15 januari. Nedan snackar några av skådespelarna som medverkar i filmen om den. Läs vidare och kommentera: https://feber.se/film/en-liten-titt-pa-the-beekeeper-2/501296/ Läs mer om The Beekeeper 2 , Jason Statham , Amazon MGM Studios , film , The Beekeeper , Adam Clay",
-      "link": "https://feber.se/film/en-liten-titt-pa-the-beekeeper-2/501296/?utm_source=rss&utm_medium=feed",
-      "guid": "https://feber.se/film/en-liten-titt-pa-the-beekeeper-2/501296/?utm_source=rss&utm_medium=feed",
-      "image": "",
-      "source": "Feber",
-      "sourceKey": "https://feber.se/rss/",
-      "timestamp": 1798650000000
     },
     {
       "title": "Formlabs Form Studio 1 3D Printer",
@@ -2444,16 +2464,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "timestamp": 1798282800000
     },
     {
-      "title": "Ny studie: Speciell neandertalargen skyddar oss mot schizofreni",
-      "description": "Våra förfäder fick barn med neandertalare för tiotusentals år sedan. Nu har forskare hittat ett genetiskt arv som kan ha en oväntad fördel.",
-      "link": "https://varldenshistoria.se/stenalder/ny-studie-speciell-neandertalargen-skyddar-oss-mot-schizofreni/",
-      "guid": "54a12a72-fbac-471f-8b27-b97f9d48bc97",
-      "image": "https://static.bonniernews.se/ba/69fca436-faf5-417f-b4e1-36301119d95b.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1798227000000
-    },
-    {
       "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
       "description": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care alone. They also experienced improved cardiovascular fitness, fewer hospital admissions, and a reduced need for heart rhythm procedures.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
@@ -2472,16 +2482,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1798188985000
-    },
-    {
-      "title": "Jackpot: Studenter gjorde spektakulära romerska fynd under allra första utgrävningsveckan",
-      "description": "Ett team förstaårsstudenter från Newcastle University vann stort när de grävde ner i marken i Northumberland och hittade en guldkedja, ädelstenar med Jupiter-motiv och föremål med inskriptioner.",
-      "link": "https://varldenshistoria.se/kultur/arkeologi/jackpot-studenter-gjorde-spektakulara-romerska-fynd-under-allra-forsta-utgravningsveckan/",
-      "guid": "9a2ee51b-28ce-463b-a623-af016e27d12a",
-      "image": "https://static.bonniernews.se/ba/14b44f1e-c8d1-4aa5-8de4-28c914ebfcc0.jpeg?width=600",
-      "source": "Världens Historia",
-      "sourceKey": "https://varldenshistoria.se/feed/rss",
-      "timestamp": 1798171200000
     },
     {
       "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
@@ -2692,16 +2692,6 @@ window.KALLRUMMET_NEWS_CACHE = {
       "source": "ScienceDaily",
       "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
       "timestamp": 1797776537000
-    },
-    {
-      "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
-      "description": "A daily beetroot juice supplement may help protect pregnant women with chronic kidney disease and their babies from serious health complications. An early clinical trial found around 70% fewer serious adverse events among women receiving the supplement, with no safety concerns identified.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
-      "guid": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
-      "image": "",
-      "source": "ScienceDaily",
-      "sourceKey": "https://www.sciencedaily.com/rss/all.xml",
-      "timestamp": 1797773040000
     },
     {
       "title": "Two natural molecules could rival Ozempic with fewer side effects",
